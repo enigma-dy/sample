@@ -1,0 +1,50 @@
+date_utc,league,match,fk_u05_prob,fk_fair,goka_fk_no,ev_goka_no_pct
+2026-12-05 12:30,ENG-Premier League,Chelsea vs Liverpool,86.1,1.16,1.17,0.7
+2026-12-06 16:15,FRA-Ligue 1,Rennes vs Brest,86.0,1.16,,
+2026-12-06 19:45,FRA-Ligue 1,Marseille vs Nice,85.9,1.16,,
+2026-12-05 17:30,ESP-La Liga,Villarreal vs Real Sociedad,85.8,1.16,,
+2026-12-05 19:45,FRA-Ligue 1,Paris FC vs Le Mans,85.8,1.17,,
+2026-12-05 19:45,FRA-Ligue 1,Monaco vs Angers,85.7,1.17,,
+2026-12-05 13:00,ESP-La Liga,Racing Santander vs Deportivo de A Coruna,85.4,1.17,,
+2026-12-04 20:00,ESP-La Liga,Deportivo Alaves vs Espanyol,85.2,1.17,,
+2026-12-04 19:45,FRA-Ligue 1,Toulouse vs Paris Saint-Germain,85.2,1.17,,
+2026-12-05 15:00,ENG-Premier League,Manchester United vs Coventry,85.1,1.18,1.17,-0.4
+2026-12-05 15:00,ENG-Premier League,Leeds vs Ipswich,85.0,1.18,1.19,1.1
+2026-12-06 14:00,FRA-Ligue 1,Troyes vs Lyon,85.0,1.18,,
+2026-12-05 19:45,FRA-Ligue 1,Lens vs Le Havre,85.0,1.18,,
+2026-12-05 19:45,FRA-Ligue 1,Strasbourg vs Lorient,84.7,1.18,,
+2026-12-07 19:45,ITA-Serie A,Fiorentina vs Cagliari,84.7,1.18,,
+2026-12-05 15:15,ESP-La Liga,Rayo Vallecano vs Levante,84.7,1.18,,
+2026-12-06 17:00,ITA-Serie A,Juventus vs Udinese,84.7,1.18,,
+2026-12-06 20:00,ESP-La Liga,Atletico Madrid vs Real Betis,84.7,1.18,,
+2026-12-06 17:30,ESP-La Liga,Getafe vs Valencia,84.6,1.18,,
+2026-12-05 20:00,ESP-La Liga,Barcelona vs Celta Vigo,84.3,1.19,,
+2026-12-05 17:00,ITA-Serie A,Frosinone vs Inter,84.3,1.19,,
+2026-12-05 16:15,FRA-Ligue 1,Lille vs Auxerre,84.1,1.19,,
+2026-12-06 16:30,ENG-Premier League,Tottenham vs Arsenal,84.0,1.19,1.21,1.6
+2026-12-05 20:00,ENG-Premier League,Brentford vs Manchester City,84.0,1.19,1.17,-1.7
+2026-12-06 15:15,ESP-La Liga,Athletic Club vs Real Madrid,84.0,1.19,,
+2026-12-05 14:00,ITA-Serie A,Monza vs Como,84.0,1.19,,
+2026-12-05 19:45,ITA-Serie A,Napoli vs Lecce,83.7,1.19,,
+2026-12-06 13:00,ESP-La Liga,Osasuna vs Elche,83.3,1.2,,
+2026-12-06 19:45,ITA-Serie A,AC Milan vs Parma Calcio 1913,83.2,1.2,,
+2026-12-05 14:30,GER-Bundesliga,RB Leipzig vs Mainz 05,83.0,1.2,,
+2026-12-07 20:00,ESP-La Liga,Sevilla vs Malaga,82.9,1.21,,
+2026-12-05 15:00,ENG-Premier League,Aston Villa vs Crystal Palace,82.7,1.21,,
+2026-12-06 14:00,ENG-Premier League,Newcastle vs Sunderland,82.7,1.21,1.21,0.1
+2026-12-04 19:45,ITA-Serie A,Bologna vs Roma,82.3,1.22,,
+2026-12-05 17:30,ENG-Premier League,Nottingham Forest vs Brighton,82.0,1.22,1.17,-4.1
+2026-12-05 14:30,GER-Bundesliga,Bayer Leverkusen vs Borussia M.Gladbach,81.8,1.22,,
+2026-12-06 11:30,ITA-Serie A,Genoa vs Torino,81.8,1.22,,
+2026-12-06 14:00,ITA-Serie A,Lazio vs Atalanta,81.7,1.22,,
+2026-12-07 17:30,ITA-Serie A,Venezia vs Sassuolo,81.5,1.23,,
+2026-12-04 19:30,GER-Bundesliga,Bayern Munich vs Paderborn,81.4,1.23,,
+2026-12-05 15:00,ENG-Premier League,Bournemouth vs Hull,81.0,1.23,,
+2026-12-06 16:30,GER-Bundesliga,Elversberg vs VfB Stuttgart,81.0,1.23,,
+2026-12-06 14:30,GER-Bundesliga,Schalke 04 vs Borussia Dortmund,80.7,1.24,,
+2026-12-05 17:30,GER-Bundesliga,Eintracht Frankfurt vs Werder Bremen,80.5,1.24,,
+2026-12-06 14:00,ENG-Premier League,Everton vs Fulham,80.5,1.24,1.15,-7.4
+2026-12-05 14:30,GER-Bundesliga,Union Berlin vs Hamburger SV,79.9,1.25,,
+2026-12-03 20:00,ENG-Premier League,Tottenham vs Fulham,79.6,1.26,1.19,-5.3
+2026-12-05 14:30,GER-Bundesliga,Augsburg vs FC Koln,79.0,1.27,,
+2026-12-05 14:30,GER-Bundesliga,Freiburg vs Hoffenheim,76.7,1.3,,

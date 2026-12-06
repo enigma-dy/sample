@@ -1,0 +1,50 @@
+date_utc,league,match,fk_u05_1m_prob,fk_fair_odds,ti_u05_1m_prob,ti_ev_172_pct,ti_pick,c_u15_10m_prob
+2026-12-03 20:00,ENG-Premier League,Tottenham vs Fulham,77.5,1.29,48.6,-16.4,PASS,78.1
+2026-12-04 19:30,GER-Bundesliga,Bayern Munich vs Paderborn,81.4,1.23,48.3,-16.9,PASS,81.9
+2026-12-04 19:45,FRA-Ligue 1,Toulouse vs Paris Saint-Germain,88.8,1.13,37.9,-34.8,LEAN O0.5,74.1
+2026-12-04 19:45,ITA-Serie A,Bologna vs Roma,82.3,1.21,65.0,11.7,BET U0.5,83.5
+2026-12-04 20:00,ESP-La Liga,Deportivo Alaves vs Espanyol,85.8,1.17,49.5,-14.8,PASS,88.1
+2026-12-05 12:30,ENG-Premier League,Chelsea vs Liverpool,83.8,1.19,48.6,-16.5,PASS,77.2
+2026-12-05 13:00,ESP-La Liga,Racing Santander vs Deportivo de A Coruna,87.3,1.15,53.8,-7.5,PASS,72.0
+2026-12-05 14:00,ITA-Serie A,Monza vs Como,85.4,1.17,67.8,16.7,BET U0.5,75.4
+2026-12-05 14:30,GER-Bundesliga,Augsburg vs FC Koln,85.8,1.17,48.4,-16.7,PASS,85.2
+2026-12-05 14:30,GER-Bundesliga,Bayer Leverkusen vs Borussia M.Gladbach,80.9,1.24,47.6,-18.1,PASS,83.2
+2026-12-05 14:30,GER-Bundesliga,Union Berlin vs Hamburger SV,79.3,1.26,44.8,-22.9,PASS,88.3
+2026-12-05 14:30,GER-Bundesliga,RB Leipzig vs Mainz 05,85.6,1.17,52.3,-10.0,PASS,82.5
+2026-12-05 14:30,GER-Bundesliga,Freiburg vs Hoffenheim,80.3,1.25,45.8,-21.1,PASS,83.2
+2026-12-05 15:00,ENG-Premier League,Leeds vs Ipswich,78.4,1.28,42.2,-27.5,LEAN O0.5,71.9
+2026-12-05 15:00,ENG-Premier League,Manchester United vs Coventry,83.3,1.2,43.5,-25.2,LEAN O0.5,77.5
+2026-12-05 15:00,ENG-Premier League,Aston Villa vs Crystal Palace,80.3,1.25,50.9,-12.4,PASS,79.5
+2026-12-05 15:00,ENG-Premier League,Bournemouth vs Hull,81.5,1.23,40.5,-30.4,LEAN O0.5,79.6
+2026-12-05 15:15,ESP-La Liga,Rayo Vallecano vs Levante,89.4,1.12,49.8,-14.3,PASS,83.9
+2026-12-05 16:15,FRA-Ligue 1,Lille vs Auxerre,88.1,1.13,46.5,-20.0,PASS,81.5
+2026-12-05 17:00,ITA-Serie A,Frosinone vs Inter,86.5,1.16,65.7,13.0,BET U0.5,84.3
+2026-12-05 17:30,GER-Bundesliga,Eintracht Frankfurt vs Werder Bremen,84.4,1.18,46.7,-19.7,PASS,86.9
+2026-12-05 17:30,ESP-La Liga,Villarreal vs Real Sociedad,88.1,1.13,54.4,-6.4,PASS,77.6
+2026-12-05 17:30,ENG-Premier League,Nottingham Forest vs Brighton,81.7,1.22,42.9,-26.3,LEAN O0.5,79.1
+2026-12-05 19:45,FRA-Ligue 1,Paris FC vs Le Mans,87.4,1.14,40.3,-30.7,LEAN O0.5,80.3
+2026-12-05 19:45,FRA-Ligue 1,Monaco vs Angers,84.8,1.18,43.6,-25.0,LEAN O0.5,81.3
+2026-12-05 19:45,FRA-Ligue 1,Lens vs Le Havre,89.2,1.12,41.4,-28.8,LEAN O0.5,80.9
+2026-12-05 19:45,ITA-Serie A,Napoli vs Lecce,81.2,1.23,60.9,4.7,BET U0.5,83.1
+2026-12-05 19:45,FRA-Ligue 1,Strasbourg vs Lorient,85.2,1.17,42.6,-26.8,LEAN O0.5,70.5
+2026-12-05 20:00,ENG-Premier League,Brentford vs Manchester City,80.4,1.24,48.1,-17.3,PASS,82.7
+2026-12-05 20:00,ESP-La Liga,Barcelona vs Celta Vigo,88.5,1.13,52.3,-10.0,PASS,78.9
+2026-12-06 11:30,ITA-Serie A,Genoa vs Torino,82.6,1.21,64.2,10.4,BET U0.5,82.1
+2026-12-06 13:00,ESP-La Liga,Osasuna vs Elche,88.9,1.13,44.7,-23.1,PASS,88.5
+2026-12-06 14:00,ITA-Serie A,Lazio vs Atalanta,83.8,1.19,68.5,17.8,BET U0.5,83.3
+2026-12-06 14:00,FRA-Ligue 1,Troyes vs Lyon,86.2,1.16,43.7,-24.9,LEAN O0.5,80.4
+2026-12-06 14:00,ENG-Premier League,Newcastle vs Sunderland,83.7,1.2,43.0,-26.0,LEAN O0.5,81.9
+2026-12-06 14:00,ENG-Premier League,Everton vs Fulham,73.9,1.35,49.5,-14.8,PASS,77.3
+2026-12-06 14:30,GER-Bundesliga,Schalke 04 vs Borussia Dortmund,80.9,1.24,45.5,-21.7,PASS,86.7
+2026-12-06 15:15,ESP-La Liga,Athletic Club vs Real Madrid,87.3,1.15,49.8,-14.3,PASS,75.2
+2026-12-06 16:15,FRA-Ligue 1,Rennes vs Brest,86.8,1.15,38.1,-34.4,LEAN O0.5,73.6
+2026-12-06 16:30,GER-Bundesliga,Elversberg vs VfB Stuttgart,80.5,1.24,54.8,-5.7,PASS,80.0
+2026-12-06 16:30,ENG-Premier League,Tottenham vs Arsenal,81.9,1.22,49.1,-15.6,PASS,63.6
+2026-12-06 17:00,ITA-Serie A,Juventus vs Udinese,82.8,1.21,63.3,8.8,BET U0.5,74.0
+2026-12-06 17:30,ESP-La Liga,Getafe vs Valencia,86.0,1.16,46.4,-20.2,PASS,86.5
+2026-12-06 19:45,ITA-Serie A,AC Milan vs Parma Calcio 1913,82.0,1.22,64.1,10.2,BET U0.5,87.9
+2026-12-06 19:45,FRA-Ligue 1,Marseille vs Nice,85.3,1.17,39.6,-32.0,LEAN O0.5,81.7
+2026-12-06 20:00,ESP-La Liga,Atletico Madrid vs Real Betis,89.6,1.12,50.7,-12.8,PASS,81.9
+2026-12-07 17:30,ITA-Serie A,Venezia vs Sassuolo,81.0,1.23,68.1,17.1,BET U0.5,75.9
+2026-12-07 19:45,ITA-Serie A,Fiorentina vs Cagliari,87.2,1.15,66.8,14.9,BET U0.5,76.2
+2026-12-07 20:00,ESP-La Liga,Sevilla vs Malaga,88.2,1.13,44.8,-22.9,PASS,87.9

@@ -1,0 +1,775 @@
+id,season,date,home,away,hs,as
+401470512,2023,2022-10-01,Illawarra Hawks,Sydney Kings,97,106
+401470516,2023,2022-10-01,South East Melbourne Phoenix,Tasmania JackJumpers,84,79
+401470505,2023,2022-10-02,Melbourne United,New Zealand Breakers,101,97
+401470525,2023,2022-10-02,Perth Wildcats,Brisbane Bullets,87,73
+401470533,2023,2022-10-03,Tasmania JackJumpers,Cairns Taipans,84,106
+401470535,2023,2022-10-06,Illawarra Hawks,South East Melbourne Phoenix,85,72
+401470538,2023,2022-10-07,New Zealand Breakers,Tasmania JackJumpers,71,65
+401470550,2023,2022-10-07,Sydney Kings,Brisbane Bullets,100,90
+401470559,2023,2022-10-08,South East Melbourne Phoenix,Cairns Taipans,76,85
+401470591,2023,2022-10-08,Perth Wildcats,Illawarra Hawks,77,71
+401470508,2023,2022-10-09,Melbourne United,Sydney Kings,71,91
+401470513,2023,2022-10-09,Tasmania JackJumpers,Brisbane Bullets,90,86
+401470504,2023,2022-10-10,Cairns Taipans,Perth Wildcats,76,105
+401470510,2023,2022-10-13,Adelaide 36ers,Tasmania JackJumpers,72,97
+401470514,2023,2022-10-14,Sydney Kings,Cairns Taipans,78,83
+401470578,2023,2022-10-14,Perth Wildcats,Melbourne United,81,84
+401470485,2023,2022-10-15,Adelaide 36ers,Illawarra Hawks,90,80
+401470531,2023,2022-10-15,South East Melbourne Phoenix,New Zealand Breakers,77,85
+401470537,2023,2022-10-16,Brisbane Bullets,Sydney Kings,85,102
+401470588,2023,2022-10-16,Melbourne United,Tasmania JackJumpers,64,75
+401470509,2023,2022-10-17,Illawarra Hawks,New Zealand Breakers,62,88
+401469521,2023,2022-10-20,New Zealand Breakers,South East Melbourne Phoenix,77,99
+401470502,2023,2022-10-20,Melbourne United,Cairns Taipans,77,81
+401470503,2023,2022-10-21,Sydney Kings,Adelaide 36ers,88,92
+401470506,2023,2022-10-22,South East Melbourne Phoenix,Brisbane Bullets,89,88
+401470613,2023,2022-10-22,Tasmania JackJumpers,Perth Wildcats,103,72
+401470583,2023,2022-10-23,Cairns Taipans,New Zealand Breakers,64,68
+401470584,2023,2022-10-23,Melbourne United,Sydney Kings,69,87
+401470557,2023,2022-10-24,Illawarra Hawks,Brisbane Bullets,56,82
+401470528,2023,2022-10-27,Brisbane Bullets,Illawarra Hawks,86,61
+401470585,2023,2022-10-28,Perth Wildcats,South East Melbourne Phoenix,90,91
+401470614,2023,2022-10-28,Adelaide 36ers,New Zealand Breakers,70,99
+401470519,2023,2022-10-29,Sydney Kings,Cairns Taipans,106,103
+401470530,2023,2022-10-29,Illawarra Hawks,Melbourne United,100,106
+401470522,2023,2022-10-30,New Zealand Breakers,Tasmania JackJumpers,94,62
+401470587,2023,2022-10-30,South East Melbourne Phoenix,Adelaide 36ers,103,98
+401470534,2023,2022-10-31,Melbourne United,Perth Wildcats,94,77
+401470539,2023,2022-11-03,Illawarra Hawks,Adelaide 36ers,80,96
+401470615,2023,2022-11-03,Perth Wildcats,Tasmania JackJumpers,77,85
+401470552,2023,2022-11-04,Cairns Taipans,Melbourne United,97,72
+401469529,2023,2022-11-05,Adelaide 36ers,Perth Wildcats,89,94
+401470554,2023,2022-11-05,Tasmania JackJumpers,Brisbane Bullets,72,74
+401469528,2023,2022-11-06,New Zealand Breakers,Sydney Kings,77,81
+401470553,2023,2022-11-06,Melbourne United,South East Melbourne Phoenix,110,85
+401470507,2023,2022-11-17,Melbourne United,Adelaide 36ers,86,91
+401470555,2023,2022-11-17,Perth Wildcats,South East Melbourne Phoenix,103,96
+401470558,2023,2022-11-18,Tasmania JackJumpers,New Zealand Breakers,76,84
+401470511,2023,2022-11-19,Brisbane Bullets,Cairns Taipans,82,90
+401470562,2023,2022-11-19,South East Melbourne Phoenix,Melbourne United,84,69
+401470556,2023,2022-11-20,New Zealand Breakers,Adelaide 36ers,89,83
+401470563,2023,2022-11-20,Sydney Kings,Illawarra Hawks,83,82
+401470586,2023,2022-11-24,Perth Wildcats,Adelaide 36ers,82,96
+401470536,2023,2022-11-25,Cairns Taipans,New Zealand Breakers,71,82
+401470517,2023,2022-11-26,Melbourne United,Tasmania JackJumpers,90,94
+401470524,2023,2022-11-27,New Zealand Breakers,Brisbane Bullets,116,79
+401470532,2023,2022-11-27,South East Melbourne Phoenix,Illawarra Hawks,112,78
+401470589,2023,2022-11-28,Cairns Taipans,Sydney Kings,94,88
+401470546,2023,2022-12-01,Brisbane Bullets,Perth Wildcats,106,95
+401470560,2023,2022-12-01,New Zealand Breakers,South East Melbourne Phoenix,110,84
+401470590,2023,2022-12-02,Adelaide 36ers,Cairns Taipans,78,75
+401470592,2023,2022-12-03,New Zealand Breakers,Perth Wildcats,84,92
+401470593,2023,2022-12-03,South East Melbourne Phoenix,Melbourne United,78,72
+401470576,2023,2022-12-04,Brisbane Bullets,Tasmania JackJumpers,84,99
+401470596,2023,2022-12-04,Sydney Kings,Adelaide 36ers,98,78
+401470597,2023,2022-12-05,Illawarra Hawks,Melbourne United,94,79
+401470600,2023,2022-12-08,New Zealand Breakers,Sydney Kings,81,88
+401470603,2023,2022-12-08,South East Melbourne Phoenix,Illawarra Hawks,111,72
+401470523,2023,2022-12-09,Adelaide 36ers,Perth Wildcats,90,98
+401470549,2023,2022-12-10,Melbourne United,Brisbane Bullets,104,88
+401470581,2023,2022-12-10,Cairns Taipans,Illawarra Hawks,102,101
+401470540,2023,2022-12-11,Sydney Kings,Tasmania JackJumpers,76,84
+401470551,2023,2022-12-11,South East Melbourne Phoenix,Adelaide 36ers,102,84
+401470515,2023,2022-12-12,Perth Wildcats,Melbourne United,90,89
+401470565,2023,2022-12-14,Cairns Taipans,Brisbane Bullets,85,76
+401470598,2023,2022-12-15,Melbourne United,South East Melbourne Phoenix,92,76
+401470520,2023,2022-12-16,Illawarra Hawks,Sydney Kings,79,86
+401470569,2023,2022-12-17,Adelaide 36ers,Brisbane Bullets,108,77
+401470547,2023,2022-12-18,Melbourne United,Illawarra Hawks,88,77
+401470582,2023,2022-12-18,South East Melbourne Phoenix,Sydney Kings,113,112
+401470564,2023,2022-12-19,Adelaide 36ers,Tasmania JackJumpers,93,82
+401470594,2023,2022-12-20,Cairns Taipans,Perth Wildcats,83,105
+401470574,2023,2022-12-21,South East Melbourne Phoenix,Brisbane Bullets,104,77
+401470575,2023,2022-12-22,Tasmania JackJumpers,Illawarra Hawks,87,60
+401470521,2023,2022-12-23,Melbourne United,Cairns Taipans,84,81
+401470543,2023,2022-12-24,Adelaide 36ers,South East Melbourne Phoenix,94,88
+401470579,2023,2022-12-25,Sydney Kings,Melbourne United,102,80
+401470580,2023,2022-12-26,Tasmania JackJumpers,New Zealand Breakers,93,82
+401470545,2023,2022-12-27,Brisbane Bullets,Perth Wildcats,97,93
+401470548,2023,2022-12-29,Adelaide 36ers,Brisbane Bullets,88,84
+401470610,2023,2022-12-30,Sydney Kings,Tasmania JackJumpers,97,78
+401470541,2023,2022-12-31,Illawarra Hawks,Perth Wildcats,97,107
+401470573,2023,2022-12-31,Cairns Taipans,Adelaide 36ers,86,83
+401470518,2023,2023-01-01,Tasmania JackJumpers,South East Melbourne Phoenix,99,74
+401470599,2023,2023-01-01,Brisbane Bullets,Melbourne United,86,99
+401470577,2023,2023-01-02,Illawarra Hawks,Cairns Taipans,89,96
+401470526,2023,2023-01-04,Sydney Kings,South East Melbourne Phoenix,118,102
+401470568,2023,2023-01-04,New Zealand Breakers,Perth Wildcats,97,94
+401470571,2023,2023-01-05,Brisbane Bullets,Cairns Taipans,81,108
+401470529,2023,2023-01-06,Adelaide 36ers,Illawarra Hawks,103,95
+401470561,2023,2023-01-07,Tasmania JackJumpers,Melbourne United,85,92
+401470595,2023,2023-01-07,Sydney Kings,Perth Wildcats,108,87
+401470566,2023,2023-01-08,Adelaide 36ers,New Zealand Breakers,83,85
+401470567,2023,2023-01-08,Cairns Taipans,South East Melbourne Phoenix,94,86
+401470542,2023,2023-01-10,Illawarra Hawks,Tasmania JackJumpers,89,92
+401511270,2023,2023-01-10,Perth Wildcats,New Zealand Breakers,93,90
+401470602,2023,2023-01-11,Brisbane Bullets,Sydney Kings,67,116
+401470544,2023,2023-01-12,New Zealand Breakers,Melbourne United,65,77
+401470570,2023,2023-01-12,Tasmania JackJumpers,Adelaide 36ers,98,82
+401470527,2023,2023-01-13,Cairns Taipans,Illawarra Hawks,90,84
+401470572,2023,2023-01-14,Brisbane Bullets,Melbourne United,91,101
+401470612,2023,2023-01-14,Perth Wildcats,Adelaide 36ers,112,97
+401470473,2023,2023-01-15,New Zealand Breakers,Cairns Taipans,83,85
+401470475,2023,2023-01-15,Sydney Kings,Illawarra Hawks,84,79
+401470474,2023,2023-01-16,South East Melbourne Phoenix,Brisbane Bullets,79,84
+401470477,2023,2023-01-18,Tasmania JackJumpers,South East Melbourne Phoenix,75,86
+401470478,2023,2023-01-19,Brisbane Bullets,Adelaide 36ers,91,87
+401470605,2023,2023-01-19,New Zealand Breakers,Illawarra Hawks,76,78
+401470476,2023,2023-01-20,Perth Wildcats,Sydney Kings,112,105
+401470493,2023,2023-01-20,Cairns Taipans,Tasmania JackJumpers,77,85
+401470487,2023,2023-01-21,Adelaide 36ers,Melbourne United,87,94
+401470611,2023,2023-01-21,Illawarra Hawks,Brisbane Bullets,86,103
+401470480,2023,2023-01-22,Sydney Kings,New Zealand Breakers,88,93
+401470494,2023,2023-01-22,South East Melbourne Phoenix,Perth Wildcats,112,91
+401470497,2023,2023-01-25,South East Melbourne Phoenix,Cairns Taipans,85,80
+401470492,2023,2023-01-26,Brisbane Bullets,New Zealand Breakers,71,99
+401470482,2023,2023-01-27,Tasmania JackJumpers,Sydney Kings,77,91
+401470483,2023,2023-01-27,Perth Wildcats,Illawarra Hawks,106,86
+401470484,2023,2023-01-28,Cairns Taipans,Brisbane Bullets,94,87
+401470499,2023,2023-01-28,New Zealand Breakers,Melbourne United,80,74
+401470486,2023,2023-01-29,Sydney Kings,South East Melbourne Phoenix,111,106
+401470496,2023,2023-01-29,Tasmania JackJumpers,Perth Wildcats,102,94
+401470479,2023,2023-01-30,Cairns Taipans,Adelaide 36ers,96,99
+401470489,2023,2023-02-02,Illawarra Hawks,New Zealand Breakers,81,91
+401470481,2023,2023-02-03,Perth Wildcats,Cairns Taipans,71,84
+401470488,2023,2023-02-04,Illawarra Hawks,Tasmania JackJumpers,63,87
+401470498,2023,2023-02-04,Brisbane Bullets,South East Melbourne Phoenix,75,80
+401470491,2023,2023-02-05,Melbourne United,Adelaide 36ers,117,107
+401470495,2023,2023-02-05,Perth Wildcats,Sydney Kings,96,84
+401526200,2023,2023-02-09,Cairns Taipans,Tasmania JackJumpers,79,87
+401526270,2023,2023-02-09,South East Melbourne Phoenix,Perth Wildcats,99,106
+401527493,2023,2023-02-12,Cairns Taipans,Perth Wildcats,91,78
+401527494,2023,2023-02-12,New Zealand Breakers,Tasmania JackJumpers,88,68
+401527787,2023,2023-02-15,Sydney Kings,Cairns Taipans,95,87
+401527510,2023,2023-02-16,Tasmania JackJumpers,New Zealand Breakers,89,78
+401527811,2023,2023-02-17,Cairns Taipans,Sydney Kings,94,82
+401527495,2023,2023-02-19,New Zealand Breakers,Tasmania JackJumpers,92,77
+401527788,2023,2023-02-19,Sydney Kings,Cairns Taipans,79,65
+401531230,2023,2023-03-03,Sydney Kings,New Zealand Breakers,87,95
+401531221,2023,2023-03-05,New Zealand Breakers,Sydney Kings,74,81
+401531222,2023,2023-03-10,Sydney Kings,New Zealand Breakers,91,68
+401531231,2023,2023-03-12,New Zealand Breakers,Sydney Kings,80,70
+401531220,2023,2023-03-15,Sydney Kings,New Zealand Breakers,77,69
+401580189,2024,2023-08-26,Brisbane Bullets,Cairns Taipans,96,65
+401577069,2024,2023-08-28,Tasmania JackJumpers,Melbourne United,79,63
+401577071,2024,2023-08-30,Tasmania JackJumpers,Melbourne United,89,78
+401571949,2024,2023-09-01,Adelaide 36ers,South East Melbourne Phoenix,101,65
+401581949,2024,2023-09-03,Illawarra Hawks,New Zealand Breakers,85,66
+401572409,2024,2023-09-09,Melbourne United,South East Melbourne Phoenix,39,86
+401584291,2024,2023-09-09,Adelaide 36ers,Brisbane Bullets,78,103
+401577070,2024,2023-09-16,South East Melbourne Phoenix,Tasmania JackJumpers,84,97
+401577072,2024,2023-09-16,Brisbane Bullets,Melbourne United,93,97
+401577068,2024,2023-09-17,Perth Wildcats,Cairns Taipans,102,95
+401577073,2024,2023-09-17,Adelaide 36ers,New Zealand Breakers,75,101
+401577074,2024,2023-09-18,Sydney Kings,South East Melbourne Phoenix,86,93
+401577075,2024,2023-09-18,Melbourne United,Illawarra Hawks,85,71
+401577076,2024,2023-09-19,New Zealand Breakers,Tasmania JackJumpers,85,92
+401577077,2024,2023-09-19,Perth Wildcats,Adelaide 36ers,112,80
+401577079,2024,2023-09-20,Cairns Taipans,South East Melbourne Phoenix,100,95
+401577081,2024,2023-09-20,Brisbane Bullets,Illawarra Hawks,88,95
+401577083,2024,2023-09-20,Melbourne United,Sydney Kings,105,87
+401577080,2024,2023-09-21,Tasmania JackJumpers,Adelaide 36ers,86,82
+401577082,2024,2023-09-21,Perth Wildcats,New Zealand Breakers,93,89
+401577078,2024,2023-09-22,Sydney Kings,Brisbane Bullets,76,105
+401577084,2024,2023-09-22,Illawarra Hawks,Cairns Taipans,108,90
+401579665,2024,2023-09-28,Melbourne United,South East Melbourne Phoenix,86,71
+401579667,2024,2023-09-29,Perth Wildcats,Tasmania JackJumpers,101,95
+401579668,2024,2023-09-29,Brisbane Bullets,Adelaide 36ers,86,71
+401579664,2024,2023-09-30,New Zealand Breakers,Cairns Taipans,99,87
+401579669,2024,2023-09-30,Illawarra Hawks,Sydney Kings,81,96
+401579666,2024,2023-10-01,Adelaide 36ers,Melbourne United,74,82
+401596596,2024,2023-10-01,South East Melbourne Phoenix,Perth Wildcats,110,99
+401596601,2024,2023-10-05,New Zealand Breakers,Brisbane Bullets,84,89
+401596610,2024,2023-10-05,Cairns Taipans,South East Melbourne Phoenix,87,80
+401596603,2024,2023-10-06,Perth Wildcats,Adelaide 36ers,82,75
+401596608,2024,2023-10-06,Tasmania JackJumpers,Sydney Kings,81,72
+401596612,2024,2023-10-07,Illawarra Hawks,South East Melbourne Phoenix,113,106
+401596615,2024,2023-10-07,Brisbane Bullets,Cairns Taipans,86,89
+401596590,2024,2023-10-08,Melbourne United,Tasmania JackJumpers,75,80
+401596595,2024,2023-10-08,Sydney Kings,Adelaide 36ers,109,100
+401596599,2024,2023-10-12,Tasmania JackJumpers,Illawarra Hawks,103,73
+401596606,2024,2023-10-13,Brisbane Bullets,Sydney Kings,102,113
+401596607,2024,2023-10-13,Perth Wildcats,Melbourne United,81,88
+401596593,2024,2023-10-14,Adelaide 36ers,Illawarra Hawks,89,80
+401596613,2024,2023-10-14,South East Melbourne Phoenix,Tasmania JackJumpers,86,85
+401596591,2024,2023-10-15,Sydney Kings,Perth Wildcats,99,86
+401596616,2024,2023-10-15,Melbourne United,Brisbane Bullets,89,78
+401596594,2024,2023-10-19,Adelaide 36ers,South East Melbourne Phoenix,85,102
+401596600,2024,2023-10-20,Illawarra Hawks,Melbourne United,91,101
+401596604,2024,2023-10-21,Adelaide 36ers,Perth Wildcats,89,78
+401596605,2024,2023-10-21,South East Melbourne Phoenix,Brisbane Bullets,96,73
+401596598,2024,2023-10-22,Melbourne United,New Zealand Breakers,97,88
+401596609,2024,2023-10-22,Sydney Kings,Tasmania JackJumpers,95,105
+401596589,2024,2023-10-26,Illawarra Hawks,Cairns Taipans,84,83
+401596611,2024,2023-10-26,New Zealand Breakers,Adelaide 36ers,85,97
+401596592,2024,2023-10-27,Perth Wildcats,Brisbane Bullets,79,84
+401596614,2024,2023-10-27,Tasmania JackJumpers,Melbourne United,82,90
+401596597,2024,2023-10-28,Cairns Taipans,Sydney Kings,87,80
+401596602,2024,2023-10-28,South East Melbourne Phoenix,New Zealand Breakers,103,100
+401596617,2024,2023-10-29,Brisbane Bullets,Tasmania JackJumpers,90,87
+401596618,2024,2023-10-29,Melbourne United,Illawarra Hawks,96,84
+401601782,2024,2023-11-02,Brisbane Bullets,South East Melbourne Phoenix,108,92
+401601781,2024,2023-11-03,New Zealand Breakers,Cairns Taipans,86,76
+401601790,2024,2023-11-03,Illawarra Hawks,Sydney Kings,83,103
+401601772,2024,2023-11-04,Perth Wildcats,Adelaide 36ers,99,88
+401601787,2024,2023-11-04,Tasmania JackJumpers,Brisbane Bullets,87,85
+401601777,2024,2023-11-05,Sydney Kings,New Zealand Breakers,87,85
+401603670,2024,2023-11-05,South East Melbourne Phoenix,Cairns Taipans,91,78
+401601775,2024,2023-11-06,Melbourne United,Perth Wildcats,95,102
+401601783,2024,2023-11-10,Perth Wildcats,New Zealand Breakers,94,76
+401601779,2024,2023-11-11,Cairns Taipans,Illawarra Hawks,81,71
+401601784,2024,2023-11-11,Adelaide 36ers,Tasmania JackJumpers,72,82
+401601785,2024,2023-11-12,South East Melbourne Phoenix,Melbourne United,83,92
+401601791,2024,2023-11-12,Sydney Kings,Brisbane Bullets,104,95
+401601773,2024,2023-11-16,Perth Wildcats,Cairns Taipans,88,80
+401601788,2024,2023-11-16,Tasmania JackJumpers,New Zealand Breakers,92,97
+401601774,2024,2023-11-17,Adelaide 36ers,South East Melbourne Phoenix,96,93
+401601776,2024,2023-11-18,Cairns Taipans,Tasmania JackJumpers,87,90
+401601780,2024,2023-11-18,Brisbane Bullets,Perth Wildcats,76,79
+401601778,2024,2023-11-19,New Zealand Breakers,Illawarra Hawks,65,69
+401601786,2024,2023-11-19,Melbourne United,Sydney Kings,105,93
+401601789,2024,2023-11-30,New Zealand Breakers,Adelaide 36ers,96,83
+401603547,2024,2023-12-01,Perth Wildcats,Sydney Kings,114,105
+401603671,2024,2023-12-01,Cairns Taipans,Brisbane Bullets,79,84
+401603678,2024,2023-12-02,Tasmania JackJumpers,Adelaide 36ers,94,59
+401603690,2024,2023-12-02,South East Melbourne Phoenix,New Zealand Breakers,90,79
+401603672,2024,2023-12-03,Melbourne United,Cairns Taipans,103,115
+401603679,2024,2023-12-03,Brisbane Bullets,Illawarra Hawks,78,77
+401603692,2024,2023-12-07,Cairns Taipans,Sydney Kings,83,86
+401603548,2024,2023-12-08,Illawarra Hawks,Perth Wildcats,100,82
+401603689,2024,2023-12-09,New Zealand Breakers,Tasmania JackJumpers,80,97
+401603691,2024,2023-12-09,Adelaide 36ers,Cairns Taipans,101,116
+401603673,2024,2023-12-10,Sydney Kings,South East Melbourne Phoenix,94,104
+401603693,2024,2023-12-10,Melbourne United,Brisbane Bullets,103,68
+401603700,2024,2023-12-14,South East Melbourne Phoenix,Melbourne United,78,106
+401603674,2024,2023-12-15,Cairns Taipans,New Zealand Breakers,82,111
+401603680,2024,2023-12-15,Perth Wildcats,Tasmania JackJumpers,89,88
+401603694,2024,2023-12-16,South East Melbourne Phoenix,Illawarra Hawks,72,100
+401603695,2024,2023-12-16,Melbourne United,Adelaide 36ers,107,96
+401603724,2024,2023-12-17,Tasmania JackJumpers,Sydney Kings,82,90
+401603725,2024,2023-12-17,Brisbane Bullets,Cairns Taipans,101,102
+401603681,2024,2023-12-22,New Zealand Breakers,Sydney Kings,109,101
+401603702,2024,2023-12-22,Cairns Taipans,South East Melbourne Phoenix,94,73
+401603677,2024,2023-12-23,Melbourne United,Perth Wildcats,109,103
+401603682,2024,2023-12-23,Illawarra Hawks,Tasmania JackJumpers,89,100
+401603706,2024,2023-12-24,Adelaide 36ers,Brisbane Bullets,95,88
+401603703,2024,2023-12-25,Sydney Kings,Illawarra Hawks,90,94
+401603708,2024,2023-12-25,Tasmania JackJumpers,South East Melbourne Phoenix,77,85
+401603727,2024,2023-12-26,Cairns Taipans,Perth Wildcats,102,105
+401603696,2024,2023-12-27,Brisbane Bullets,New Zealand Breakers,71,81
+401603698,2024,2023-12-28,Adelaide 36ers,Perth Wildcats,82,100
+401603735,2024,2023-12-29,Sydney Kings,Cairns Taipans,101,82
+401603676,2024,2023-12-30,Brisbane Bullets,South East Melbourne Phoenix,95,83
+401603699,2024,2023-12-31,Illawarra Hawks,Adelaide 36ers,91,84
+401603701,2024,2023-12-31,Cairns Taipans,Melbourne United,95,78
+401603712,2024,2024-01-01,Tasmania JackJumpers,New Zealand Breakers,93,98
+401603737,2024,2024-01-04,Sydney Kings,Melbourne United,85,101
+401603728,2024,2024-01-05,Illawarra Hawks,South East Melbourne Phoenix,116,78
+401603675,2024,2024-01-06,Adelaide 36ers,Melbourne United,100,96
+401603749,2024,2024-01-06,Tasmania JackJumpers,Cairns Taipans,103,86
+401603697,2024,2024-01-07,New Zealand Breakers,Perth Wildcats,102,108
+401603726,2024,2024-01-07,Sydney Kings,Brisbane Bullets,93,101
+401603704,2024,2024-01-10,Brisbane Bullets,Tasmania JackJumpers,80,77
+401603736,2024,2024-01-11,Adelaide 36ers,Sydney Kings,95,82
+401603705,2024,2024-01-12,Tasmania JackJumpers,Illawarra Hawks,107,108
+401603710,2024,2024-01-12,New Zealand Breakers,Melbourne United,81,82
+401603683,2024,2024-01-13,Cairns Taipans,Adelaide 36ers,111,101
+401603714,2024,2024-01-13,Perth Wildcats,South East Melbourne Phoenix,100,79
+401603684,2024,2024-01-14,Brisbane Bullets,Illawarra Hawks,110,103
+401603716,2024,2024-01-14,Sydney Kings,New Zealand Breakers,105,76
+401603685,2024,2024-01-17,South East Melbourne Phoenix,Adelaide 36ers,85,110
+401603686,2024,2024-01-18,Illawarra Hawks,Cairns Taipans,92,93
+401603738,2024,2024-01-19,Perth Wildcats,Brisbane Bullets,118,86
+401603750,2024,2024-01-19,Tasmania JackJumpers,Melbourne United,107,86
+401603707,2024,2024-01-20,New Zealand Breakers,South East Melbourne Phoenix,106,75
+401603739,2024,2024-01-20,Illawarra Hawks,Adelaide 36ers,89,96
+401603687,2024,2024-01-21,Cairns Taipans,Brisbane Bullets,84,102
+401603709,2024,2024-01-21,Sydney Kings,Perth Wildcats,98,104
+401603688,2024,2024-01-25,South East Melbourne Phoenix,Sydney Kings,104,98
+401603729,2024,2024-01-25,Perth Wildcats,Illawarra Hawks,77,95
+401603718,2024,2024-01-26,New Zealand Breakers,Tasmania JackJumpers,94,88
+401603731,2024,2024-01-26,Brisbane Bullets,Melbourne United,77,93
+401603711,2024,2024-01-27,South East Melbourne Phoenix,Perth Wildcats,91,103
+401603719,2024,2024-01-27,Adelaide 36ers,Cairns Taipans,88,71
+401603721,2024,2024-01-28,Illawarra Hawks,New Zealand Breakers,89,85
+401603742,2024,2024-01-28,Sydney Kings,Melbourne United,98,86
+401603753,2024,2024-02-01,Cairns Taipans,Tasmania JackJumpers,86,94
+401603732,2024,2024-02-02,Adelaide 36ers,Sydney Kings,85,78
+401603717,2024,2024-02-03,Melbourne United,South East Melbourne Phoenix,99,83
+401603722,2024,2024-02-03,Illawarra Hawks,Brisbane Bullets,89,76
+401603730,2024,2024-02-04,Perth Wildcats,New Zealand Breakers,78,89
+401603751,2024,2024-02-04,Tasmania JackJumpers,Adelaide 36ers,109,86
+401603720,2024,2024-02-09,Brisbane Bullets,Adelaide 36ers,102,84
+401603740,2024,2024-02-09,New Zealand Breakers,Illawarra Hawks,88,85
+401603741,2024,2024-02-10,Perth Wildcats,Cairns Taipans,117,88
+401603752,2024,2024-02-10,South East Melbourne Phoenix,Tasmania JackJumpers,67,94
+401603713,2024,2024-02-11,Melbourne United,New Zealand Breakers,94,81
+401603715,2024,2024-02-11,Sydney Kings,Illawarra Hawks,95,106
+401603754,2024,2024-02-15,Illawarra Hawks,Perth Wildcats,108,92
+401603733,2024,2024-02-16,Cairns Taipans,Melbourne United,97,88
+401603743,2024,2024-02-16,New Zealand Breakers,Brisbane Bullets,103,87
+401603755,2024,2024-02-17,South East Melbourne Phoenix,Sydney Kings,67,122
+401603756,2024,2024-02-17,Tasmania JackJumpers,Perth Wildcats,86,72
+401603723,2024,2024-02-18,Adelaide 36ers,New Zealand Breakers,76,70
+401603734,2024,2024-02-18,Melbourne United,Illawarra Hawks,92,87
+401640899,2024,2024-02-28,Sydney Kings,New Zealand Breakers,69,80
+401640900,2024,2024-02-28,Tasmania JackJumpers,Illawarra Hawks,92,76
+401643279,2024,2024-03-04,Illawarra Hawks,New Zealand Breakers,88,85
+401644518,2024,2024-03-07,Melbourne United,Illawarra Hawks,115,106
+401643277,2024,2024-03-08,Perth Wildcats,Tasmania JackJumpers,89,81
+401644517,2024,2024-03-10,Illawarra Hawks,Melbourne United,113,108
+401643278,2024,2024-03-11,Tasmania JackJumpers,Perth Wildcats,102,94
+401643275,2024,2024-03-13,Perth Wildcats,Tasmania JackJumpers,84,100
+401644519,2024,2024-03-13,Melbourne United,Illawarra Hawks,100,94
+401648076,2024,2024-03-17,Melbourne United,Tasmania JackJumpers,104,81
+401648077,2024,2024-03-22,Tasmania JackJumpers,Melbourne United,82,77
+401648079,2024,2024-03-24,Melbourne United,Tasmania JackJumpers,91,93
+401648057,2024,2024-03-28,Tasmania JackJumpers,Melbourne United,86,88
+401648078,2024,2024-03-31,Melbourne United,Tasmania JackJumpers,81,83
+401698707,2025,2024-08-29,South East Melbourne Phoenix,Brisbane Bullets,86,92
+401698709,2025,2024-08-31,South East Melbourne Phoenix,Melbourne United,120,121
+401701955,2025,2024-09-04,Adelaide 36ers,Brisbane Bullets,97,96
+401707708,2025,2024-09-07,Tasmania JackJumpers,Brisbane Bullets,76,89
+401707710,2025,2024-09-07,Melbourne United,Cairns Taipans,94,87
+401707707,2025,2024-09-08,South East Melbourne Phoenix,Illawarra Hawks,93,112
+401707728,2025,2024-09-09,Adelaide 36ers,Tasmania JackJumpers,96,64
+401707730,2025,2024-09-09,Cairns Taipans,Sydney Kings,64,82
+401707727,2025,2024-09-10,Illawarra Hawks,Perth Wildcats,93,98
+401707747,2025,2024-09-10,Brisbane Bullets,Melbourne United,111,104
+401707729,2025,2024-09-11,Sydney Kings,South East Melbourne Phoenix,101,113
+401707731,2025,2024-09-11,New Zealand Breakers,Adelaide 36ers,91,98
+401707732,2025,2024-09-12,Melbourne United,Illawarra Hawks,106,100
+401707734,2025,2024-09-13,Sydney Kings,New Zealand Breakers,90,79
+401707748,2025,2024-09-13,Adelaide 36ers,South East Melbourne Phoenix,49,101
+401701811,2025,2024-09-19,Melbourne United,Tasmania JackJumpers,88,79
+401701816,2025,2024-09-20,Perth Wildcats,South East Melbourne Phoenix,106,98
+401701822,2025,2024-09-21,New Zealand Breakers,Brisbane Bullets,91,87
+401701826,2025,2024-09-21,Cairns Taipans,Illawarra Hawks,75,102
+401701809,2025,2024-09-22,Adelaide 36ers,Sydney Kings,94,102
+401701815,2025,2024-09-26,South East Melbourne Phoenix,Melbourne United,84,96
+401701807,2025,2024-09-27,Illawarra Hawks,Brisbane Bullets,113,101
+401701831,2025,2024-09-27,Perth Wildcats,Sydney Kings,87,88
+401701813,2025,2024-09-28,Cairns Taipans,Adelaide 36ers,101,97
+401701836,2025,2024-09-28,Tasmania JackJumpers,Melbourne United,81,72
+401701841,2025,2024-09-29,Sydney Kings,Illawarra Hawks,89,96
+401701845,2025,2024-09-29,New Zealand Breakers,South East Melbourne Phoenix,81,79
+401701828,2025,2024-10-03,Adelaide 36ers,South East Melbourne Phoenix,93,83
+401701819,2025,2024-10-04,Perth Wildcats,Melbourne United,68,97
+401701825,2025,2024-10-04,Cairns Taipans,Tasmania JackJumpers,90,78
+401701824,2025,2024-10-05,Illawarra Hawks,Adelaide 36ers,100,102
+401701829,2025,2024-10-05,Brisbane Bullets,Sydney Kings,82,91
+401701848,2025,2024-10-06,Melbourne United,Cairns Taipans,88,101
+401701869,2025,2024-10-06,Tasmania JackJumpers,Perth Wildcats,84,79
+401701827,2025,2024-10-10,Cairns Taipans,Perth Wildcats,87,90
+401701820,2025,2024-10-11,Adelaide 36ers,Sydney Kings,89,79
+401701810,2025,2024-10-12,South East Melbourne Phoenix,Brisbane Bullets,85,87
+401701818,2025,2024-10-12,Illawarra Hawks,Tasmania JackJumpers,109,76
+401701814,2025,2024-10-13,Sydney Kings,Cairns Taipans,99,73
+401701851,2025,2024-10-13,Melbourne United,Adelaide 36ers,106,79
+401701833,2025,2024-10-17,Brisbane Bullets,New Zealand Breakers,84,73
+401701837,2025,2024-10-18,Tasmania JackJumpers,Sydney Kings,71,80
+401701842,2025,2024-10-19,New Zealand Breakers,Perth Wildcats,89,85
+401701856,2025,2024-10-19,Cairns Taipans,Illawarra Hawks,75,87
+401701808,2025,2024-10-20,Adelaide 36ers,Tasmania JackJumpers,77,73
+401701834,2025,2024-10-20,Melbourne United,South East Melbourne Phoenix,84,93
+401701812,2025,2024-10-24,Illawarra Hawks,Melbourne United,87,92
+401701823,2025,2024-10-24,New Zealand Breakers,South East Melbourne Phoenix,62,88
+401701817,2025,2024-10-25,Adelaide 36ers,Cairns Taipans,99,93
+401701832,2025,2024-10-25,Perth Wildcats,Sydney Kings,87,84
+401701830,2025,2024-10-26,South East Melbourne Phoenix,Illawarra Hawks,82,88
+401701838,2025,2024-10-26,Brisbane Bullets,Tasmania JackJumpers,79,87
+401701821,2025,2024-10-27,Sydney Kings,New Zealand Breakers,89,93
+401701863,2025,2024-10-27,Melbourne United,Cairns Taipans,106,63
+401701843,2025,2024-10-31,Melbourne United,Sydney Kings,87,83
+401701874,2025,2024-11-01,Tasmania JackJumpers,South East Melbourne Phoenix,77,79
+401701879,2025,2024-11-01,Perth Wildcats,Illawarra Hawks,113,105
+401701839,2025,2024-11-02,New Zealand Breakers,Adelaide 36ers,109,82
+401701844,2025,2024-11-02,Cairns Taipans,Brisbane Bullets,88,92
+401701840,2025,2024-11-03,South East Melbourne Phoenix,Perth Wildcats,100,76
+401701857,2025,2024-11-03,Sydney Kings,Tasmania JackJumpers,88,60
+401701889,2025,2024-11-04,Melbourne United,New Zealand Breakers,79,113
+401701850,2025,2024-11-07,Perth Wildcats,Tasmania JackJumpers,88,82
+401701893,2025,2024-11-07,Brisbane Bullets,Melbourne United,103,120
+401701852,2025,2024-11-08,Sydney Kings,South East Melbourne Phoenix,74,69
+401701835,2025,2024-11-09,Melbourne United,Perth Wildcats,106,97
+401701847,2025,2024-11-09,Tasmania JackJumpers,New Zealand Breakers,83,64
+401701853,2025,2024-11-10,Adelaide 36ers,Illawarra Hawks,93,79
+401701884,2025,2024-11-10,South East Melbourne Phoenix,Cairns Taipans,97,74
+401701858,2025,2024-11-15,Tasmania JackJumpers,Brisbane Bullets,95,92
+401701860,2025,2024-11-15,Perth Wildcats,South East Melbourne Phoenix,97,84
+401701846,2025,2024-11-16,Cairns Taipans,New Zealand Breakers,69,77
+401701865,2025,2024-11-16,Illawarra Hawks,Sydney Kings,86,79
+401701870,2025,2024-11-17,Brisbane Bullets,Perth Wildcats,105,84
+401701897,2025,2024-11-17,Melbourne United,Adelaide 36ers,113,93
+401701855,2025,2024-11-28,Illawarra Hawks,New Zealand Breakers,109,71
+401701861,2025,2024-11-29,Cairns Taipans,Sydney Kings,75,81
+401701871,2025,2024-11-29,Perth Wildcats,Brisbane Bullets,117,89
+401701849,2025,2024-11-30,South East Melbourne Phoenix,Illawarra Hawks,103,100
+401701876,2025,2024-11-30,Adelaide 36ers,Tasmania JackJumpers,73,77
+401701883,2025,2024-12-01,Melbourne United,Sydney Kings,101,98
+401701888,2025,2024-12-01,Perth Wildcats,New Zealand Breakers,123,112
+401701881,2025,2024-12-05,New Zealand Breakers,Melbourne United,70,97
+401701895,2025,2024-12-05,Tasmania JackJumpers,Cairns Taipans,99,90
+401701875,2025,2024-12-06,Perth Wildcats,Illawarra Hawks,111,121
+401701902,2025,2024-12-06,Brisbane Bullets,Adelaide 36ers,102,83
+401701862,2025,2024-12-07,South East Melbourne Phoenix,Cairns Taipans,99,94
+401701866,2025,2024-12-07,New Zealand Breakers,Sydney Kings,83,98
+401701867,2025,2024-12-08,Melbourne United,Brisbane Bullets,114,122
+401701932,2025,2024-12-08,Adelaide 36ers,Perth Wildcats,105,115
+401701854,2025,2024-12-12,New Zealand Breakers,Tasmania JackJumpers,76,100
+401701901,2025,2024-12-12,Brisbane Bullets,South East Melbourne Phoenix,116,108
+401701859,2025,2024-12-13,Melbourne United,Illawarra Hawks,93,106
+401701864,2025,2024-12-14,Adelaide 36ers,New Zealand Breakers,111,94
+401701868,2025,2024-12-14,Cairns Taipans,Perth Wildcats,92,128
+401701872,2025,2024-12-15,South East Melbourne Phoenix,Melbourne United,109,97
+401701880,2025,2024-12-15,Sydney Kings,Brisbane Bullets,93,81
+401701906,2025,2024-12-20,New Zealand Breakers,Sydney Kings,84,92
+401701907,2025,2024-12-20,Brisbane Bullets,Cairns Taipans,107,104
+401701911,2025,2024-12-21,South East Melbourne Phoenix,Adelaide 36ers,106,86
+401701919,2025,2024-12-22,Illawarra Hawks,Perth Wildcats,120,88
+401701878,2025,2024-12-23,Melbourne United,Tasmania JackJumpers,91,97
+401701882,2025,2024-12-24,Adelaide 36ers,Brisbane Bullets,90,111
+401701873,2025,2024-12-25,Sydney Kings,Illawarra Hawks,108,111
+401701877,2025,2024-12-25,Tasmania JackJumpers,New Zealand Breakers,97,82
+401701886,2025,2024-12-26,Cairns Taipans,Melbourne United,66,76
+401701891,2025,2024-12-27,Brisbane Bullets,Illawarra Hawks,84,102
+401701945,2025,2024-12-28,Adelaide 36ers,Perth Wildcats,92,116
+401701885,2025,2024-12-29,Tasmania JackJumpers,Brisbane Bullets,95,86
+401701915,2025,2024-12-30,Sydney Kings,Adelaide 36ers,96,111
+401701896,2025,2024-12-31,Illawarra Hawks,South East Melbourne Phoenix,105,110
+401701900,2025,2024-12-31,Cairns Taipans,New Zealand Breakers,68,92
+401701887,2025,2025-01-02,Sydney Kings,South East Melbourne Phoenix,110,101
+401701892,2025,2025-01-03,Illawarra Hawks,Cairns Taipans,105,108
+401701890,2025,2025-01-04,Adelaide 36ers,Melbourne United,100,81
+401701928,2025,2025-01-04,Brisbane Bullets,Sydney Kings,86,91
+401701899,2025,2025-01-05,Tasmania JackJumpers,South East Melbourne Phoenix,91,105
+401701933,2025,2025-01-05,New Zealand Breakers,Perth Wildcats,86,96
+401701941,2025,2025-01-07,Illawarra Hawks,Tasmania JackJumpers,89,84
+401701920,2025,2025-01-08,Brisbane Bullets,New Zealand Breakers,83,74
+401701905,2025,2025-01-09,Sydney Kings,Melbourne United,88,90
+401701947,2025,2025-01-10,Tasmania JackJumpers,Adelaide 36ers,104,103
+401701924,2025,2025-01-11,South East Melbourne Phoenix,Brisbane Bullets,105,86
+401701948,2025,2025-01-11,Illawarra Hawks,New Zealand Breakers,108,100
+401701894,2025,2025-01-12,Sydney Kings,Cairns Taipans,91,87
+401701898,2025,2025-01-12,Tasmania JackJumpers,Perth Wildcats,73,105
+401701910,2025,2025-01-13,New Zealand Breakers,Melbourne United,89,91
+401701937,2025,2025-01-13,Adelaide 36ers,Illawarra Hawks,91,88
+401701916,2025,2025-01-14,Cairns Taipans,South East Melbourne Phoenix,102,113
+401701944,2025,2025-01-15,Brisbane Bullets,Perth Wildcats,85,112
+401701903,2025,2025-01-16,New Zealand Breakers,Tasmania JackJumpers,85,75
+401701909,2025,2025-01-17,Perth Wildcats,Adelaide 36ers,110,103
+401701925,2025,2025-01-17,Brisbane Bullets,Cairns Taipans,80,111
+401701908,2025,2025-01-18,South East Melbourne Phoenix,New Zealand Breakers,102,89
+401701935,2025,2025-01-18,Illawarra Hawks,Melbourne United,117,95
+401701912,2025,2025-01-19,Sydney Kings,Tasmania JackJumpers,88,77
+401701918,2025,2025-01-19,Cairns Taipans,Adelaide 36ers,75,99
+401701913,2025,2025-01-20,Illawarra Hawks,Brisbane Bullets,121,87
+401701923,2025,2025-01-22,South East Melbourne Phoenix,Sydney Kings,92,103
+401701926,2025,2025-01-22,Perth Wildcats,Melbourne United,93,99
+401701931,2025,2025-01-23,Cairns Taipans,Illawarra Hawks,100,94
+401701922,2025,2025-01-24,Sydney Kings,Adelaide 36ers,96,105
+401701936,2025,2025-01-24,New Zealand Breakers,Brisbane Bullets,87,93
+401701914,2025,2025-01-25,South East Melbourne Phoenix,Tasmania JackJumpers,116,80
+401701930,2025,2025-01-25,Perth Wildcats,Cairns Taipans,116,125
+401701904,2025,2025-01-26,Brisbane Bullets,Melbourne United,88,115
+401701921,2025,2025-01-26,Adelaide 36ers,New Zealand Breakers,94,78
+401701949,2025,2025-01-30,Tasmania JackJumpers,Illawarra Hawks,78,102
+401701939,2025,2025-01-31,Adelaide 36ers,Brisbane Bullets,89,92
+401701950,2025,2025-01-31,Perth Wildcats,South East Melbourne Phoenix,100,99
+401701917,2025,2025-02-01,Melbourne United,Tasmania JackJumpers,94,92
+401701929,2025,2025-02-01,New Zealand Breakers,Cairns Taipans,99,92
+401701927,2025,2025-02-02,South East Melbourne Phoenix,Adelaide 36ers,105,99
+401701934,2025,2025-02-02,Sydney Kings,Perth Wildcats,97,104
+401701951,2025,2025-02-05,New Zealand Breakers,Illawarra Hawks,82,96
+401701943,2025,2025-02-06,Cairns Taipans,Brisbane Bullets,100,88
+401701938,2025,2025-02-07,Illawarra Hawks,Sydney Kings,95,75
+401701940,2025,2025-02-07,Perth Wildcats,Adelaide 36ers,112,104
+401701942,2025,2025-02-08,Tasmania JackJumpers,Cairns Taipans,90,83
+401701952,2025,2025-02-08,Melbourne United,South East Melbourne Phoenix,103,93
+401757616,2025,2025-02-11,Perth Wildcats,South East Melbourne Phoenix,122,105
+401757611,2025,2025-02-13,Sydney Kings,Adelaide 36ers,88,95
+401758841,2025,2025-02-16,South East Melbourne Phoenix,Adelaide 36ers,85,75
+401759251,2025,2025-02-27,Melbourne United,Perth Wildcats,105,93
+401760016,2025,2025-02-28,Illawarra Hawks,South East Melbourne Phoenix,101,94
+401759250,2025,2025-03-01,Perth Wildcats,Melbourne United,96,89
+401760017,2025,2025-03-02,South East Melbourne Phoenix,Illawarra Hawks,101,94
+401759996,2025,2025-03-04,Melbourne United,Perth Wildcats,113,112
+401759985,2025,2025-03-05,Illawarra Hawks,South East Melbourne Phoenix,126,96
+401762782,2025,2025-03-08,Illawarra Hawks,Melbourne United,88,96
+401762783,2025,2025-03-12,Melbourne United,Illawarra Hawks,100,102
+401762784,2025,2025-03-16,Illawarra Hawks,Melbourne United,77,83
+401762785,2025,2025-03-19,Melbourne United,Illawarra Hawks,71,80
+401762786,2025,2025-03-23,Illawarra Hawks,Melbourne United,114,104
+401787514,2026,2025-09-18,Tasmania JackJumpers,Melbourne United,84,88
+401787484,2026,2025-09-19,New Zealand Breakers,Brisbane Bullets,95,104
+401787485,2026,2025-09-20,South East Melbourne Phoenix,Cairns Taipans,114,77
+401787486,2026,2025-09-20,Perth Wildcats,Tasmania JackJumpers,72,75
+401787487,2026,2025-09-21,Melbourne United,New Zealand Breakers,114,82
+401787488,2026,2025-09-25,Melbourne United,South East Melbourne Phoenix,103,83
+401787489,2026,2025-09-26,Cairns Taipans,Brisbane Bullets,83,82
+401787490,2026,2025-09-27,New Zealand Breakers,Perth Wildcats,78,89
+401787491,2026,2025-09-27,Illawarra Hawks,Tasmania JackJumpers,86,91
+401787492,2026,2025-09-28,Sydney Kings,Cairns Taipans,74,77
+401787493,2026,2025-09-28,Adelaide 36ers,Brisbane Bullets,87,80
+401787494,2026,2025-10-02,Cairns Taipans,Adelaide 36ers,79,110
+401787495,2026,2025-10-02,Perth Wildcats,Illawarra Hawks,92,84
+401787496,2026,2025-10-04,Sydney Kings,New Zealand Breakers,97,75
+401787497,2026,2025-10-04,Brisbane Bullets,Tasmania JackJumpers,82,84
+401787498,2026,2025-10-08,New Zealand Breakers,Illawarra Hawks,117,88
+401787499,2026,2025-10-08,Sydney Kings,Melbourne United,93,107
+401787500,2026,2025-10-09,Adelaide 36ers,Tasmania JackJumpers,98,89
+401787501,2026,2025-10-10,Cairns Taipans,Perth Wildcats,77,80
+401787502,2026,2025-10-11,Illawarra Hawks,Brisbane Bullets,116,89
+401787503,2026,2025-10-11,Adelaide 36ers,Sydney Kings,79,103
+401787504,2026,2025-10-12,New Zealand Breakers,South East Melbourne Phoenix,81,87
+401787505,2026,2025-10-12,Melbourne United,Cairns Taipans,95,60
+401787506,2026,2025-10-15,Tasmania JackJumpers,Sydney Kings,86,70
+401787507,2026,2025-10-15,Perth Wildcats,Brisbane Bullets,93,110
+401787508,2026,2025-10-16,Adelaide 36ers,South East Melbourne Phoenix,88,71
+401787509,2026,2025-10-17,New Zealand Breakers,Tasmania JackJumpers,82,65
+401787510,2026,2025-10-17,Brisbane Bullets,Melbourne United,86,95
+401787511,2026,2025-10-18,Cairns Taipans,Adelaide 36ers,86,91
+401787512,2026,2025-10-18,South East Melbourne Phoenix,Illawarra Hawks,116,76
+401787513,2026,2025-10-19,Melbourne United,New Zealand Breakers,104,88
+401787515,2026,2025-10-19,Sydney Kings,Perth Wildcats,94,72
+401787516,2026,2025-10-22,Cairns Taipans,Perth Wildcats,78,110
+401787517,2026,2025-10-23,New Zealand Breakers,Brisbane Bullets,83,84
+401787518,2026,2025-10-23,South East Melbourne Phoenix,Sydney Kings,112,95
+401787519,2026,2025-10-24,Cairns Taipans,Melbourne United,67,94
+401787520,2026,2025-10-25,Brisbane Bullets,South East Melbourne Phoenix,86,109
+401787522,2026,2025-10-25,Perth Wildcats,Illawarra Hawks,84,85
+401787521,2026,2025-10-26,Melbourne United,Adelaide 36ers,81,80
+401787523,2026,2025-10-26,Sydney Kings,Tasmania JackJumpers,89,90
+401787524,2026,2025-10-29,Tasmania JackJumpers,Perth Wildcats,84,95
+401787526,2026,2025-10-30,Brisbane Bullets,Cairns Taipans,113,85
+401787528,2026,2025-10-31,Illawarra Hawks,New Zealand Breakers,60,102
+401787530,2026,2025-11-01,Tasmania JackJumpers,Cairns Taipans,69,75
+401787532,2026,2025-11-01,Brisbane Bullets,Sydney Kings,79,116
+401787534,2026,2025-11-02,South East Melbourne Phoenix,Perth Wildcats,94,89
+401787536,2026,2025-11-02,Adelaide 36ers,Illawarra Hawks,90,88
+401787539,2026,2025-11-03,Melbourne United,Sydney Kings,92,95
+401787541,2026,2025-11-05,Illawarra Hawks,Melbourne United,107,93
+401787525,2026,2025-11-06,Tasmania JackJumpers,South East Melbourne Phoenix,102,103
+401787543,2026,2025-11-06,New Zealand Breakers,Adelaide 36ers,79,83
+401787527,2026,2025-11-07,Cairns Taipans,Illawarra Hawks,90,107
+401787529,2026,2025-11-08,Tasmania JackJumpers,Brisbane Bullets,81,83
+401787531,2026,2025-11-08,South East Melbourne Phoenix,Melbourne United,81,92
+401787533,2026,2025-11-09,Adelaide 36ers,Perth Wildcats,87,94
+401787535,2026,2025-11-09,Sydney Kings,New Zealand Breakers,79,72
+401787537,2026,2025-11-12,Brisbane Bullets,New Zealand Breakers,84,113
+401787538,2026,2025-11-13,Tasmania JackJumpers,Adelaide 36ers,86,97
+401787540,2026,2025-11-14,Cairns Taipans,South East Melbourne Phoenix,90,101
+401787542,2026,2025-11-15,Melbourne United,Brisbane Bullets,99,93
+401787544,2026,2025-11-15,Perth Wildcats,New Zealand Breakers,88,75
+401787546,2026,2025-11-16,Illawarra Hawks,Sydney Kings,71,98
+401787548,2026,2025-11-16,Adelaide 36ers,Cairns Taipans,105,101
+401787550,2026,2025-11-19,Adelaide 36ers,Illawarra Hawks,97,85
+401787552,2026,2025-11-20,Brisbane Bullets,South East Melbourne Phoenix,76,103
+401787554,2026,2025-11-21,Illawarra Hawks,Melbourne United,102,105
+401787556,2026,2025-11-21,Perth Wildcats,Tasmania JackJumpers,101,95
+401787558,2026,2025-11-22,Cairns Taipans,New Zealand Breakers,96,102
+401787560,2026,2025-11-22,South East Melbourne Phoenix,Adelaide 36ers,81,94
+401787545,2026,2025-11-23,Melbourne United,Perth Wildcats,98,87
+401787562,2026,2025-11-23,Tasmania JackJumpers,Sydney Kings,104,81
+401787547,2026,2025-12-03,New Zealand Breakers,Sydney Kings,95,90
+401787549,2026,2025-12-04,Illawarra Hawks,South East Melbourne Phoenix,113,109
+401787551,2026,2025-12-04,Perth Wildcats,Melbourne United,96,84
+401787553,2026,2025-12-05,Adelaide 36ers,Brisbane Bullets,90,65
+401787555,2026,2025-12-06,New Zealand Breakers,Tasmania JackJumpers,99,86
+401787557,2026,2025-12-06,Illawarra Hawks,Cairns Taipans,76,93
+401787559,2026,2025-12-07,South East Melbourne Phoenix,Melbourne United,111,86
+401787561,2026,2025-12-07,Perth Wildcats,Adelaide 36ers,94,95
+401787563,2026,2025-12-10,South East Melbourne Phoenix,Tasmania JackJumpers,81,89
+401787564,2026,2025-12-11,Illawarra Hawks,Brisbane Bullets,100,85
+401787565,2026,2025-12-12,Adelaide 36ers,Melbourne United,114,105
+401787566,2026,2025-12-12,Perth Wildcats,Sydney Kings,79,108
+401787567,2026,2025-12-13,Cairns Taipans,Tasmania JackJumpers,68,81
+401787568,2026,2025-12-13,South East Melbourne Phoenix,New Zealand Breakers,92,80
+401787569,2026,2025-12-14,Melbourne United,Sydney Kings,86,92
+401787571,2026,2025-12-14,Brisbane Bullets,Perth Wildcats,62,86
+401787570,2026,2025-12-17,Sydney Kings,Adelaide 36ers,97,93
+401787572,2026,2025-12-18,Melbourne United,Illawarra Hawks,97,75
+401787573,2026,2025-12-18,Perth Wildcats,South East Melbourne Phoenix,76,77
+401787576,2026,2025-12-19,Cairns Taipans,New Zealand Breakers,99,95
+401787579,2026,2025-12-20,Illawarra Hawks,Adelaide 36ers,78,84
+401787582,2026,2025-12-20,South East Melbourne Phoenix,Brisbane Bullets,107,78
+401787583,2026,2025-12-21,Tasmania JackJumpers,Perth Wildcats,85,94
+401787588,2026,2025-12-21,Sydney Kings,Cairns Taipans,119,77
+401787591,2026,2025-12-22,Brisbane Bullets,New Zealand Breakers,99,85
+401787594,2026,2025-12-23,Melbourne United,Tasmania JackJumpers,73,92
+401787597,2026,2025-12-24,Adelaide 36ers,Cairns Taipans,93,73
+401824246,2026,2025-12-25,Sydney Kings,Illawarra Hawks,108,84
+401787602,2026,2025-12-26,Tasmania JackJumpers,New Zealand Breakers,80,81
+401787574,2026,2025-12-27,Brisbane Bullets,Melbourne United,87,92
+401787577,2026,2025-12-28,Adelaide 36ers,Perth Wildcats,95,84
+401787580,2026,2025-12-29,Tasmania JackJumpers,South East Melbourne Phoenix,87,84
+401787584,2026,2025-12-30,Sydney Kings,Brisbane Bullets,95,70
+401787586,2026,2025-12-31,Illawarra Hawks,Tasmania JackJumpers,92,90
+401787589,2026,2025-12-31,Cairns Taipans,South East Melbourne Phoenix,96,111
+401787592,2026,2026-01-01,Brisbane Bullets,Perth Wildcats,75,95
+401787595,2026,2026-01-02,Adelaide 36ers,Sydney Kings,85,79
+401787598,2026,2026-01-03,Illawarra Hawks,Cairns Taipans,96,78
+401787600,2026,2026-01-03,Tasmania JackJumpers,Melbourne United,84,75
+401787575,2026,2026-01-04,New Zealand Breakers,Perth Wildcats,91,99
+401787578,2026,2026-01-04,Brisbane Bullets,Adelaide 36ers,86,97
+401787581,2026,2026-01-05,Sydney Kings,South East Melbourne Phoenix,117,124
+401787585,2026,2026-01-07,Melbourne United,Cairns Taipans,92,93
+401787587,2026,2026-01-08,South East Melbourne Phoenix,Illawarra Hawks,124,113
+401787590,2026,2026-01-09,New Zealand Breakers,Sydney Kings,62,103
+401787593,2026,2026-01-09,Adelaide 36ers,Tasmania JackJumpers,72,80
+401787599,2026,2026-01-10,South East Melbourne Phoenix,Perth Wildcats,97,107
+401787601,2026,2026-01-11,Sydney Kings,Melbourne United,97,94
+401787605,2026,2026-01-11,Illawarra Hawks,New Zealand Breakers,96,101
+401787596,2026,2026-01-12,Cairns Taipans,Brisbane Bullets,88,83
+401787609,2026,2026-01-15,Sydney Kings,Brisbane Bullets,95,80
+401787611,2026,2026-01-16,Perth Wildcats,Illawarra Hawks,92,87
+401787616,2026,2026-01-17,Cairns Taipans,New Zealand Breakers,86,104
+401787617,2026,2026-01-17,Melbourne United,Tasmania JackJumpers,79,77
+401787620,2026,2026-01-18,Adelaide 36ers,South East Melbourne Phoenix,89,108
+401787621,2026,2026-01-21,Melbourne United,Brisbane Bullets,98,66
+401787626,2026,2026-01-21,South East Melbourne Phoenix,New Zealand Breakers,123,116
+401787631,2026,2026-01-22,Sydney Kings,Tasmania JackJumpers,105,94
+401787632,2026,2026-01-22,Perth Wildcats,Cairns Taipans,106,69
+401787603,2026,2026-01-23,New Zealand Breakers,Adelaide 36ers,110,112
+401787606,2026,2026-01-24,South East Melbourne Phoenix,Cairns Taipans,118,91
+401787608,2026,2026-01-24,Tasmania JackJumpers,Illawarra Hawks,91,101
+401787612,2026,2026-01-25,Sydney Kings,Adelaide 36ers,106,101
+401787614,2026,2026-01-25,Perth Wildcats,Melbourne United,73,74
+401787618,2026,2026-01-26,Brisbane Bullets,Illawarra Hawks,75,113
+401787622,2026,2026-01-28,Brisbane Bullets,Adelaide 36ers,74,107
+401787624,2026,2026-01-28,Perth Wildcats,South East Melbourne Phoenix,101,93
+401787627,2026,2026-01-29,Sydney Kings,Illawarra Hawks,122,104
+401787604,2026,2026-01-30,Cairns Taipans,Tasmania JackJumpers,96,93
+401787630,2026,2026-01-30,New Zealand Breakers,Melbourne United,97,95
+401787607,2026,2026-01-31,Adelaide 36ers,South East Melbourne Phoenix,77,97
+401787610,2026,2026-01-31,Illawarra Hawks,Perth Wildcats,99,106
+401787613,2026,2026-02-01,Tasmania JackJumpers,New Zealand Breakers,91,89
+401787615,2026,2026-02-01,Cairns Taipans,Sydney Kings,92,106
+401787619,2026,2026-02-05,New Zealand Breakers,South East Melbourne Phoenix,83,114
+401787623,2026,2026-02-05,Illawarra Hawks,Adelaide 36ers,100,99
+401787625,2026,2026-02-06,Tasmania JackJumpers,Brisbane Bullets,114,70
+401787628,2026,2026-02-06,Perth Wildcats,Cairns Taipans,98,84
+401787629,2026,2026-02-07,New Zealand Breakers,Illawarra Hawks,106,95
+401787633,2026,2026-02-07,Melbourne United,Adelaide 36ers,76,87
+401787634,2026,2026-02-08,South East Melbourne Phoenix,Sydney Kings,88,114
+401787635,2026,2026-02-08,Brisbane Bullets,Cairns Taipans,72,81
+401787636,2026,2026-02-12,Cairns Taipans,Melbourne United,85,89
+401787637,2026,2026-02-13,Illawarra Hawks,Sydney Kings,94,120
+401787638,2026,2026-02-13,Perth Wildcats,Brisbane Bullets,94,75
+401787639,2026,2026-02-14,Adelaide 36ers,New Zealand Breakers,92,89
+401787640,2026,2026-02-14,South East Melbourne Phoenix,Tasmania JackJumpers,120,104
+401787641,2026,2026-02-15,Melbourne United,Illawarra Hawks,91,100
+401787642,2026,2026-02-15,Sydney Kings,Perth Wildcats,102,84
+401787643,2026,2026-02-18,Tasmania JackJumpers,Illawarra Hawks,70,103
+401787644,2026,2026-02-19,New Zealand Breakers,Cairns Taipans,115,84
+401787645,2026,2026-02-19,Melbourne United,South East Melbourne Phoenix,95,91
+401787646,2026,2026-02-20,Brisbane Bullets,Sydney Kings,77,117
+401787647,2026,2026-02-20,Perth Wildcats,Adelaide 36ers,86,74
+401858632,2026,2026-02-22,Adelaide 36ers,New Zealand Breakers,107,111
+401862001,2026,2026-03-04,South East Melbourne Phoenix,Perth Wildcats,111,94
+401862002,2026,2026-03-05,Melbourne United,Tasmania JackJumpers,82,68
+401863534,2026,2026-03-07,Perth Wildcats,Melbourne United,95,77
+401863486,2026,2026-03-10,Adelaide 36ers,South East Melbourne Phoenix,104,97
+401863731,2026,2026-03-11,Sydney Kings,Perth Wildcats,105,104
+401863501,2026,2026-03-14,South East Melbourne Phoenix,Adelaide 36ers,101,92
+401863732,2026,2026-03-14,Perth Wildcats,Sydney Kings,75,89
+401863488,2026,2026-03-17,Adelaide 36ers,South East Melbourne Phoenix,108,96
+401865150,2026,2026-03-21,Sydney Kings,Adelaide 36ers,112,68
+401865147,2026,2026-03-27,Adelaide 36ers,Sydney Kings,91,89
+401865148,2026,2026-03-29,Sydney Kings,Adelaide 36ers,106,93
+401865149,2026,2026-04-01,Adelaide 36ers,Sydney Kings,92,91
+401865270,2026,2026-04-05,Sydney Kings,Adelaide 36ers,113,101
+401881692,2027,2026-08-22,Perth Wildcats,Cairns Taipans,102,87
+401885159,2027,2026-08-22,South East Melbourne Phoenix,Melbourne United,91,89
+401885515,2027,2026-08-27,South East Melbourne Phoenix,Cairns Taipans,95,99
+401881691,2027,2026-08-29,Melbourne United,Cairns Taipans,113,97
+401875411,2027,2026-09-02,Sydney Kings,South East Melbourne Phoenix,84,101
+401875415,2027,2026-09-02,Cairns Taipans,Perth Wildcats,85,82
+401875413,2027,2026-09-03,Brisbane Bullets,Tasmania JackJumpers,112,91
+401875414,2027,2026-09-03,Illawarra Hawks,Adelaide 36ers,100,99
+401875405,2027,2026-09-04,Perth Wildcats,Melbourne United,82,97
+401875406,2027,2026-09-04,New Zealand Breakers,Sydney Kings,74,95
+401875410,2027,2026-09-05,South East Melbourne Phoenix,Brisbane Bullets,113,105
+401875412,2027,2026-09-05,Adelaide 36ers,Cairns Taipans,112,86
+401875404,2027,2026-09-06,Tasmania JackJumpers,New Zealand Breakers,86,96
+401875409,2027,2026-09-06,Melbourne United,Illawarra Hawks,103,98
+401912367,2027,2026-09-08,South East Melbourne Phoenix,New Zealand Breakers,100,103
+401913070,2027,2026-09-10,Melbourne United,New Zealand Breakers,86,90
+401907769,2027,2026-09-12,Brisbane Bullets,Cairns Taipans,98,129
+401915913,2027,2026-09-12,Tasmania JackJumpers,Sydney Kings,98,98
+401875243,2027,2026-09-19,Perth Wildcats,South East Melbourne Phoenix,79,100
+401875251,2027,2026-09-19,Melbourne United,Adelaide 36ers,95,97
+401875242,2027,2026-09-20,Sydney Kings,Cairns Taipans,111,90
+401875263,2027,2026-09-20,New Zealand Breakers,Illawarra Hawks,95,81
+401875253,2027,2026-09-21,Tasmania JackJumpers,South East Melbourne Phoenix,96,91
+401875244,2027,2026-09-22,Brisbane Bullets,New Zealand Breakers,88,85
+401875241,2027,2026-09-23,Cairns Taipans,Tasmania JackJumpers,93,87
+401875245,2027,2026-09-24,Perth Wildcats,Adelaide 36ers,98,97
+401875267,2027,2026-09-24,South East Melbourne Phoenix,Melbourne United,61,86
+401875252,2027,2026-09-25,Brisbane Bullets,Illawarra Hawks,103,95
+401875254,2027,2026-09-26,Perth Wildcats,New Zealand Breakers,97,93
+401875257,2027,2026-09-27,Adelaide 36ers,Cairns Taipans,83,69
+401875277,2027,2026-09-27,Sydney Kings,Illawarra Hawks,121,100
+401875246,2027,2026-09-30,New Zealand Breakers,Cairns Taipans,98,75
+401875279,2027,2026-09-30,Sydney Kings,Brisbane Bullets,93,78
+401875255,2027,2026-10-01,Tasmania JackJumpers,Melbourne United,84,82
+401875256,2027,2026-10-02,Illawarra Hawks,Adelaide 36ers,114,92
+401875287,2027,2026-10-02,Perth Wildcats,South East Melbourne Phoenix,92,88
+401875250,2027,2026-10-03,Brisbane Bullets,Tasmania JackJumpers,99,109
+401875260,2027,2026-10-03,Melbourne United,Cairns Taipans,95,107
+401875248,2027,2026-10-04,Adelaide 36ers,New Zealand Breakers,72,88
+401875262,2027,2026-10-04,South East Melbourne Phoenix,Illawarra Hawks,113,96
+401875259,2027,2026-10-07,Adelaide 36ers,Melbourne United,91,96
+401875265,2027,2026-10-08,Cairns Taipans,Brisbane Bullets,97,91
+401875247,2027,2026-10-09,Illawarra Hawks,Tasmania JackJumpers,112,122
+401875266,2027,2026-10-10,South East Melbourne Phoenix,Melbourne United,99,104
+401875268,2027,2026-10-10,Perth Wildcats,New Zealand Breakers,100,84
+401875249,2027,2026-10-11,Sydney Kings,Adelaide 36ers,78,84
+401875258,2027,2026-10-11,Illawarra Hawks,Cairns Taipans,100,110
+401875269,2027,2026-10-14,Sydney Kings,New Zealand Breakers,101,102
+401875261,2027,2026-10-15,Brisbane Bullets,South East Melbourne Phoenix,115,105
+401875264,2027,2026-10-16,Tasmania JackJumpers,Adelaide 36ers,88,94
+401875270,2027,2026-10-17,South East Melbourne Phoenix,Cairns Taipans,115,83
+401875271,2027,2026-10-17,Sydney Kings,Perth Wildcats,102,81
+401875272,2027,2026-10-18,Melbourne United,Illawarra Hawks,89,91
+401875281,2027,2026-10-18,Tasmania JackJumpers,New Zealand Breakers,98,92
+401875282,2027,2026-10-21,Tasmania JackJumpers,Brisbane Bullets,106,85
+401875283,2027,2026-10-22,Illawarra Hawks,Sydney Kings,82,108
+401875274,2027,2026-10-23,Perth Wildcats,Melbourne United,103,102
+401875273,2027,2026-10-24,Illawarra Hawks,Brisbane Bullets,81,98
+401875275,2027,2026-10-24,South East Melbourne Phoenix,Adelaide 36ers,108,94
+401875276,2027,2026-10-25,Cairns Taipans,New Zealand Breakers,86,84
+401875284,2027,2026-10-25,Melbourne United,Sydney Kings,105,95
+401875292,2027,2026-10-28,Perth Wildcats,Sydney Kings,91,99
+401875280,2027,2026-10-29,Brisbane Bullets,Cairns Taipans,85,107
+401875278,2027,2026-10-30,Tasmania JackJumpers,Sydney Kings,68,71
+401875293,2027,2026-10-30,New Zealand Breakers,Adelaide 36ers,101,108
+401875285,2027,2026-10-31,Perth Wildcats,Illawarra Hawks,98,105
+401875291,2027,2026-10-31,Cairns Taipans,Melbourne United,97,113
+401875288,2027,2026-11-01,Adelaide 36ers,Brisbane Bullets,89,96
+401875313,2027,2026-11-01,South East Melbourne Phoenix,Tasmania JackJumpers,89,98
+401875301,2027,2026-11-02,Melbourne United,New Zealand Breakers,94,74
+401875290,2027,2026-11-04,Brisbane Bullets,Perth Wildcats,109,104
+401875295,2027,2026-11-05,Cairns Taipans,Illawarra Hawks,95,107
+401875294,2027,2026-11-06,Tasmania JackJumpers,New Zealand Breakers,79,77
+401875286,2027,2026-11-07,Melbourne United,Brisbane Bullets,120,92
+401875289,2027,2026-11-07,Adelaide 36ers,Illawarra Hawks,106,78
+401875296,2027,2026-11-08,Perth Wildcats,Cairns Taipans,92,100
+401875307,2027,2026-11-08,Sydney Kings,South East Melbourne Phoenix,110,99
+401875326,2027,2026-11-11,South East Melbourne Phoenix,Illawarra Hawks,110,120
+401875297,2027,2026-11-12,Perth Wildcats,Tasmania JackJumpers,98,92
+401875328,2027,2026-11-12,Adelaide 36ers,Melbourne United,101,93
+401875299,2027,2026-11-13,Cairns Taipans,Sydney Kings,84,82
+401875310,2027,2026-11-13,New Zealand Breakers,Brisbane Bullets,94,90
+401875302,2027,2026-11-14,Perth Wildcats,Illawarra Hawks,111,100
+401875356,2027,2026-11-14,Melbourne United,South East Melbourne Phoenix,102,95
+401875298,2027,2026-11-15,Sydney Kings,New Zealand Breakers,111,102
+401875300,2027,2026-11-15,Brisbane Bullets,Tasmania JackJumpers,92,104
+401875306,2027,2026-11-18,New Zealand Breakers,South East Melbourne Phoenix,96,101
+401875305,2027,2026-11-19,Illawarra Hawks,Adelaide 36ers,103,97
+401875351,2027,2026-11-20,Cairns Taipans,Perth Wildcats,98,90
+401875314,2027,2026-11-21,Melbourne United,New Zealand Breakers,94,91
+401875338,2027,2026-11-21,Tasmania JackJumpers,Illawarra Hawks,95,82
+401875309,2027,2026-11-22,Brisbane Bullets,Sydney Kings,115,104
+401875315,2027,2026-11-22,South East Melbourne Phoenix,Cairns Taipans,92,95

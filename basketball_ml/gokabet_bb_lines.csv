@@ -1,0 +1,811 @@
+goka_game_id,kickoff_wat,ts,region,competition,home,away,market,line,yes_odds,no_odds,bm_total_line,bm_home_prob
+31782875,2026-12-06 14:00,1796562000,Finland,1st Division - Women,Team Lemkem Lahti (Wom),Feeniks Basket Forssa (Wom),H1,30,1.8,1.8,,0.5892
+31782875,2026-12-06 14:00,1796562000,Finland,1st Division - Women,Team Lemkem Lahti (Wom),Feeniks Basket Forssa (Wom),H1,35,4.1,1.15,,0.5892
+31782875,2026-12-06 14:00,1796562000,Finland,1st Division - Women,Team Lemkem Lahti (Wom),Feeniks Basket Forssa (Wom),H1,40,8.0,1.01,,0.5892
+31782875,2026-12-06 14:00,1796562000,Finland,1st Division - Women,Team Lemkem Lahti (Wom),Feeniks Basket Forssa (Wom),Q1,18,4.1,1.15,,0.5892
+31782875,2026-12-06 14:00,1796562000,Finland,1st Division - Women,Team Lemkem Lahti (Wom),Feeniks Basket Forssa (Wom),Q1,22,8.5,1.001,,0.5892
+31651392,2026-12-06 14:30,1796563800,Turkiye,TBL,Darussafaka SK,Gaziantep Basketbol,H1,30,1.16,4.57,160.5,0.1343
+31651392,2026-12-06 14:30,1796563800,Turkiye,TBL,Darussafaka SK,Gaziantep Basketbol,H1,35,1.72,2.0,160.5,0.1343
+31651392,2026-12-06 14:30,1796563800,Turkiye,TBL,Darussafaka SK,Gaziantep Basketbol,H1,40,3.75,1.23,160.5,0.1343
+31651392,2026-12-06 14:30,1796563800,Turkiye,TBL,Darussafaka SK,Gaziantep Basketbol,Q1,18,2.15,1.62,160.5,0.1343
+31651392,2026-12-06 14:30,1796563800,Turkiye,TBL,Darussafaka SK,Gaziantep Basketbol,Q1,22,6.15,1.09,160.5,0.1343
+31651392,2026-12-06 14:30,1796563800,Turkiye,TBL,Darussafaka SK,Gaziantep Basketbol,Q1,25,12.5,1.008,160.5,0.1343
+31651390,2026-12-06 14:30,1796563800,Turkiye,TBL,Yalova Haremspor,Mersin MSK,H1,30,1.16,4.57,161.0,0.9101
+31651390,2026-12-06 14:30,1796563800,Turkiye,TBL,Yalova Haremspor,Mersin MSK,H1,35,1.65,2.1,161.0,0.9101
+31651390,2026-12-06 14:30,1796563800,Turkiye,TBL,Yalova Haremspor,Mersin MSK,H1,40,3.4,1.27,161.0,0.9101
+31651390,2026-12-06 14:30,1796563800,Turkiye,TBL,Yalova Haremspor,Mersin MSK,Q1,18,2.3,1.55,161.0,0.9101
+31651390,2026-12-06 14:30,1796563800,Turkiye,TBL,Yalova Haremspor,Mersin MSK,Q1,22,6.7,1.075,161.0,0.9101
+31651390,2026-12-06 14:30,1796563800,Turkiye,TBL,Yalova Haremspor,Mersin MSK,Q1,25,13.0,1.007,161.0,0.9101
+31725868,2026-12-06 15:00,1796565600,Greece,A1 - Women,AEO Proteas Voulas (Wom),Olympiacos Piraeus BC (Wom),H1,30,1.33,3.05,151.5,0.0857
+31725868,2026-12-06 15:00,1796565600,Greece,A1 - Women,AEO Proteas Voulas (Wom),Olympiacos Piraeus BC (Wom),H1,35,2.35,1.53,151.5,0.0857
+31725868,2026-12-06 15:00,1796565600,Greece,A1 - Women,AEO Proteas Voulas (Wom),Olympiacos Piraeus BC (Wom),H1,40,5.85,1.1,151.5,0.0857
+31725868,2026-12-06 15:00,1796565600,Greece,A1 - Women,AEO Proteas Voulas (Wom),Olympiacos Piraeus BC (Wom),Q1,18,2.45,1.48,151.5,0.0857
+31725868,2026-12-06 15:00,1796565600,Greece,A1 - Women,AEO Proteas Voulas (Wom),Olympiacos Piraeus BC (Wom),Q1,22,7.5,1.055,151.5,0.0857
+31758845,2026-12-06 15:00,1796565600,France,LFB - Women,BC la Tronche Meylan (Wom),ESB Villeneuve D'Ascq (Wom),H1,30,1.4,2.6,143.0,0.2873
+31758845,2026-12-06 15:00,1796565600,France,LFB - Women,BC la Tronche Meylan (Wom),ESB Villeneuve D'Ascq (Wom),H1,35,2.68,1.4,143.0,0.2873
+31758845,2026-12-06 15:00,1796565600,France,LFB - Women,BC la Tronche Meylan (Wom),ESB Villeneuve D'Ascq (Wom),H1,40,6.8,1.05,143.0,0.2873
+31758845,2026-12-06 15:00,1796565600,France,LFB - Women,BC la Tronche Meylan (Wom),ESB Villeneuve D'Ascq (Wom),Q1,18,2.8,1.38,143.0,0.2873
+31758845,2026-12-06 15:00,1796565600,France,LFB - Women,BC la Tronche Meylan (Wom),ESB Villeneuve D'Ascq (Wom),Q1,22,7.5,1.035,143.0,0.2873
+31808047,2026-12-06 15:00,1796565600,Turkiye,TKBSL - Women,Besiktas JK (Wom),Emlak Konut SK (Wom),H1,30,1.35,2.65,146.0,0.8879
+31808047,2026-12-06 15:00,1796565600,Turkiye,TKBSL - Women,Besiktas JK (Wom),Emlak Konut SK (Wom),H1,35,2.45,1.42,146.0,0.8879
+31808047,2026-12-06 15:00,1796565600,Turkiye,TKBSL - Women,Besiktas JK (Wom),Emlak Konut SK (Wom),H1,40,5.7,1.06,146.0,0.8879
+31808047,2026-12-06 15:00,1796565600,Turkiye,TKBSL - Women,Besiktas JK (Wom),Emlak Konut SK (Wom),Q1,18,2.5,1.4,146.0,0.8879
+31808047,2026-12-06 15:00,1796565600,Turkiye,TKBSL - Women,Besiktas JK (Wom),Emlak Konut SK (Wom),Q1,22,6.4,1.04,146.0,0.8879
+31796600,2026-12-06 15:00,1796565600,Poland,1 Liga,CWKS Resovia Rzeszow ,KKK Mosir Krosno,H1,30,1.065,7.1,168.0,0.543
+31796600,2026-12-06 15:00,1796565600,Poland,1 Liga,CWKS Resovia Rzeszow ,KKK Mosir Krosno,H1,35,1.36,2.87,168.0,0.543
+31796600,2026-12-06 15:00,1796565600,Poland,1 Liga,CWKS Resovia Rzeszow ,KKK Mosir Krosno,H1,40,2.39,1.51,168.0,0.543
+31796600,2026-12-06 15:00,1796565600,Poland,1 Liga,CWKS Resovia Rzeszow ,KKK Mosir Krosno,Q1,18,1.65,2.1,168.0,0.543
+31796600,2026-12-06 15:00,1796565600,Poland,1 Liga,CWKS Resovia Rzeszow ,KKK Mosir Krosno,Q1,22,4.15,1.19,168.0,0.543
+31796600,2026-12-06 15:00,1796565600,Poland,1 Liga,CWKS Resovia Rzeszow ,KKK Mosir Krosno,Q1,25,9.0,1.03,168.0,0.543
+31735507,2026-12-06 15:00,1796565600,Europe,BNXT League,Den Bosch Basketball,Limburg United,H1,30,1.02,7.3,173.0,0.4032
+31735507,2026-12-06 15:00,1796565600,Europe,BNXT League,Den Bosch Basketball,Limburg United,H1,35,1.18,3.7,173.0,0.4032
+31735507,2026-12-06 15:00,1796565600,Europe,BNXT League,Den Bosch Basketball,Limburg United,H1,40,1.78,1.82,173.0,0.4032
+31735507,2026-12-06 15:00,1796565600,Europe,BNXT League,Den Bosch Basketball,Limburg United,Q1,18,1.52,2.18,173.0,0.4032
+31735507,2026-12-06 15:00,1796565600,Europe,BNXT League,Den Bosch Basketball,Limburg United,Q1,22,3.35,1.22,173.0,0.4032
+31735507,2026-12-06 15:00,1796565600,Europe,BNXT League,Den Bosch Basketball,Limburg United,Q1,25,6.6,1.035,173.0,0.4032
+31715248,2026-12-06 15:00,1796565600,Germany,BBL,EWE Baskets Oldenburg,Romerstrom Gladiators Trier,H1,30,1.06,9.0,172.5,0.2969
+31715248,2026-12-06 15:00,1796565600,Germany,BBL,EWE Baskets Oldenburg,Romerstrom Gladiators Trier,H1,35,1.28,3.5,172.5,0.2969
+31715248,2026-12-06 15:00,1796565600,Germany,BBL,EWE Baskets Oldenburg,Romerstrom Gladiators Trier,H1,40,2.09,1.73,172.5,0.2969
+31715248,2026-12-06 15:00,1796565600,Germany,BBL,EWE Baskets Oldenburg,Romerstrom Gladiators Trier,Q1,18,1.57,2.35,172.5,0.2969
+31715248,2026-12-06 15:00,1796565600,Germany,BBL,EWE Baskets Oldenburg,Romerstrom Gladiators Trier,Q1,22,3.6,1.27,172.5,0.2969
+31715248,2026-12-06 15:00,1796565600,Germany,BBL,EWE Baskets Oldenburg,Romerstrom Gladiators Trier,Q1,25,9.0,1.06,172.5,0.2969
+31651409,2026-12-06 15:00,1796565600,Switzerland,SBL - Women,Geneve Ravens LPLO (Wom),Nyon Basket (Wom),H1,30,1.22,3.83,154.5,0.2795
+31651409,2026-12-06 15:00,1796565600,Switzerland,SBL - Women,Geneve Ravens LPLO (Wom),Nyon Basket (Wom),H1,35,1.88,1.82,154.5,0.2795
+31651409,2026-12-06 15:00,1796565600,Switzerland,SBL - Women,Geneve Ravens LPLO (Wom),Nyon Basket (Wom),H1,40,4.57,1.16,154.5,0.2795
+31651409,2026-12-06 15:00,1796565600,Switzerland,SBL - Women,Geneve Ravens LPLO (Wom),Nyon Basket (Wom),Q1,18,2.23,1.58,154.5,0.2795
+31651409,2026-12-06 15:00,1796565600,Switzerland,SBL - Women,Geneve Ravens LPLO (Wom),Nyon Basket (Wom),Q1,22,6.7,1.075,154.5,0.2795
+31651409,2026-12-06 15:00,1796565600,Switzerland,SBL - Women,Geneve Ravens LPLO (Wom),Nyon Basket (Wom),Q1,25,13.0,1.007,154.5,0.2795
+31771009,2026-12-06 15:00,1796565600,Turkiye,TKBL - Women,Kirklareli Fen Bilimleri (Wom),Emlak Konut SK 2 (Wom),H1,30,2.35,1.45,130.0,0.8774
+31771009,2026-12-06 15:00,1796565600,Turkiye,TKBL - Women,Kirklareli Fen Bilimleri (Wom),Emlak Konut SK 2 (Wom),H1,35,5.7,1.06,130.0,0.8774
+31771009,2026-12-06 15:00,1796565600,Turkiye,TKBL - Women,Kirklareli Fen Bilimleri (Wom),Emlak Konut SK 2 (Wom),Q1,18,5.2,1.08,130.0,0.8774
+31814794,2026-12-06 15:00,1796565600,Africa,East Africa Championship Cup,Les Hippos,Stanbic Shields,H1,30,1.58,2.23,,
+31814794,2026-12-06 15:00,1796565600,Africa,East Africa Championship Cup,Les Hippos,Stanbic Shields,H1,35,3.4,1.27,,
+31814794,2026-12-06 15:00,1796565600,Africa,East Africa Championship Cup,Les Hippos,Stanbic Shields,H1,40,9.3,1.027,,
+31770915,2026-12-06 15:00,1796565600,Switzerland,NLB,Lugano Tigers U23,BC Alte Kanti Aarau,H1,30,1.18,4.3,157.0,0.6785
+31770915,2026-12-06 15:00,1796565600,Switzerland,NLB,Lugano Tigers U23,BC Alte Kanti Aarau,H1,35,1.82,1.88,157.0,0.6785
+31770915,2026-12-06 15:00,1796565600,Switzerland,NLB,Lugano Tigers U23,BC Alte Kanti Aarau,H1,40,4.15,1.19,157.0,0.6785
+31770915,2026-12-06 15:00,1796565600,Switzerland,NLB,Lugano Tigers U23,BC Alte Kanti Aarau,Q1,18,2.12,1.64,157.0,0.6785
+31770915,2026-12-06 15:00,1796565600,Switzerland,NLB,Lugano Tigers U23,BC Alte Kanti Aarau,Q1,22,6.15,1.09,157.0,0.6785
+31770915,2026-12-06 15:00,1796565600,Switzerland,NLB,Lugano Tigers U23,BC Alte Kanti Aarau,Q1,25,13.0,1.007,157.0,0.6785
+31715246,2026-12-06 15:00,1796565600,Germany,BBL,Mitteldeutscher BC,Alba Berlin,H1,30,1.06,9.0,172.0,0.3462
+31715246,2026-12-06 15:00,1796565600,Germany,BBL,Mitteldeutscher BC,Alba Berlin,H1,35,1.28,3.5,172.0,0.3462
+31715246,2026-12-06 15:00,1796565600,Germany,BBL,Mitteldeutscher BC,Alba Berlin,H1,40,2.13,1.7,172.0,0.3462
+31715246,2026-12-06 15:00,1796565600,Germany,BBL,Mitteldeutscher BC,Alba Berlin,Q1,18,1.6,2.27,172.0,0.3462
+31715246,2026-12-06 15:00,1796565600,Germany,BBL,Mitteldeutscher BC,Alba Berlin,Q1,22,3.8,1.25,172.0,0.3462
+31715246,2026-12-06 15:00,1796565600,Germany,BBL,Mitteldeutscher BC,Alba Berlin,Q1,25,9.0,1.06,172.0,0.3462
+31807501,2026-12-06 15:00,1796565600,Sweden,Basketligan - Women,Norrkoping Dolphins (Wom),Alvik BBK (Wom),H1,30,1.38,2.8,,0.5927
+31807501,2026-12-06 15:00,1796565600,Sweden,Basketligan - Women,Norrkoping Dolphins (Wom),Alvik BBK (Wom),H1,35,2.62,1.43,,0.5927
+31807501,2026-12-06 15:00,1796565600,Sweden,Basketligan - Women,Norrkoping Dolphins (Wom),Alvik BBK (Wom),H1,40,7.5,1.055,,0.5927
+31805050,2026-12-06 15:00,1796565600,United Kingdom,BCB,Nottingham Hoods,Reading Rockets,H1,30,1.15,4.75,166.0,0.2841
+31805050,2026-12-06 15:00,1796565600,United Kingdom,BCB,Nottingham Hoods,Reading Rockets,H1,35,1.65,2.1,166.0,0.2841
+31805050,2026-12-06 15:00,1796565600,United Kingdom,BCB,Nottingham Hoods,Reading Rockets,H1,40,3.65,1.24,166.0,0.2841
+31805050,2026-12-06 15:00,1796565600,United Kingdom,BCB,Nottingham Hoods,Reading Rockets,Q1,18,1.95,1.75,166.0,0.2841
+31805050,2026-12-06 15:00,1796565600,United Kingdom,BCB,Nottingham Hoods,Reading Rockets,Q1,22,5.35,1.12,166.0,0.2841
+31805050,2026-12-06 15:00,1796565600,United Kingdom,BCB,Nottingham Hoods,Reading Rockets,Q1,25,12.0,1.009,166.0,0.2841
+31715247,2026-12-06 15:00,1796565600,Germany,BBL,Phoenix Hagen,Science City Jena,H1,30,1.06,9.0,173.0,0.6328
+31715247,2026-12-06 15:00,1796565600,Germany,BBL,Phoenix Hagen,Science City Jena,H1,35,1.26,3.7,173.0,0.6328
+31715247,2026-12-06 15:00,1796565600,Germany,BBL,Phoenix Hagen,Science City Jena,H1,40,2.06,1.76,173.0,0.6328
+31715247,2026-12-06 15:00,1796565600,Germany,BBL,Phoenix Hagen,Science City Jena,Q1,18,1.57,2.35,173.0,0.6328
+31715247,2026-12-06 15:00,1796565600,Germany,BBL,Phoenix Hagen,Science City Jena,Q1,22,3.6,1.27,173.0,0.6328
+31715247,2026-12-06 15:00,1796565600,Germany,BBL,Phoenix Hagen,Science City Jena,Q1,25,9.0,1.06,173.0,0.6328
+31797564,2026-12-06 15:00,1796565600,Poland,1 Liga,Polonia Warszawa,KU AZS Politechnika Opolska,H1,30,1.05,7.85,175.0,0.6912
+31797564,2026-12-06 15:00,1796565600,Poland,1 Liga,Polonia Warszawa,KU AZS Politechnika Opolska,H1,35,1.27,3.4,175.0,0.6912
+31797564,2026-12-06 15:00,1796565600,Poland,1 Liga,Polonia Warszawa,KU AZS Politechnika Opolska,H1,40,2.05,1.68,175.0,0.6912
+31797564,2026-12-06 15:00,1796565600,Poland,1 Liga,Polonia Warszawa,KU AZS Politechnika Opolska,Q1,18,1.55,2.3,175.0,0.6912
+31797564,2026-12-06 15:00,1796565600,Poland,1 Liga,Polonia Warszawa,KU AZS Politechnika Opolska,Q1,22,3.57,1.25,175.0,0.6912
+31797564,2026-12-06 15:00,1796565600,Poland,1 Liga,Polonia Warszawa,KU AZS Politechnika Opolska,Q1,25,7.85,1.05,175.0,0.6912
+31804413,2026-12-06 15:00,1796565600,Austria,Austrian Cup - Women,UBI Graz (Wom),DBBC Graz (Wom),H1,30,2.15,1.62,134.5,0.887
+31804413,2026-12-06 15:00,1796565600,Austria,Austrian Cup - Women,UBI Graz (Wom),DBBC Graz (Wom),H1,35,5.85,1.1,134.5,0.887
+31804413,2026-12-06 15:00,1796565600,Austria,Austrian Cup - Women,UBI Graz (Wom),DBBC Graz (Wom),Q1,18,4.9,1.14,134.5,0.887
+31758954,2026-12-06 15:15,1796566500,France,LFB - Women,C' Chartres Metropole (Wom),Toulouse Metropole (Wom),H1,30,1.5,2.31,139.5,0.6569
+31758954,2026-12-06 15:15,1796566500,France,LFB - Women,C' Chartres Metropole (Wom),Toulouse Metropole (Wom),H1,35,3.25,1.29,139.5,0.6569
+31758954,2026-12-06 15:15,1796566500,France,LFB - Women,C' Chartres Metropole (Wom),Toulouse Metropole (Wom),H1,40,8.5,1.04,139.5,0.6569
+31758954,2026-12-06 15:15,1796566500,France,LFB - Women,C' Chartres Metropole (Wom),Toulouse Metropole (Wom),Q1,18,3.15,1.3,139.5,0.6569
+31758954,2026-12-06 15:15,1796566500,France,LFB - Women,C' Chartres Metropole (Wom),Toulouse Metropole (Wom),Q1,22,8.65,1.017,139.5,0.6569
+31796495,2026-12-06 15:15,1796566500,Malta,BOV National League,Hibernians BC,The Plaza Depiro,H1,30,1.18,4.3,,
+31796495,2026-12-06 15:15,1796566500,Malta,BOV National League,Hibernians BC,The Plaza Depiro,H1,35,1.68,2.05,,
+31796495,2026-12-06 15:15,1796566500,Malta,BOV National League,Hibernians BC,The Plaza Depiro,H1,40,3.3,1.28,,
+31796495,2026-12-06 15:15,1796566500,Malta,BOV National League,Hibernians BC,The Plaza Depiro,Q1,18,1.88,1.82,,
+31796495,2026-12-06 15:15,1796566500,Malta,BOV National League,Hibernians BC,The Plaza Depiro,Q1,22,4.9,1.14,,
+31796495,2026-12-06 15:15,1796566500,Malta,BOV National League,Hibernians BC,The Plaza Depiro,Q1,25,10.0,1.02,,
+31783433,2026-12-06 15:15,1796566500,Belgium,Top Division - Women,Royal Castors Braine (Wom),Kangoeroes Mechelen (Wom),H1,30,1.19,4.15,151.5,0.4259
+31783433,2026-12-06 15:15,1796566500,Belgium,Top Division - Women,Royal Castors Braine (Wom),Kangoeroes Mechelen (Wom),H1,35,1.85,1.85,151.5,0.4259
+31783433,2026-12-06 15:15,1796566500,Belgium,Top Division - Women,Royal Castors Braine (Wom),Kangoeroes Mechelen (Wom),H1,40,4.3,1.18,151.5,0.4259
+31783433,2026-12-06 15:15,1796566500,Belgium,Top Division - Women,Royal Castors Braine (Wom),Kangoeroes Mechelen (Wom),Q1,18,2.2,1.6,151.5,0.4259
+31783433,2026-12-06 15:15,1796566500,Belgium,Top Division - Women,Royal Castors Braine (Wom),Kangoeroes Mechelen (Wom),Q1,22,6.3,1.085,151.5,0.4259
+31783433,2026-12-06 15:15,1796566500,Belgium,Top Division - Women,Royal Castors Braine (Wom),Kangoeroes Mechelen (Wom),Q1,25,13.0,1.007,151.5,0.4259
+31805732,2026-12-06 15:15,1796566500,Portugal,Campeonato Nacional Division 2,SIMECQ,Academia Do Lumiar,H1,30,1.75,1.95,137.5,0.527
+31805732,2026-12-06 15:15,1796566500,Portugal,Campeonato Nacional Division 2,SIMECQ,Academia Do Lumiar,H1,35,4.3,1.18,137.5,0.527
+31805732,2026-12-06 15:15,1796566500,Portugal,Campeonato Nacional Division 2,SIMECQ,Academia Do Lumiar,H1,40,12.0,1.009,137.5,0.527
+31805732,2026-12-06 15:15,1796566500,Portugal,Campeonato Nacional Division 2,SIMECQ,Academia Do Lumiar,Q1,18,4.15,1.19,137.5,0.527
+31805732,2026-12-06 15:15,1796566500,Portugal,Campeonato Nacional Division 2,SIMECQ,Academia Do Lumiar,Q1,22,12.5,1.008,137.5,0.527
+31796518,2026-12-06 15:30,1796567400,Portugal,Campeonato Nacional Division 2 - Women,Club 5Basket (Wom),GD Bolacesto (Wom),H1,30,3.83,1.22,,0.9005
+31796518,2026-12-06 15:30,1796567400,Portugal,Campeonato Nacional Division 2 - Women,Club 5Basket (Wom),GD Bolacesto (Wom),H1,35,10.0,1.02,,0.9005
+31796518,2026-12-06 15:30,1796567400,Portugal,Campeonato Nacional Division 2 - Women,Club 5Basket (Wom),GD Bolacesto (Wom),Q1,18,8.2,1.045,,0.9005
+31759090,2026-12-06 15:30,1796567400,France,LFB - Women,Lattes Montpellier (Wom),ASVEL Basket (Wom),H1,30,1.47,2.38,141.5,0.6972
+31759090,2026-12-06 15:30,1796567400,France,LFB - Women,Lattes Montpellier (Wom),ASVEL Basket (Wom),H1,35,3.04,1.32,141.5,0.6972
+31759090,2026-12-06 15:30,1796567400,France,LFB - Women,Lattes Montpellier (Wom),ASVEL Basket (Wom),H1,40,8.5,1.04,141.5,0.6972
+31759090,2026-12-06 15:30,1796567400,France,LFB - Women,Lattes Montpellier (Wom),ASVEL Basket (Wom),Q1,18,3.05,1.33,141.5,0.6972
+31759090,2026-12-06 15:30,1796567400,France,LFB - Women,Lattes Montpellier (Wom),ASVEL Basket (Wom),Q1,22,9.3,1.027,141.5,0.6972
+31803718,2026-12-06 15:45,1796568300,Lebanon,FLB,Al Riyadi Beirut,Beirut Club,H1,30,1.085,6.3,168.0,0.8696
+31803718,2026-12-06 15:45,1796568300,Lebanon,FLB,Al Riyadi Beirut,Beirut Club,H1,35,1.4,2.7,168.0,0.8696
+31803718,2026-12-06 15:45,1796568300,Lebanon,FLB,Al Riyadi Beirut,Beirut Club,H1,40,2.52,1.46,168.0,0.8696
+31803718,2026-12-06 15:45,1796568300,Lebanon,FLB,Al Riyadi Beirut,Beirut Club,Q1,18,1.75,1.94,168.0,0.8696
+31803718,2026-12-06 15:45,1796568300,Lebanon,FLB,Al Riyadi Beirut,Beirut Club,Q1,22,4.3,1.18,168.0,0.8696
+31803718,2026-12-06 15:45,1796568300,Lebanon,FLB,Al Riyadi Beirut,Beirut Club,Q1,25,9.3,1.027,168.0,0.8696
+31651386,2026-12-06 15:50,1796568600,Lithuania,LKL,BC Zalgiris,BC Vilniaus Rytas,H1,30,1.04,8.5,177.5,0.8657
+31651386,2026-12-06 15:50,1796568600,Lithuania,LKL,BC Zalgiris,BC Vilniaus Rytas,H1,35,1.23,3.75,177.5,0.8657
+31651386,2026-12-06 15:50,1796568600,Lithuania,LKL,BC Zalgiris,BC Vilniaus Rytas,H1,40,1.88,1.82,177.5,0.8657
+31651386,2026-12-06 15:50,1796568600,Lithuania,LKL,BC Zalgiris,BC Vilniaus Rytas,Q1,18,1.48,2.45,177.5,0.8657
+31651386,2026-12-06 15:50,1796568600,Lithuania,LKL,BC Zalgiris,BC Vilniaus Rytas,Q1,22,3.15,1.31,177.5,0.8657
+31651386,2026-12-06 15:50,1796568600,Lithuania,LKL,BC Zalgiris,BC Vilniaus Rytas,Q1,25,7.1,1.065,177.5,0.8657
+31815018,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,ACD Ferragudo,ASC/BVRM/T.D'EL REI,H1,30,3.83,1.22,132.5,
+31815018,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,ACD Ferragudo,ASC/BVRM/T.D'EL REI,H1,35,10.0,1.02,132.5,
+31805734,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,Alges e Dafundo,CAB Grandola,H1,30,2.0,1.72,134.5,0.8617
+31805734,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,Alges e Dafundo,CAB Grandola,H1,35,5.1,1.13,134.5,0.8617
+31805734,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,Alges e Dafundo,CAB Grandola,H1,40,13.0,1.007,134.5,0.8617
+31805734,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,Alges e Dafundo,CAB Grandola,Q1,18,4.75,1.15,134.5,0.8617
+31771632,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Baren Kleinbasel,SAV Vacallo Basket,H1,30,1.24,3.65,151.5,0.6332
+31771632,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Baren Kleinbasel,SAV Vacallo Basket,H1,35,2.1,1.65,151.5,0.6332
+31771632,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Baren Kleinbasel,SAV Vacallo Basket,H1,40,5.1,1.13,151.5,0.6332
+31771632,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Baren Kleinbasel,SAV Vacallo Basket,Q1,18,2.39,1.51,151.5,0.6332
+31771632,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Baren Kleinbasel,SAV Vacallo Basket,Q1,22,7.5,1.055,151.5,0.6332
+31771631,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Winterthur,CNBS Swiss,H1,30,1.33,3.05,149.5,0.5927
+31771631,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Winterthur,CNBS Swiss,H1,35,2.52,1.46,149.5,0.5927
+31771631,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Winterthur,CNBS Swiss,H1,40,6.7,1.075,149.5,0.5927
+31771631,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Winterthur,CNBS Swiss,Q1,18,2.7,1.4,149.5,0.5927
+31771631,2026-12-06 16:00,1796569200,Switzerland,NLB,BC Winterthur,CNBS Swiss,Q1,22,8.5,1.04,149.5,0.5927
+31651389,2026-12-06 16:00,1796569200,United Kingdom,SLB Championship,Bristol Flyers,Surrey 89ers,H1,30,1.15,4.75,159.0,0.5979
+31651389,2026-12-06 16:00,1796569200,United Kingdom,SLB Championship,Bristol Flyers,Surrey 89ers,H1,35,1.68,2.05,159.0,0.5979
+31651389,2026-12-06 16:00,1796569200,United Kingdom,SLB Championship,Bristol Flyers,Surrey 89ers,H1,40,3.65,1.24,159.0,0.5979
+31651389,2026-12-06 16:00,1796569200,United Kingdom,SLB Championship,Bristol Flyers,Surrey 89ers,Q1,18,1.95,1.75,159.0,0.5979
+31651389,2026-12-06 16:00,1796569200,United Kingdom,SLB Championship,Bristol Flyers,Surrey 89ers,Q1,22,5.55,1.11,159.0,0.5979
+31651389,2026-12-06 16:00,1796569200,United Kingdom,SLB Championship,Bristol Flyers,Surrey 89ers,Q1,25,12.0,1.009,159.0,0.5979
+31735679,2026-12-06 16:00,1796569200,Portugal,LFB - Women,Esgueira/OLI (Wom),CDE Francisco Franco (Wom),H1,30,1.24,3.65,152.0,0.5243
+31735679,2026-12-06 16:00,1796569200,Portugal,LFB - Women,Esgueira/OLI (Wom),CDE Francisco Franco (Wom),H1,35,2.1,1.65,152.0,0.5243
+31735679,2026-12-06 16:00,1796569200,Portugal,LFB - Women,Esgueira/OLI (Wom),CDE Francisco Franco (Wom),H1,40,5.35,1.12,152.0,0.5243
+31735679,2026-12-06 16:00,1796569200,Portugal,LFB - Women,Esgueira/OLI (Wom),CDE Francisco Franco (Wom),Q1,18,2.15,1.62,152.0,0.5243
+31735679,2026-12-06 16:00,1796569200,Portugal,LFB - Women,Esgueira/OLI (Wom),CDE Francisco Franco (Wom),Q1,22,6.3,1.085,152.0,0.5243
+31735679,2026-12-06 16:00,1796569200,Portugal,LFB - Women,Esgueira/OLI (Wom),CDE Francisco Franco (Wom),Q1,25,13.0,1.007,152.0,0.5243
+31804529,2026-12-06 16:00,1796569200,Morocco,Morocco Basketball League - Women,FUS Rabat (Wom),FAR Rabat (Wom),H1,30,4.57,1.16,,0.6785
+31804529,2026-12-06 16:00,1796569200,Morocco,Morocco Basketball League - Women,FUS Rabat (Wom),FAR Rabat (Wom),H1,35,13.0,1.007,,0.6785
+31804529,2026-12-06 16:00,1796569200,Morocco,Morocco Basketball League - Women,FUS Rabat (Wom),FAR Rabat (Wom),Q1,18,9.0,1.03,,0.6785
+31759287,2026-12-06 16:00,1796569200,Switzerland,SBL,GC Zurich Wildcats,BBC Monthey,H1,30,1.18,3.7,155.0,0.2354
+31759287,2026-12-06 16:00,1796569200,Switzerland,SBL,GC Zurich Wildcats,BBC Monthey,H1,35,1.8,1.8,155.0,0.2354
+31759287,2026-12-06 16:00,1796569200,Switzerland,SBL,GC Zurich Wildcats,BBC Monthey,H1,40,4.1,1.15,155.0,0.2354
+31759287,2026-12-06 16:00,1796569200,Switzerland,SBL,GC Zurich Wildcats,BBC Monthey,Q1,18,2.22,1.5,155.0,0.2354
+31759287,2026-12-06 16:00,1796569200,Switzerland,SBL,GC Zurich Wildcats,BBC Monthey,Q1,22,6.0,1.05,155.0,0.2354
+31797071,2026-12-06 16:00,1796569200,Kosovo,Superliga,KB Sigal Prishtina,KB Rahoveci,H1,30,1.11,4.6,169.5,0.8774
+31797071,2026-12-06 16:00,1796569200,Kosovo,Superliga,KB Sigal Prishtina,KB Rahoveci,H1,35,1.52,2.18,169.5,0.8774
+31797071,2026-12-06 16:00,1796569200,Kosovo,Superliga,KB Sigal Prishtina,KB Rahoveci,H1,40,2.9,1.3,169.5,0.8774
+31797071,2026-12-06 16:00,1796569200,Kosovo,Superliga,KB Sigal Prishtina,KB Rahoveci,Q1,18,1.8,1.8,169.5,0.8774
+31797071,2026-12-06 16:00,1796569200,Kosovo,Superliga,KB Sigal Prishtina,KB Rahoveci,Q1,22,4.3,1.13,169.5,0.8774
+31797071,2026-12-06 16:00,1796569200,Kosovo,Superliga,KB Sigal Prishtina,KB Rahoveci,Q1,25,7.55,1.015,169.5,0.8774
+31735682,2026-12-06 16:00,1796569200,Europe,Latvian-Estonian League,KK Viimsi,BC Tartu Ulikool Maks&Moorits,H1,30,1.18,4.3,163.0,0.1273
+31735682,2026-12-06 16:00,1796569200,Europe,Latvian-Estonian League,KK Viimsi,BC Tartu Ulikool Maks&Moorits,H1,35,1.72,2.0,163.0,0.1273
+31735682,2026-12-06 16:00,1796569200,Europe,Latvian-Estonian League,KK Viimsi,BC Tartu Ulikool Maks&Moorits,H1,40,3.65,1.24,163.0,0.1273
+31735682,2026-12-06 16:00,1796569200,Europe,Latvian-Estonian League,KK Viimsi,BC Tartu Ulikool Maks&Moorits,Q1,18,2.0,1.72,163.0,0.1273
+31735682,2026-12-06 16:00,1796569200,Europe,Latvian-Estonian League,KK Viimsi,BC Tartu Ulikool Maks&Moorits,Q1,22,5.55,1.11,163.0,0.1273
+31735682,2026-12-06 16:00,1796569200,Europe,Latvian-Estonian League,KK Viimsi,BC Tartu Ulikool Maks&Moorits,Q1,25,12.0,1.009,163.0,0.1273
+31779859,2026-12-06 16:00,1796569200,Turkiye,TBSL,Korfez Basket,Cayirova BLD,H1,30,1.05,7.85,172.0,0.4676
+31779859,2026-12-06 16:00,1796569200,Turkiye,TBSL,Korfez Basket,Cayirova BLD,H1,35,1.28,3.3,172.0,0.4676
+31779859,2026-12-06 16:00,1796569200,Turkiye,TBSL,Korfez Basket,Cayirova BLD,H1,40,2.12,1.64,172.0,0.4676
+31779859,2026-12-06 16:00,1796569200,Turkiye,TBSL,Korfez Basket,Cayirova BLD,Q1,18,1.53,2.35,172.0,0.4676
+31779859,2026-12-06 16:00,1796569200,Turkiye,TBSL,Korfez Basket,Cayirova BLD,Q1,22,3.4,1.27,172.0,0.4676
+31779859,2026-12-06 16:00,1796569200,Turkiye,TBSL,Korfez Basket,Cayirova BLD,Q1,25,7.85,1.05,172.0,0.4676
+31680853,2026-12-06 16:00,1796569200,United Kingdom,WSLB,Leicester Riders (Wom),Oaklands Wolves (Wom),H1,30,1.29,3.25,151.5,0.0974
+31680853,2026-12-06 16:00,1796569200,United Kingdom,WSLB,Leicester Riders (Wom),Oaklands Wolves (Wom),H1,35,2.15,1.62,151.5,0.0974
+31680853,2026-12-06 16:00,1796569200,United Kingdom,WSLB,Leicester Riders (Wom),Oaklands Wolves (Wom),H1,40,5.35,1.12,151.5,0.0974
+31725867,2026-12-06 16:00,1796569200,Greece,A1 - Women,MGS Panserraikos (Wom),Panathinaikos BC (Wom),H1,30,1.27,3.4,155.0,0.0899
+31725867,2026-12-06 16:00,1796569200,Greece,A1 - Women,MGS Panserraikos (Wom),Panathinaikos BC (Wom),H1,35,2.05,1.68,155.0,0.0899
+31725867,2026-12-06 16:00,1796569200,Greece,A1 - Women,MGS Panserraikos (Wom),Panathinaikos BC (Wom),H1,40,4.75,1.15,155.0,0.0899
+31725867,2026-12-06 16:00,1796569200,Greece,A1 - Women,MGS Panserraikos (Wom),Panathinaikos BC (Wom),Q1,18,2.23,1.58,155.0,0.0899
+31725867,2026-12-06 16:00,1796569200,Greece,A1 - Women,MGS Panserraikos (Wom),Panathinaikos BC (Wom),Q1,22,6.3,1.085,155.0,0.0899
+31725867,2026-12-06 16:00,1796569200,Greece,A1 - Women,MGS Panserraikos (Wom),Panathinaikos BC (Wom),Q1,25,13.0,1.007,155.0,0.0899
+31715791,2026-12-06 16:00,1796569200,Sweden,Superettan,Norrort Taby,AIK Basket,H1,30,1.12,5.35,162.5,0.4504
+31715791,2026-12-06 16:00,1796569200,Sweden,Superettan,Norrort Taby,AIK Basket,H1,35,1.58,2.23,162.5,0.4504
+31715791,2026-12-06 16:00,1796569200,Sweden,Superettan,Norrort Taby,AIK Basket,H1,40,3.25,1.29,162.5,0.4504
+31715791,2026-12-06 16:00,1796569200,Sweden,Superettan,Norrort Taby,AIK Basket,Q1,18,1.88,1.82,162.5,0.4504
+31715791,2026-12-06 16:00,1796569200,Sweden,Superettan,Norrort Taby,AIK Basket,Q1,22,5.1,1.13,162.5,0.4504
+31715791,2026-12-06 16:00,1796569200,Sweden,Superettan,Norrort Taby,AIK Basket,Q1,25,10.0,1.02,162.5,0.4504
+31651377,2026-12-06 16:00,1796569200,Italy,Serie A,Pallacanestro Cantu,Pallacanestro Varese,H1,30,1.055,7.5,171.0,0.3489
+31651377,2026-12-06 16:00,1796569200,Italy,Serie A,Pallacanestro Cantu,Pallacanestro Varese,H1,35,1.32,3.1,171.0,0.3489
+31651377,2026-12-06 16:00,1796569200,Italy,Serie A,Pallacanestro Cantu,Pallacanestro Varese,H1,40,2.25,1.57,171.0,0.3489
+31651377,2026-12-06 16:00,1796569200,Italy,Serie A,Pallacanestro Cantu,Pallacanestro Varese,Q1,18,1.57,2.25,171.0,0.3489
+31651377,2026-12-06 16:00,1796569200,Italy,Serie A,Pallacanestro Cantu,Pallacanestro Varese,Q1,22,3.65,1.24,171.0,0.3489
+31651377,2026-12-06 16:00,1796569200,Italy,Serie A,Pallacanestro Cantu,Pallacanestro Varese,Q1,25,8.2,1.045,171.0,0.3489
+31759288,2026-12-06 16:00,1796569200,Switzerland,SBL,Pully Lausanne Foxes,Benetton Fribourg Olympic,H1,30,1.2,3.55,157.0,0.188
+31759288,2026-12-06 16:00,1796569200,Switzerland,SBL,Pully Lausanne Foxes,Benetton Fribourg Olympic,H1,35,1.89,1.68,157.0,0.188
+31759288,2026-12-06 16:00,1796569200,Switzerland,SBL,Pully Lausanne Foxes,Benetton Fribourg Olympic,H1,40,4.1,1.15,157.0,0.188
+31759288,2026-12-06 16:00,1796569200,Switzerland,SBL,Pully Lausanne Foxes,Benetton Fribourg Olympic,Q1,18,2.3,1.47,157.0,0.188
+31759288,2026-12-06 16:00,1796569200,Switzerland,SBL,Pully Lausanne Foxes,Benetton Fribourg Olympic,Q1,22,5.85,1.05,157.0,0.188
+31805304,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,SC Mirandela,Vigorosa,H1,30,1.84,1.84,133.5,0.6643
+31805304,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,SC Mirandela,Vigorosa,H1,35,4.75,1.15,133.5,0.6643
+31805304,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,SC Mirandela,Vigorosa,H1,40,12.5,1.008,133.5,0.6643
+31805304,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,SC Mirandela,Vigorosa,Q1,18,4.3,1.18,133.5,0.6643
+31805304,2026-12-06 16:00,1796569200,Portugal,Campeonato Nacional Division 2,SC Mirandela,Vigorosa,Q1,22,13.0,1.007,133.5,0.6643
+31735680,2026-12-06 16:00,1796569200,Portugal,LFB - Women,SL Benfica (Wom),Quinta dos Lombos (Wom),H1,30,1.58,2.23,140.5,0.8531
+31735680,2026-12-06 16:00,1796569200,Portugal,LFB - Women,SL Benfica (Wom),Quinta dos Lombos (Wom),H1,35,3.4,1.27,140.5,0.8531
+31735680,2026-12-06 16:00,1796569200,Portugal,LFB - Women,SL Benfica (Wom),Quinta dos Lombos (Wom),H1,40,9.3,1.027,140.5,0.8531
+31735680,2026-12-06 16:00,1796569200,Portugal,LFB - Women,SL Benfica (Wom),Quinta dos Lombos (Wom),Q1,18,3.1,1.32,140.5,0.8531
+31735680,2026-12-06 16:00,1796569200,Portugal,LFB - Women,SL Benfica (Wom),Quinta dos Lombos (Wom),Q1,22,9.3,1.027,140.5,0.8531
+31796619,2026-12-06 16:00,1796569200,Denmark,Cup,Team FOG Naestved,Svendborg Rabbits,H1,30,1.055,7.5,175.5,0.8579
+31796619,2026-12-06 16:00,1796569200,Denmark,Cup,Team FOG Naestved,Svendborg Rabbits,H1,35,1.31,3.15,175.5,0.8579
+31796619,2026-12-06 16:00,1796569200,Denmark,Cup,Team FOG Naestved,Svendborg Rabbits,H1,40,2.15,1.62,175.5,0.8579
+31796619,2026-12-06 16:00,1796569200,Denmark,Cup,Team FOG Naestved,Svendborg Rabbits,Q1,18,1.58,2.23,175.5,0.8579
+31796619,2026-12-06 16:00,1796569200,Denmark,Cup,Team FOG Naestved,Svendborg Rabbits,Q1,22,3.65,1.24,175.5,0.8579
+31796619,2026-12-06 16:00,1796569200,Denmark,Cup,Team FOG Naestved,Svendborg Rabbits,Q1,25,7.85,1.05,175.5,0.8579
+31808048,2026-12-06 16:00,1796569200,Croatia,Premijer liga - Women,ZKK Plamen Pozega (Wom),ZKK Brod na Savi (Wom),H1,30,1.53,2.35,,0.0899
+31808048,2026-12-06 16:00,1796569200,Croatia,Premijer liga - Women,ZKK Plamen Pozega (Wom),ZKK Brod na Savi (Wom),H1,35,3.15,1.31,,0.0899
+31808048,2026-12-06 16:00,1796569200,Croatia,Premijer liga - Women,ZKK Plamen Pozega (Wom),ZKK Brod na Savi (Wom),H1,40,8.2,1.045,,0.0899
+31808048,2026-12-06 16:00,1796569200,Croatia,Premijer liga - Women,ZKK Plamen Pozega (Wom),ZKK Brod na Savi (Wom),Q1,18,3.15,1.31,,0.0899
+31808048,2026-12-06 16:00,1796569200,Croatia,Premijer liga - Women,ZKK Plamen Pozega (Wom),ZKK Brod na Savi (Wom),Q1,22,9.3,1.027,,0.0899
+31735790,2026-12-06 16:30,1796571000,Portugal,LFB - Women,Basket Barcelos (Wom),AD Sanjoanense (Wom),H1,30,1.22,3.83,156.0,0.8333
+31735790,2026-12-06 16:30,1796571000,Portugal,LFB - Women,Basket Barcelos (Wom),AD Sanjoanense (Wom),H1,35,1.88,1.82,156.0,0.8333
+31735790,2026-12-06 16:30,1796571000,Portugal,LFB - Women,Basket Barcelos (Wom),AD Sanjoanense (Wom),H1,40,4.57,1.16,156.0,0.8333
+31735790,2026-12-06 16:30,1796571000,Portugal,LFB - Women,Basket Barcelos (Wom),AD Sanjoanense (Wom),Q1,18,1.95,1.75,156.0,0.8333
+31735790,2026-12-06 16:30,1796571000,Portugal,LFB - Women,Basket Barcelos (Wom),AD Sanjoanense (Wom),Q1,22,5.55,1.11,156.0,0.8333
+31735790,2026-12-06 16:30,1796571000,Portugal,LFB - Women,Basket Barcelos (Wom),AD Sanjoanense (Wom),Q1,25,12.0,1.009,156.0,0.8333
+31716040,2026-12-06 16:30,1796571000,Germany,BBL,Basketball Lowen Braunschweig,Fraport Skyliners,H1,30,1.037,11.5,176.0,0.4041
+31716040,2026-12-06 16:30,1796571000,Germany,BBL,Basketball Lowen Braunschweig,Fraport Skyliners,H1,35,1.21,4.25,176.0,0.4041
+31716040,2026-12-06 16:30,1796571000,Germany,BBL,Basketball Lowen Braunschweig,Fraport Skyliners,H1,40,1.87,1.94,176.0,0.4041
+31716040,2026-12-06 16:30,1796571000,Germany,BBL,Basketball Lowen Braunschweig,Fraport Skyliners,Q1,18,1.48,2.55,176.0,0.4041
+31716040,2026-12-06 16:30,1796571000,Germany,BBL,Basketball Lowen Braunschweig,Fraport Skyliners,Q1,22,3.15,1.33,176.0,0.4041
+31716040,2026-12-06 16:30,1796571000,Germany,BBL,Basketball Lowen Braunschweig,Fraport Skyliners,Q1,25,7.7,1.08,176.0,0.4041
+31648583,2026-12-06 16:30,1796571000,Greece,Basket League,Doxa Leukadas,Olympiacos Piraeus BC,H1,30,1.16,4.57,162.5,0.1175
+31648583,2026-12-06 16:30,1796571000,Greece,Basket League,Doxa Leukadas,Olympiacos Piraeus BC,H1,35,1.65,2.1,162.5,0.1175
+31648583,2026-12-06 16:30,1796571000,Greece,Basket League,Doxa Leukadas,Olympiacos Piraeus BC,H1,40,3.47,1.26,162.5,0.1175
+31648583,2026-12-06 16:30,1796571000,Greece,Basket League,Doxa Leukadas,Olympiacos Piraeus BC,Q1,18,2.0,1.72,162.5,0.1175
+31648583,2026-12-06 16:30,1796571000,Greece,Basket League,Doxa Leukadas,Olympiacos Piraeus BC,Q1,22,5.55,1.11,162.5,0.1175
+31648583,2026-12-06 16:30,1796571000,Greece,Basket League,Doxa Leukadas,Olympiacos Piraeus BC,Q1,25,12.0,1.009,162.5,0.1175
+31716041,2026-12-06 16:30,1796571000,Germany,2.BBL Pro B,Rostock Seawolves B,Iserlohn Kangaroos,H1,30,1.085,6.3,166.0,0.2593
+31716041,2026-12-06 16:30,1796571000,Germany,2.BBL Pro B,Rostock Seawolves B,Iserlohn Kangaroos,H1,35,1.41,2.68,166.0,0.2593
+31716041,2026-12-06 16:30,1796571000,Germany,2.BBL Pro B,Rostock Seawolves B,Iserlohn Kangaroos,H1,40,2.59,1.44,166.0,0.2593
+31716041,2026-12-06 16:30,1796571000,Germany,2.BBL Pro B,Rostock Seawolves B,Iserlohn Kangaroos,Q1,18,1.68,2.05,166.0,0.2593
+31716041,2026-12-06 16:30,1796571000,Germany,2.BBL Pro B,Rostock Seawolves B,Iserlohn Kangaroos,Q1,22,4.15,1.19,166.0,0.2593
+31716041,2026-12-06 16:30,1796571000,Germany,2.BBL Pro B,Rostock Seawolves B,Iserlohn Kangaroos,Q1,25,8.5,1.04,166.0,0.2593
+31703168,2026-12-06 16:30,1796571000,France,Championnat Elite,Strasbourg IG,Asvel Lyon-Villeurbanne,H1,30,1.04,8.5,174.0,0.4362
+31703168,2026-12-06 16:30,1796571000,France,Championnat Elite,Strasbourg IG,Asvel Lyon-Villeurbanne,H1,35,1.22,3.83,174.0,0.4362
+31703168,2026-12-06 16:30,1796571000,France,Championnat Elite,Strasbourg IG,Asvel Lyon-Villeurbanne,H1,40,1.85,1.85,174.0,0.4362
+31703168,2026-12-06 16:30,1796571000,France,Championnat Elite,Strasbourg IG,Asvel Lyon-Villeurbanne,Q1,18,1.48,2.45,174.0,0.4362
+31703168,2026-12-06 16:30,1796571000,France,Championnat Elite,Strasbourg IG,Asvel Lyon-Villeurbanne,Q1,22,3.25,1.29,174.0,0.4362
+31703168,2026-12-06 16:30,1796571000,France,Championnat Elite,Strasbourg IG,Asvel Lyon-Villeurbanne,Q1,25,7.5,1.055,174.0,0.4362
+31805733,2026-12-06 16:30,1796571000,Portugal,Campeonato Nacional Division 2,Uniao Do Forte,PNB Loures,H1,30,2.35,1.53,128.0,0.6128
+31805733,2026-12-06 16:30,1796571000,Portugal,Campeonato Nacional Division 2,Uniao Do Forte,PNB Loures,H1,35,7.1,1.065,128.0,0.6128
+31805733,2026-12-06 16:30,1796571000,Portugal,Campeonato Nacional Division 2,Uniao Do Forte,PNB Loures,Q1,18,5.85,1.1,128.0,0.6128
+31784100,2026-12-06 17:00,1796572800,Portugal,Pro Liga,AD Galomar,CB Queluz,H1,30,1.38,2.8,149.0,0.8696
+31784100,2026-12-06 17:00,1796572800,Portugal,Pro Liga,AD Galomar,CB Queluz,H1,35,2.59,1.44,149.0,0.8696
+31784100,2026-12-06 17:00,1796572800,Portugal,Pro Liga,AD Galomar,CB Queluz,H1,40,6.7,1.075,149.0,0.8696
+31784100,2026-12-06 17:00,1796572800,Portugal,Pro Liga,AD Galomar,CB Queluz,Q1,18,2.62,1.43,149.0,0.8696
+31784100,2026-12-06 17:00,1796572800,Portugal,Pro Liga,AD Galomar,CB Queluz,Q1,22,8.2,1.045,149.0,0.8696
+31651388,2026-12-06 17:00,1796572800,United Kingdom,SLB Championship,B.Braun Sheffield Sharks,Newcastle Eagles,H1,30,1.11,5.55,161.5,0.4597
+31651388,2026-12-06 17:00,1796572800,United Kingdom,SLB Championship,B.Braun Sheffield Sharks,Newcastle Eagles,H1,35,1.53,2.35,161.5,0.4597
+31651388,2026-12-06 17:00,1796572800,United Kingdom,SLB Championship,B.Braun Sheffield Sharks,Newcastle Eagles,H1,40,3.1,1.32,161.5,0.4597
+31651388,2026-12-06 17:00,1796572800,United Kingdom,SLB Championship,B.Braun Sheffield Sharks,Newcastle Eagles,Q1,18,1.85,1.85,161.5,0.4597
+31651388,2026-12-06 17:00,1796572800,United Kingdom,SLB Championship,B.Braun Sheffield Sharks,Newcastle Eagles,Q1,22,4.75,1.15,161.5,0.4597
+31651388,2026-12-06 17:00,1796572800,United Kingdom,SLB Championship,B.Braun Sheffield Sharks,Newcastle Eagles,Q1,25,10.0,1.02,161.5,0.4597
+31772096,2026-12-06 17:00,1796572800,Slovakia,Extraliga - Women,BK Slovan Bratislava (Wom),MBK Ruzomberok (Wom),H1,30,3.15,1.25,124.0,0.1185
+31772096,2026-12-06 17:00,1796572800,Slovakia,Extraliga - Women,BK Slovan Bratislava (Wom),MBK Ruzomberok (Wom),H1,35,7.3,1.02,124.0,0.1185
+31772096,2026-12-06 17:00,1796572800,Slovakia,Extraliga - Women,BK Slovan Bratislava (Wom),MBK Ruzomberok (Wom),Q1,18,6.0,1.05,124.0,0.1185
+31716529,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,Basketball Lowen Erfurt,Hessing Leitershofen/Stadtbergen,H1,30,1.27,3.4,153.0,0.2593
+31716529,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,Basketball Lowen Erfurt,Hessing Leitershofen/Stadtbergen,H1,35,2.12,1.64,153.0,0.2593
+31716529,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,Basketball Lowen Erfurt,Hessing Leitershofen/Stadtbergen,H1,40,5.1,1.13,153.0,0.2593
+31716529,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,Basketball Lowen Erfurt,Hessing Leitershofen/Stadtbergen,Q1,18,2.39,1.51,153.0,0.2593
+31716529,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,Basketball Lowen Erfurt,Hessing Leitershofen/Stadtbergen,Q1,22,7.5,1.055,153.0,0.2593
+31772097,2026-12-06 17:00,1796572800,Italy,Serie A2 - Women,CB Frascati (Wom),Golfobasket (Wom),H1,30,1.68,2.05,136.5,0.4649
+31772097,2026-12-06 17:00,1796572800,Italy,Serie A2 - Women,CB Frascati (Wom),Golfobasket (Wom),H1,35,3.83,1.22,136.5,0.4649
+31772097,2026-12-06 17:00,1796572800,Italy,Serie A2 - Women,CB Frascati (Wom),Golfobasket (Wom),H1,40,10.0,1.02,136.5,0.4649
+31772097,2026-12-06 17:00,1796572800,Italy,Serie A2 - Women,CB Frascati (Wom),Golfobasket (Wom),Q1,18,3.75,1.23,136.5,0.4649
+31772097,2026-12-06 17:00,1796572800,Italy,Serie A2 - Women,CB Frascati (Wom),Golfobasket (Wom),Q1,22,12.0,1.009,136.5,0.4649
+31796510,2026-12-06 17:00,1796572800,Portugal,Campeonato Nacional Division 2 - Women,CDE Francisco Franco B (Wom),Vitoria Guimaraes (Wom),H1,30,3.75,1.23,,0.2889
+31796510,2026-12-06 17:00,1796572800,Portugal,Campeonato Nacional Division 2 - Women,CDE Francisco Franco B (Wom),Vitoria Guimaraes (Wom),H1,35,10.0,1.02,,0.2889
+31796510,2026-12-06 17:00,1796572800,Portugal,Campeonato Nacional Division 2 - Women,CDE Francisco Franco B (Wom),Vitoria Guimaraes (Wom),Q1,18,8.2,1.045,,0.2889
+31747460,2026-12-06 17:00,1796572800,Romania,Liga Nationala,CSM Corona Brasov,CSM Galati,H1,30,1.04,8.5,180.0,0.8617
+31747460,2026-12-06 17:00,1796572800,Romania,Liga Nationala,CSM Corona Brasov,CSM Galati,H1,35,1.19,4.15,180.0,0.8617
+31747460,2026-12-06 17:00,1796572800,Romania,Liga Nationala,CSM Corona Brasov,CSM Galati,H1,40,1.82,1.88,180.0,0.8617
+31747460,2026-12-06 17:00,1796572800,Romania,Liga Nationala,CSM Corona Brasov,CSM Galati,Q1,18,1.43,2.62,180.0,0.8617
+31747460,2026-12-06 17:00,1796572800,Romania,Liga Nationala,CSM Corona Brasov,CSM Galati,Q1,22,2.85,1.37,180.0,0.8617
+31747460,2026-12-06 17:00,1796572800,Romania,Liga Nationala,CSM Corona Brasov,CSM Galati,Q1,25,6.3,1.085,180.0,0.8617
+31681363,2026-12-06 17:00,1796572800,United Kingdom,WSLB,Caledonia Gladiators (Wom),Manchester Basketball (Wom),H1,30,1.09,6.15,161.5,0.7063
+31681363,2026-12-06 17:00,1796572800,United Kingdom,WSLB,Caledonia Gladiators (Wom),Manchester Basketball (Wom),H1,35,1.44,2.59,161.5,0.7063
+31681363,2026-12-06 17:00,1796572800,United Kingdom,WSLB,Caledonia Gladiators (Wom),Manchester Basketball (Wom),H1,40,2.7,1.4,161.5,0.7063
+31681363,2026-12-06 17:00,1796572800,United Kingdom,WSLB,Caledonia Gladiators (Wom),Manchester Basketball (Wom),Q1,18,1.73,1.95,161.5,0.7063
+31681363,2026-12-06 17:00,1796572800,United Kingdom,WSLB,Caledonia Gladiators (Wom),Manchester Basketball (Wom),Q1,22,4.57,1.16,161.5,0.7063
+31681363,2026-12-06 17:00,1796572800,United Kingdom,WSLB,Caledonia Gladiators (Wom),Manchester Basketball (Wom),Q1,25,10.0,1.02,161.5,0.7063
+31735840,2026-12-06 17:00,1796572800,Norway,BLNO,Fyllingen Basket,Kongsberg Miners,H1,30,1.015,7.55,181.0,0.674
+31735840,2026-12-06 17:00,1796572800,Norway,BLNO,Fyllingen Basket,Kongsberg Miners,H1,35,1.15,4.1,181.0,0.674
+31735840,2026-12-06 17:00,1796572800,Norway,BLNO,Fyllingen Basket,Kongsberg Miners,H1,40,1.65,1.95,181.0,0.674
+31735840,2026-12-06 17:00,1796572800,Norway,BLNO,Fyllingen Basket,Kongsberg Miners,Q1,18,1.35,2.65,181.0,0.674
+31735840,2026-12-06 17:00,1796572800,Norway,BLNO,Fyllingen Basket,Kongsberg Miners,Q1,22,2.55,1.38,181.0,0.674
+31735840,2026-12-06 17:00,1796572800,Norway,BLNO,Fyllingen Basket,Kongsberg Miners,Q1,25,5.05,1.08,181.0,0.674
+31735838,2026-12-06 17:00,1796572800,Europe,ABA League,KK Cedevita Olimpija,KK Crvena Zvezda,H1,30,1.045,8.2,169.5,0.3415
+31735838,2026-12-06 17:00,1796572800,Europe,ABA League,KK Cedevita Olimpija,KK Crvena Zvezda,H1,35,1.25,3.57,169.5,0.3415
+31735838,2026-12-06 17:00,1796572800,Europe,ABA League,KK Cedevita Olimpija,KK Crvena Zvezda,H1,40,2.0,1.72,169.5,0.3415
+31735838,2026-12-06 17:00,1796572800,Europe,ABA League,KK Cedevita Olimpija,KK Crvena Zvezda,Q1,18,1.57,2.25,169.5,0.3415
+31735838,2026-12-06 17:00,1796572800,Europe,ABA League,KK Cedevita Olimpija,KK Crvena Zvezda,Q1,22,3.65,1.24,169.5,0.3415
+31735838,2026-12-06 17:00,1796572800,Europe,ABA League,KK Cedevita Olimpija,KK Crvena Zvezda,Q1,25,7.85,1.05,169.5,0.3415
+31784099,2026-12-06 17:00,1796572800,Belgium,Top Division - Women,LDP Donza (Wom),Spirou Basket PDL (Wom),H1,30,2.52,1.46,127.5,0.8531
+31784099,2026-12-06 17:00,1796572800,Belgium,Top Division - Women,LDP Donza (Wom),Spirou Basket PDL (Wom),H1,35,7.1,1.065,127.5,0.8531
+31784099,2026-12-06 17:00,1796572800,Belgium,Top Division - Women,LDP Donza (Wom),Spirou Basket PDL (Wom),Q1,18,5.85,1.1,127.5,0.8531
+31759676,2026-12-06 17:00,1796572800,France,LFB - Women,Landerneau Bretagne (Wom),Basket Landes (Wom),H1,30,1.68,2.05,134.0,0.2873
+31759676,2026-12-06 17:00,1796572800,France,LFB - Women,Landerneau Bretagne (Wom),Basket Landes (Wom),H1,35,3.76,1.2,134.0,0.2873
+31759676,2026-12-06 17:00,1796572800,France,LFB - Women,Landerneau Bretagne (Wom),Basket Landes (Wom),H1,40,8.8,1.015,134.0,0.2873
+31759676,2026-12-06 17:00,1796572800,France,LFB - Women,Landerneau Bretagne (Wom),Basket Landes (Wom),Q1,18,3.56,1.24,134.0,0.2873
+31759676,2026-12-06 17:00,1796572800,France,LFB - Women,Landerneau Bretagne (Wom),Basket Landes (Wom),Q1,22,8.8,1.015,134.0,0.2873
+31813970,2026-12-06 17:00,1796572800,United Kingdom,BCB,London Cavaliers,Bristol Hurricanes,H1,30,1.13,5.1,169.5,0.5638
+31813970,2026-12-06 17:00,1796572800,United Kingdom,BCB,London Cavaliers,Bristol Hurricanes,H1,35,1.6,2.2,169.5,0.5638
+31813970,2026-12-06 17:00,1796572800,United Kingdom,BCB,London Cavaliers,Bristol Hurricanes,H1,40,3.25,1.29,169.5,0.5638
+31813970,2026-12-06 17:00,1796572800,United Kingdom,BCB,London Cavaliers,Bristol Hurricanes,Q1,18,1.85,1.85,169.5,0.5638
+31813970,2026-12-06 17:00,1796572800,United Kingdom,BCB,London Cavaliers,Bristol Hurricanes,Q1,22,4.9,1.14,169.5,0.5638
+31813970,2026-12-06 17:00,1796572800,United Kingdom,BCB,London Cavaliers,Bristol Hurricanes,Q1,25,10.0,1.02,169.5,0.5638
+31772563,2026-12-06 17:00,1796572800,Portugal,Pro Liga,Lusitania,Illiabum Clube,H1,30,1.26,3.47,152.5,0.7464
+31772563,2026-12-06 17:00,1796572800,Portugal,Pro Liga,Lusitania,Illiabum Clube,H1,35,2.12,1.64,152.5,0.7464
+31772563,2026-12-06 17:00,1796572800,Portugal,Pro Liga,Lusitania,Illiabum Clube,H1,40,5.1,1.13,152.5,0.7464
+31772563,2026-12-06 17:00,1796572800,Portugal,Pro Liga,Lusitania,Illiabum Clube,Q1,18,2.3,1.55,152.5,0.7464
+31772563,2026-12-06 17:00,1796572800,Portugal,Pro Liga,Lusitania,Illiabum Clube,Q1,22,7.1,1.065,152.5,0.7464
+31784097,2026-12-06 17:00,1796572800,Netherlands,Dutch Basketball League - Women,Orange Lions Academy (Wom),Landslake Lions (Wom),H1,30,1.27,3.05,,0.2937
+31784097,2026-12-06 17:00,1796572800,Netherlands,Dutch Basketball League - Women,Orange Lions Academy (Wom),Landslake Lions (Wom),H1,35,2.18,1.52,,0.2937
+31784097,2026-12-06 17:00,1796572800,Netherlands,Dutch Basketball League - Women,Orange Lions Academy (Wom),Landslake Lions (Wom),H1,40,5.2,1.08,,0.2937
+31784097,2026-12-06 17:00,1796572800,Netherlands,Dutch Basketball League - Women,Orange Lions Academy (Wom),Landslake Lions (Wom),Q1,18,2.22,1.5,,0.2937
+31784097,2026-12-06 17:00,1796572800,Netherlands,Dutch Basketball League - Women,Orange Lions Academy (Wom),Landslake Lions (Wom),Q1,22,6.0,1.05,,0.2937
+31651375,2026-12-06 17:00,1796572800,Italy,Serie A,Pallacanestro Reggiana,Maxima Roma,H1,30,1.05,7.85,171.5,0.4784
+31651375,2026-12-06 17:00,1796572800,Italy,Serie A,Pallacanestro Reggiana,Maxima Roma,H1,35,1.28,3.3,171.5,0.4784
+31651375,2026-12-06 17:00,1796572800,Italy,Serie A,Pallacanestro Reggiana,Maxima Roma,H1,40,2.1,1.65,171.5,0.4784
+31651375,2026-12-06 17:00,1796572800,Italy,Serie A,Pallacanestro Reggiana,Maxima Roma,Q1,18,1.51,2.39,171.5,0.4784
+31651375,2026-12-06 17:00,1796572800,Italy,Serie A,Pallacanestro Reggiana,Maxima Roma,Q1,22,3.3,1.28,171.5,0.4784
+31651375,2026-12-06 17:00,1796572800,Italy,Serie A,Pallacanestro Reggiana,Maxima Roma,Q1,25,7.5,1.055,171.5,0.4784
+31735843,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,Rigas Zelli,VEF Riga,H1,30,1.075,6.7,169.0,0.6484
+31735843,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,Rigas Zelli,VEF Riga,H1,35,1.4,2.7,169.0,0.6484
+31735843,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,Rigas Zelli,VEF Riga,H1,40,2.52,1.46,169.0,0.6484
+31735843,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,Rigas Zelli,VEF Riga,Q1,18,1.65,2.1,169.0,0.6484
+31735843,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,Rigas Zelli,VEF Riga,Q1,22,4.15,1.19,169.0,0.6484
+31735843,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,Rigas Zelli,VEF Riga,Q1,25,8.5,1.04,169.0,0.6484
+31716530,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,SC Rist Wedel,Hertener Loewen,H1,30,1.34,3.0,144.5,0.6128
+31716530,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,SC Rist Wedel,Hertener Loewen,H1,35,2.52,1.46,144.5,0.6128
+31716530,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,SC Rist Wedel,Hertener Loewen,H1,40,7.1,1.065,144.5,0.6128
+31716530,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,SC Rist Wedel,Hertener Loewen,Q1,18,2.7,1.4,144.5,0.6128
+31716530,2026-12-06 17:00,1796572800,Germany,2.BBL Pro B,SC Rist Wedel,Hertener Loewen,Q1,22,8.5,1.04,144.5,0.6128
+31759678,2026-12-06 17:00,1796572800,Spain,Liga ACB,San Pablo Burgos,Club Joventut Badalona,H1,30,1.06,9.0,176.5,0.3639
+31759678,2026-12-06 17:00,1796572800,Spain,Liga ACB,San Pablo Burgos,Club Joventut Badalona,H1,35,1.26,3.7,176.5,0.3639
+31759678,2026-12-06 17:00,1796572800,Spain,Liga ACB,San Pablo Burgos,Club Joventut Badalona,H1,40,2.06,1.76,176.5,0.3639
+31759678,2026-12-06 17:00,1796572800,Spain,Liga ACB,San Pablo Burgos,Club Joventut Badalona,Q1,18,1.53,2.43,176.5,0.3639
+31759678,2026-12-06 17:00,1796572800,Spain,Liga ACB,San Pablo Burgos,Club Joventut Badalona,Q1,22,3.5,1.28,176.5,0.3639
+31759678,2026-12-06 17:00,1796572800,Spain,Liga ACB,San Pablo Burgos,Club Joventut Badalona,Q1,25,9.0,1.06,176.5,0.3639
+31651399,2026-12-06 17:00,1796572800,Italy,Serie B,Siaz Basket Piazza Armerina,Orzi Basket,H1,30,1.27,3.4,150.0,0.4946
+31651399,2026-12-06 17:00,1796572800,Italy,Serie B,Siaz Basket Piazza Armerina,Orzi Basket,H1,35,2.21,1.59,150.0,0.4946
+31651399,2026-12-06 17:00,1796572800,Italy,Serie B,Siaz Basket Piazza Armerina,Orzi Basket,H1,40,5.85,1.1,150.0,0.4946
+31651399,2026-12-06 17:00,1796572800,Italy,Serie B,Siaz Basket Piazza Armerina,Orzi Basket,Q1,18,2.59,1.44,150.0,0.4946
+31651399,2026-12-06 17:00,1796572800,Italy,Serie B,Siaz Basket Piazza Armerina,Orzi Basket,Q1,22,8.2,1.045,150.0,0.4946
+31735841,2026-12-06 17:00,1796572800,Poland,PLKK - Women,TS Wisla Krakow (Wom),AZS UMCS Lublin (Wom),H1,30,1.26,3.47,146.5,0.3246
+31735841,2026-12-06 17:00,1796572800,Poland,PLKK - Women,TS Wisla Krakow (Wom),AZS UMCS Lublin (Wom),H1,35,2.12,1.64,146.5,0.3246
+31735841,2026-12-06 17:00,1796572800,Poland,PLKK - Women,TS Wisla Krakow (Wom),AZS UMCS Lublin (Wom),H1,40,5.35,1.12,146.5,0.3246
+31735844,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,TalTech,KK Parnu,H1,30,1.33,3.05,149.0,0.6585
+31735844,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,TalTech,KK Parnu,H1,35,2.45,1.48,149.0,0.6585
+31735844,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,TalTech,KK Parnu,H1,40,6.7,1.075,149.0,0.6585
+31735844,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,TalTech,KK Parnu,Q1,18,2.68,1.41,149.0,0.6585
+31735844,2026-12-06 17:00,1796572800,Europe,Latvian-Estonian League,TalTech,KK Parnu,Q1,22,8.5,1.04,149.0,0.6585
+31651370,2026-12-06 17:00,1796572800,Austria,Austrian Cup,UKJ Mistelbach Mustangs,BBC Nord Dragonz,H1,30,1.22,3.83,162.5,0.1027
+31651370,2026-12-06 17:00,1796572800,Austria,Austrian Cup,UKJ Mistelbach Mustangs,BBC Nord Dragonz,H1,35,1.85,1.85,162.5,0.1027
+31651370,2026-12-06 17:00,1796572800,Austria,Austrian Cup,UKJ Mistelbach Mustangs,BBC Nord Dragonz,H1,40,4.15,1.19,162.5,0.1027
+31651370,2026-12-06 17:00,1796572800,Austria,Austrian Cup,UKJ Mistelbach Mustangs,BBC Nord Dragonz,Q1,18,2.1,1.65,162.5,0.1027
+31651370,2026-12-06 17:00,1796572800,Austria,Austrian Cup,UKJ Mistelbach Mustangs,BBC Nord Dragonz,Q1,22,6.0,1.095,162.5,0.1027
+31651370,2026-12-06 17:00,1796572800,Austria,Austrian Cup,UKJ Mistelbach Mustangs,BBC Nord Dragonz,Q1,25,12.0,1.009,162.5,0.1027
+31759677,2026-12-06 17:00,1796572800,Iceland,Premier League - Women,UMF Tindastoll (Wom),Njardvik (Wom),H1,30,1.1,4.75,160.5,0.3095
+31759677,2026-12-06 17:00,1796572800,Iceland,Premier League - Women,UMF Tindastoll (Wom),Njardvik (Wom),H1,35,1.52,2.18,160.5,0.3095
+31759677,2026-12-06 17:00,1796572800,Iceland,Premier League - Women,UMF Tindastoll (Wom),Njardvik (Wom),H1,40,2.9,1.3,160.5,0.3095
+31759677,2026-12-06 17:00,1796572800,Iceland,Premier League - Women,UMF Tindastoll (Wom),Njardvik (Wom),Q1,18,1.8,1.8,160.5,0.3095
+31759677,2026-12-06 17:00,1796572800,Iceland,Premier League - Women,UMF Tindastoll (Wom),Njardvik (Wom),Q1,22,4.3,1.13,160.5,0.3095
+31759677,2026-12-06 17:00,1796572800,Iceland,Premier League - Women,UMF Tindastoll (Wom),Njardvik (Wom),Q1,25,7.55,1.015,160.5,0.3095
+31703392,2026-12-06 17:00,1796572800,France,NM1,US Laval,CEP Lorient,H1,30,1.2,3.55,154.5,0.2841
+31703392,2026-12-06 17:00,1796572800,France,NM1,US Laval,CEP Lorient,H1,35,1.93,1.67,154.5,0.2841
+31703392,2026-12-06 17:00,1796572800,France,NM1,US Laval,CEP Lorient,H1,40,4.3,1.13,154.5,0.2841
+31703392,2026-12-06 17:00,1796572800,France,NM1,US Laval,CEP Lorient,Q1,18,2.22,1.5,154.5,0.2841
+31703392,2026-12-06 17:00,1796572800,France,NM1,US Laval,CEP Lorient,Q1,22,6.0,1.05,154.5,0.2841
+31814030,2026-12-06 17:00,1796572800,United Kingdom,BCB,Worthing Thunder,Newcastle Knights,H1,30,1.045,8.2,183.5,0.5054
+31814030,2026-12-06 17:00,1796572800,United Kingdom,BCB,Worthing Thunder,Newcastle Knights,H1,35,1.24,3.65,183.5,0.5054
+31814030,2026-12-06 17:00,1796572800,United Kingdom,BCB,Worthing Thunder,Newcastle Knights,H1,40,1.95,1.75,183.5,0.5054
+31796511,2026-12-06 17:30,1796574600,Portugal,Campeonato Nacional Division 2 - Women,BC Lis Ipleiria (Wom),SL Benfica B (Wom),H1,30,2.45,1.48,,0.1233
+31796511,2026-12-06 17:30,1796574600,Portugal,Campeonato Nacional Division 2 - Women,BC Lis Ipleiria (Wom),SL Benfica B (Wom),H1,35,7.1,1.065,,0.1233
+31796511,2026-12-06 17:30,1796574600,Portugal,Campeonato Nacional Division 2 - Women,BC Lis Ipleiria (Wom),SL Benfica B (Wom),Q1,18,5.35,1.12,,0.1233
+31814776,2026-12-06 17:30,1796574600,Africa,East Africa Championship Cup,KPA BC,Kern,H1,30,1.44,2.59,,
+31814776,2026-12-06 17:30,1796574600,Africa,East Africa Championship Cup,KPA BC,Kern,H1,35,3.0,1.34,,
+31814776,2026-12-06 17:30,1796574600,Africa,East Africa Championship Cup,KPA BC,Kern,H1,40,8.2,1.045,,
+31651376,2026-12-06 17:30,1796574600,Italy,Serie A,Olimpia Milano,Givova Scafati,H1,30,1.095,6.0,168.5,0.887
+31651376,2026-12-06 17:30,1796574600,Italy,Serie A,Olimpia Milano,Givova Scafati,H1,35,1.44,2.59,168.5,0.887
+31651376,2026-12-06 17:30,1796574600,Italy,Serie A,Olimpia Milano,Givova Scafati,H1,40,2.59,1.44,168.5,0.887
+31651376,2026-12-06 17:30,1796574600,Italy,Serie A,Olimpia Milano,Givova Scafati,Q1,18,1.72,2.0,168.5,0.887
+31651376,2026-12-06 17:30,1796574600,Italy,Serie A,Olimpia Milano,Givova Scafati,Q1,22,4.15,1.19,168.5,0.887
+31651376,2026-12-06 17:30,1796574600,Italy,Serie A,Olimpia Milano,Givova Scafati,Q1,25,9.0,1.03,168.5,0.887
+31651398,2026-12-06 17:30,1796574600,Italy,Serie B,Orlandina Basket CDO,A2A Leonessa Brescia,H1,30,1.19,4.15,156.0,0.3333
+31651398,2026-12-06 17:30,1796574600,Italy,Serie B,Orlandina Basket CDO,A2A Leonessa Brescia,H1,35,1.85,1.85,156.0,0.3333
+31651398,2026-12-06 17:30,1796574600,Italy,Serie B,Orlandina Basket CDO,A2A Leonessa Brescia,H1,40,4.15,1.19,156.0,0.3333
+31651398,2026-12-06 17:30,1796574600,Italy,Serie B,Orlandina Basket CDO,A2A Leonessa Brescia,Q1,18,2.23,1.58,156.0,0.3333
+31651398,2026-12-06 17:30,1796574600,Italy,Serie B,Orlandina Basket CDO,A2A Leonessa Brescia,Q1,22,6.7,1.075,156.0,0.3333
+31651398,2026-12-06 17:30,1796574600,Italy,Serie B,Orlandina Basket CDO,A2A Leonessa Brescia,Q1,25,13.0,1.007,156.0,0.3333
+31796512,2026-12-06 17:30,1796574600,Portugal,Campeonato Nacional Division 2 - Women,Paco de Arcos BC (Wom),Tramagal Sport Uniao (Wom),H1,30,3.0,1.34,,0.6484
+31796512,2026-12-06 17:30,1796574600,Portugal,Campeonato Nacional Division 2 - Women,Paco de Arcos BC (Wom),Tramagal Sport Uniao (Wom),H1,35,8.5,1.04,,0.6484
+31796512,2026-12-06 17:30,1796574600,Portugal,Campeonato Nacional Division 2 - Women,Paco de Arcos BC (Wom),Tramagal Sport Uniao (Wom),Q1,18,6.7,1.075,,0.6484
+31736253,2026-12-06 17:30,1796574600,Poland,PLK,Trefl Sopot,Zastal Zielona Gora,H1,30,1.065,7.1,171.5,0.1583
+31736253,2026-12-06 17:30,1796574600,Poland,PLK,Trefl Sopot,Zastal Zielona Gora,H1,35,1.33,3.05,171.5,0.1583
+31736253,2026-12-06 17:30,1796574600,Poland,PLK,Trefl Sopot,Zastal Zielona Gora,H1,40,2.3,1.55,171.5,0.1583
+31736253,2026-12-06 17:30,1796574600,Poland,PLK,Trefl Sopot,Zastal Zielona Gora,Q1,18,1.65,2.1,171.5,0.1583
+31736253,2026-12-06 17:30,1796574600,Poland,PLK,Trefl Sopot,Zastal Zielona Gora,Q1,22,4.15,1.19,171.5,0.1583
+31736253,2026-12-06 17:30,1796574600,Poland,PLK,Trefl Sopot,Zastal Zielona Gora,Q1,25,8.5,1.04,171.5,0.1583
+31736338,2026-12-06 18:00,1796576400,Poland,PLKK - Women,AZS AJP Gorzow Wielkopolski (Wom),Sleza Wroclaw (Wom),H1,30,1.29,3.25,146.0,0.7714
+31736338,2026-12-06 18:00,1796576400,Poland,PLKK - Women,AZS AJP Gorzow Wielkopolski (Wom),Sleza Wroclaw (Wom),H1,35,2.2,1.6,146.0,0.7714
+31736338,2026-12-06 18:00,1796576400,Poland,PLKK - Women,AZS AJP Gorzow Wielkopolski (Wom),Sleza Wroclaw (Wom),H1,40,5.55,1.11,146.0,0.7714
+31651406,2026-12-06 18:00,1796576400,Italy,Serie B,Allianz Pazienza Cestistica San Severo,Dany Basket Quarrata,H1,30,1.14,4.9,159.0,0.6476
+31651406,2026-12-06 18:00,1796576400,Italy,Serie B,Allianz Pazienza Cestistica San Severo,Dany Basket Quarrata,H1,35,1.64,2.12,159.0,0.6476
+31651406,2026-12-06 18:00,1796576400,Italy,Serie B,Allianz Pazienza Cestistica San Severo,Dany Basket Quarrata,H1,40,3.4,1.27,159.0,0.6476
+31651406,2026-12-06 18:00,1796576400,Italy,Serie B,Allianz Pazienza Cestistica San Severo,Dany Basket Quarrata,Q1,18,1.98,1.7,159.0,0.6476
+31651406,2026-12-06 18:00,1796576400,Italy,Serie B,Allianz Pazienza Cestistica San Severo,Dany Basket Quarrata,Q1,22,5.85,1.1,159.0,0.6476
+31651406,2026-12-06 18:00,1796576400,Italy,Serie B,Allianz Pazienza Cestistica San Severo,Dany Basket Quarrata,Q1,25,12.0,1.009,159.0,0.6476
+31747942,2026-12-06 18:00,1796576400,Cyprus,Basket League,Anorthosis BC,Achilleas Kaimakli,H1,30,1.16,4.57,,0.7095
+31747942,2026-12-06 18:00,1796576400,Cyprus,Basket League,Anorthosis BC,Achilleas Kaimakli,H1,35,1.72,2.0,,0.7095
+31747942,2026-12-06 18:00,1796576400,Cyprus,Basket League,Anorthosis BC,Achilleas Kaimakli,H1,40,3.75,1.23,,0.7095
+31747942,2026-12-06 18:00,1796576400,Cyprus,Basket League,Anorthosis BC,Achilleas Kaimakli,Q1,18,2.1,1.65,,0.7095
+31747942,2026-12-06 18:00,1796576400,Cyprus,Basket League,Anorthosis BC,Achilleas Kaimakli,Q1,22,6.0,1.095,,0.7095
+31747942,2026-12-06 18:00,1796576400,Cyprus,Basket League,Anorthosis BC,Achilleas Kaimakli,Q1,25,12.5,1.008,,0.7095
+31651405,2026-12-06 18:00,1796576400,Italy,Serie B,BA Latina,Mens Sana 1871 Basket,H1,30,1.15,4.75,158.0,0.5932
+31651405,2026-12-06 18:00,1796576400,Italy,Serie B,BA Latina,Mens Sana 1871 Basket,H1,35,1.65,2.1,158.0,0.5932
+31651405,2026-12-06 18:00,1796576400,Italy,Serie B,BA Latina,Mens Sana 1871 Basket,H1,40,3.65,1.24,158.0,0.5932
+31651405,2026-12-06 18:00,1796576400,Italy,Serie B,BA Latina,Mens Sana 1871 Basket,Q1,18,2.05,1.68,158.0,0.5932
+31651405,2026-12-06 18:00,1796576400,Italy,Serie B,BA Latina,Mens Sana 1871 Basket,Q1,22,6.0,1.095,158.0,0.5932
+31651405,2026-12-06 18:00,1796576400,Italy,Serie B,BA Latina,Mens Sana 1871 Basket,Q1,25,12.5,1.008,158.0,0.5932
+31726742,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,BC Broni 93 (Wom),ASD San Martino di Lupari (Wom),H1,30,1.51,2.39,140.0,0.7584
+31726742,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,BC Broni 93 (Wom),ASD San Martino di Lupari (Wom),H1,35,3.15,1.31,140.0,0.7584
+31726742,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,BC Broni 93 (Wom),ASD San Martino di Lupari (Wom),H1,40,8.5,1.04,140.0,0.7584
+31726742,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,BC Broni 93 (Wom),ASD San Martino di Lupari (Wom),Q1,18,3.1,1.32,140.0,0.7584
+31726742,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,BC Broni 93 (Wom),ASD San Martino di Lupari (Wom),Q1,22,9.3,1.027,140.0,0.7584
+31651404,2026-12-06 18:00,1796576400,Italy,Serie B,BC Lucca,Golfo Piombino,H1,30,1.18,4.3,154.5,0.6134
+31651404,2026-12-06 18:00,1796576400,Italy,Serie B,BC Lucca,Golfo Piombino,H1,35,1.8,1.88,154.5,0.6134
+31651404,2026-12-06 18:00,1796576400,Italy,Serie B,BC Lucca,Golfo Piombino,H1,40,3.83,1.22,154.5,0.6134
+31651404,2026-12-06 18:00,1796576400,Italy,Serie B,BC Lucca,Golfo Piombino,Q1,18,2.15,1.62,154.5,0.6134
+31651404,2026-12-06 18:00,1796576400,Italy,Serie B,BC Lucca,Golfo Piombino,Q1,22,6.3,1.085,154.5,0.6134
+31651404,2026-12-06 18:00,1796576400,Italy,Serie B,BC Lucca,Golfo Piombino,Q1,25,13.0,1.007,154.5,0.6134
+31651378,2026-12-06 18:00,1796576400,Italy,Serie A,BC Roma,Aquila Basket Trento,H1,30,1.02,10.0,184.0,0.7464
+31651378,2026-12-06 18:00,1796576400,Italy,Serie A,BC Roma,Aquila Basket Trento,H1,35,1.14,4.9,184.0,0.7464
+31651378,2026-12-06 18:00,1796576400,Italy,Serie A,BC Roma,Aquila Basket Trento,H1,40,1.58,2.23,184.0,0.7464
+31651378,2026-12-06 18:00,1796576400,Italy,Serie A,BC Roma,Aquila Basket Trento,Q1,18,1.32,3.1,184.0,0.7464
+31651378,2026-12-06 18:00,1796576400,Italy,Serie A,BC Roma,Aquila Basket Trento,Q1,22,2.52,1.46,184.0,0.7464
+31651378,2026-12-06 18:00,1796576400,Italy,Serie A,BC Roma,Aquila Basket Trento,Q1,25,5.1,1.13,184.0,0.7464
+31716894,2026-12-06 18:00,1796576400,Germany,BBL,Bayern Munich,Telekom Baskets Bonn,H1,30,1.1,7.0,164.5,0.8642
+31716894,2026-12-06 18:00,1796576400,Germany,BBL,Bayern Munich,Telekom Baskets Bonn,H1,35,1.45,2.63,164.5,0.8642
+31716894,2026-12-06 18:00,1796576400,Germany,BBL,Bayern Munich,Telekom Baskets Bonn,H1,40,2.75,1.42,164.5,0.8642
+31716894,2026-12-06 18:00,1796576400,Germany,BBL,Bayern Munich,Telekom Baskets Bonn,Q1,18,1.87,1.94,164.5,0.8642
+31716894,2026-12-06 18:00,1796576400,Germany,BBL,Bayern Munich,Telekom Baskets Bonn,Q1,22,4.9,1.17,164.5,0.8642
+31716894,2026-12-06 18:00,1796576400,Germany,BBL,Bayern Munich,Telekom Baskets Bonn,Q1,25,13.0,1.025,164.5,0.8642
+31760162,2026-12-06 18:00,1796576400,Italy,Serie A2,Benedetto XIV Cento,JuveCaserta Basket,H1,30,1.1,5.85,160.5,0.5516
+31760162,2026-12-06 18:00,1796576400,Italy,Serie A2,Benedetto XIV Cento,JuveCaserta Basket,H1,35,1.48,2.45,160.5,0.5516
+31760162,2026-12-06 18:00,1796576400,Italy,Serie A2,Benedetto XIV Cento,JuveCaserta Basket,H1,40,3.0,1.34,160.5,0.5516
+31760162,2026-12-06 18:00,1796576400,Italy,Serie A2,Benedetto XIV Cento,JuveCaserta Basket,Q1,18,1.85,1.85,160.5,0.5516
+31760162,2026-12-06 18:00,1796576400,Italy,Serie A2,Benedetto XIV Cento,JuveCaserta Basket,Q1,22,4.75,1.15,160.5,0.5516
+31760162,2026-12-06 18:00,1796576400,Italy,Serie A2,Benedetto XIV Cento,JuveCaserta Basket,Q1,25,10.0,1.02,160.5,0.5516
+31784323,2026-12-06 18:00,1796576400,Spain,Segunda FEB,CB Benicarlo,Iraurgi Saski Baloia,H1,30,1.22,3.83,154.0,0.6754
+31784323,2026-12-06 18:00,1796576400,Spain,Segunda FEB,CB Benicarlo,Iraurgi Saski Baloia,H1,35,1.88,1.82,154.0,0.6754
+31784323,2026-12-06 18:00,1796576400,Spain,Segunda FEB,CB Benicarlo,Iraurgi Saski Baloia,H1,40,4.57,1.16,154.0,0.6754
+31784323,2026-12-06 18:00,1796576400,Spain,Segunda FEB,CB Benicarlo,Iraurgi Saski Baloia,Q1,18,2.25,1.57,154.0,0.6754
+31784323,2026-12-06 18:00,1796576400,Spain,Segunda FEB,CB Benicarlo,Iraurgi Saski Baloia,Q1,22,7.1,1.065,154.0,0.6754
+31747950,2026-12-06 18:00,1796576400,Spain,Primera FEB,Fibwi Palma,Montakit Fuenlabrada,H1,30,1.13,5.1,158.5,0.3269
+31747950,2026-12-06 18:00,1796576400,Spain,Primera FEB,Fibwi Palma,Montakit Fuenlabrada,H1,35,1.58,2.23,158.5,0.3269
+31747950,2026-12-06 18:00,1796576400,Spain,Primera FEB,Fibwi Palma,Montakit Fuenlabrada,H1,40,3.25,1.29,158.5,0.3269
+31747950,2026-12-06 18:00,1796576400,Spain,Primera FEB,Fibwi Palma,Montakit Fuenlabrada,Q1,18,1.88,1.82,158.5,0.3269
+31747950,2026-12-06 18:00,1796576400,Spain,Primera FEB,Fibwi Palma,Montakit Fuenlabrada,Q1,22,5.1,1.13,158.5,0.3269
+31747950,2026-12-06 18:00,1796576400,Spain,Primera FEB,Fibwi Palma,Montakit Fuenlabrada,Q1,25,10.0,1.02,158.5,0.3269
+31760164,2026-12-06 18:00,1796576400,Italy,Serie A2,GTG Pistoia Basket 2000,Rinascita Basket Rimini,H1,30,1.19,4.15,153.0,0.5219
+31760164,2026-12-06 18:00,1796576400,Italy,Serie A2,GTG Pistoia Basket 2000,Rinascita Basket Rimini,H1,35,1.85,1.85,153.0,0.5219
+31760164,2026-12-06 18:00,1796576400,Italy,Serie A2,GTG Pistoia Basket 2000,Rinascita Basket Rimini,H1,40,4.3,1.18,153.0,0.5219
+31760164,2026-12-06 18:00,1796576400,Italy,Serie A2,GTG Pistoia Basket 2000,Rinascita Basket Rimini,Q1,18,2.2,1.6,153.0,0.5219
+31760164,2026-12-06 18:00,1796576400,Italy,Serie A2,GTG Pistoia Basket 2000,Rinascita Basket Rimini,Q1,22,6.7,1.075,153.0,0.5219
+31760164,2026-12-06 18:00,1796576400,Italy,Serie A2,GTG Pistoia Basket 2000,Rinascita Basket Rimini,Q1,25,13.0,1.007,153.0,0.5219
+31747951,2026-12-06 18:00,1796576400,Spain,Primera FEB,Gipuzkoa Basket,Caja 87 Baloncesto,H1,30,1.15,4.75,156.0,0.5288
+31747951,2026-12-06 18:00,1796576400,Spain,Primera FEB,Gipuzkoa Basket,Caja 87 Baloncesto,H1,35,1.65,2.1,156.0,0.5288
+31747951,2026-12-06 18:00,1796576400,Spain,Primera FEB,Gipuzkoa Basket,Caja 87 Baloncesto,H1,40,3.65,1.24,156.0,0.5288
+31747951,2026-12-06 18:00,1796576400,Spain,Primera FEB,Gipuzkoa Basket,Caja 87 Baloncesto,Q1,18,2.0,1.72,156.0,0.5288
+31747951,2026-12-06 18:00,1796576400,Spain,Primera FEB,Gipuzkoa Basket,Caja 87 Baloncesto,Q1,22,5.85,1.1,156.0,0.5288
+31747951,2026-12-06 18:00,1796576400,Spain,Primera FEB,Gipuzkoa Basket,Caja 87 Baloncesto,Q1,25,12.0,1.009,156.0,0.5288
+31760157,2026-12-06 18:00,1796576400,Israel,Super League,Hapoel Galil Elyon,Hapoel HaEmek,H1,30,1.075,6.7,163.0,0.5535
+31760157,2026-12-06 18:00,1796576400,Israel,Super League,Hapoel Galil Elyon,Hapoel HaEmek,H1,35,1.4,2.7,163.0,0.5535
+31760157,2026-12-06 18:00,1796576400,Israel,Super League,Hapoel Galil Elyon,Hapoel HaEmek,H1,40,2.59,1.44,163.0,0.5535
+31760157,2026-12-06 18:00,1796576400,Israel,Super League,Hapoel Galil Elyon,Hapoel HaEmek,Q1,18,1.72,2.0,163.0,0.5535
+31760157,2026-12-06 18:00,1796576400,Israel,Super League,Hapoel Galil Elyon,Hapoel HaEmek,Q1,22,4.3,1.18,163.0,0.5535
+31760157,2026-12-06 18:00,1796576400,Israel,Super League,Hapoel Galil Elyon,Hapoel HaEmek,Q1,25,9.3,1.027,163.0,0.5535
+31651403,2026-12-06 18:00,1796576400,Italy,Serie B,Herons Montecatini,SSD San Giobbe Chiusi,H1,30,1.18,4.3,154.5,0.6052
+31651403,2026-12-06 18:00,1796576400,Italy,Serie B,Herons Montecatini,SSD San Giobbe Chiusi,H1,35,1.8,1.88,154.5,0.6052
+31651403,2026-12-06 18:00,1796576400,Italy,Serie B,Herons Montecatini,SSD San Giobbe Chiusi,H1,40,4.15,1.19,154.5,0.6052
+31651403,2026-12-06 18:00,1796576400,Italy,Serie B,Herons Montecatini,SSD San Giobbe Chiusi,Q1,18,2.15,1.62,154.5,0.6052
+31651403,2026-12-06 18:00,1796576400,Italy,Serie B,Herons Montecatini,SSD San Giobbe Chiusi,Q1,22,6.3,1.085,154.5,0.6052
+31651403,2026-12-06 18:00,1796576400,Italy,Serie B,Herons Montecatini,SSD San Giobbe Chiusi,Q1,25,13.0,1.007,154.5,0.6052
+31651407,2026-12-06 18:00,1796576400,Italy,Serie B,Janus Fabriano,Loreto Basket Pesaro,H1,30,1.22,3.83,156.0,0.8214
+31651407,2026-12-06 18:00,1796576400,Italy,Serie B,Janus Fabriano,Loreto Basket Pesaro,H1,35,1.85,1.85,156.0,0.8214
+31651407,2026-12-06 18:00,1796576400,Italy,Serie B,Janus Fabriano,Loreto Basket Pesaro,H1,40,4.3,1.18,156.0,0.8214
+31651407,2026-12-06 18:00,1796576400,Italy,Serie B,Janus Fabriano,Loreto Basket Pesaro,Q1,18,2.2,1.6,156.0,0.8214
+31651407,2026-12-06 18:00,1796576400,Italy,Serie B,Janus Fabriano,Loreto Basket Pesaro,Q1,22,6.3,1.085,156.0,0.8214
+31651407,2026-12-06 18:00,1796576400,Italy,Serie B,Janus Fabriano,Loreto Basket Pesaro,Q1,25,13.0,1.007,156.0,0.8214
+31760160,2026-12-06 18:00,1796576400,Italy,Serie A2,JuVi Cremona Basket,Dinamo Sassari,H1,30,1.16,4.57,154.0,0.4795
+31760160,2026-12-06 18:00,1796576400,Italy,Serie A2,JuVi Cremona Basket,Dinamo Sassari,H1,35,1.75,1.95,154.0,0.4795
+31760160,2026-12-06 18:00,1796576400,Italy,Serie A2,JuVi Cremona Basket,Dinamo Sassari,H1,40,3.83,1.22,154.0,0.4795
+31760160,2026-12-06 18:00,1796576400,Italy,Serie A2,JuVi Cremona Basket,Dinamo Sassari,Q1,18,2.1,1.65,154.0,0.4795
+31760160,2026-12-06 18:00,1796576400,Italy,Serie A2,JuVi Cremona Basket,Dinamo Sassari,Q1,22,6.15,1.09,154.0,0.4795
+31760160,2026-12-06 18:00,1796576400,Italy,Serie A2,JuVi Cremona Basket,Dinamo Sassari,Q1,25,12.5,1.008,154.0,0.4795
+31797566,2026-12-06 18:00,1796576400,Poland,1 Liga,KSK Notec Inowroclaw,Sokol Lancut,H1,30,1.065,7.1,168.5,0.4865
+31797566,2026-12-06 18:00,1796576400,Poland,1 Liga,KSK Notec Inowroclaw,Sokol Lancut,H1,35,1.36,2.87,168.5,0.4865
+31797566,2026-12-06 18:00,1796576400,Poland,1 Liga,KSK Notec Inowroclaw,Sokol Lancut,H1,40,2.45,1.48,168.5,0.4865
+31797566,2026-12-06 18:00,1796576400,Poland,1 Liga,KSK Notec Inowroclaw,Sokol Lancut,Q1,18,1.65,2.1,168.5,0.4865
+31797566,2026-12-06 18:00,1796576400,Poland,1 Liga,KSK Notec Inowroclaw,Sokol Lancut,Q1,22,4.15,1.19,168.5,0.4865
+31797566,2026-12-06 18:00,1796576400,Poland,1 Liga,KSK Notec Inowroclaw,Sokol Lancut,Q1,25,9.0,1.03,168.5,0.4865
+31760159,2026-12-06 18:00,1796576400,Italy,Serie A2,Libertas Livorno,Ruvo di Puglia,H1,30,1.28,3.3,154.5,0.8834
+31760159,2026-12-06 18:00,1796576400,Italy,Serie A2,Libertas Livorno,Ruvo di Puglia,H1,35,2.12,1.64,154.5,0.8834
+31760159,2026-12-06 18:00,1796576400,Italy,Serie A2,Libertas Livorno,Ruvo di Puglia,H1,40,5.1,1.13,154.5,0.8834
+31760159,2026-12-06 18:00,1796576400,Italy,Serie A2,Libertas Livorno,Ruvo di Puglia,Q1,18,2.45,1.48,154.5,0.8834
+31760159,2026-12-06 18:00,1796576400,Italy,Serie A2,Libertas Livorno,Ruvo di Puglia,Q1,22,7.5,1.055,154.5,0.8834
+31726741,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Magnolia Campobasso (Wom),RMB Brixia (Wom),H1,30,2.39,1.51,141.5,0.9046
+31726741,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Magnolia Campobasso (Wom),RMB Brixia (Wom),H1,35,6.15,1.09,141.5,0.9046
+31726741,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Magnolia Campobasso (Wom),RMB Brixia (Wom),Q1,18,4.57,1.16,141.5,0.9046
+31726741,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Magnolia Campobasso (Wom),RMB Brixia (Wom),Q1,22,13.0,1.007,141.5,0.9046
+31760161,2026-12-06 18:00,1796576400,Italy,Serie A2,NP Vigevano 1955,UEB Gesteco Cividale,H1,30,1.18,4.3,152.5,0.4565
+31760161,2026-12-06 18:00,1796576400,Italy,Serie A2,NP Vigevano 1955,UEB Gesteco Cividale,H1,35,1.82,1.88,152.5,0.4565
+31760161,2026-12-06 18:00,1796576400,Italy,Serie A2,NP Vigevano 1955,UEB Gesteco Cividale,H1,40,4.15,1.19,152.5,0.4565
+31760161,2026-12-06 18:00,1796576400,Italy,Serie A2,NP Vigevano 1955,UEB Gesteco Cividale,Q1,18,2.15,1.62,152.5,0.4565
+31760161,2026-12-06 18:00,1796576400,Italy,Serie A2,NP Vigevano 1955,UEB Gesteco Cividale,Q1,22,6.3,1.085,152.5,0.4565
+31760161,2026-12-06 18:00,1796576400,Italy,Serie A2,NP Vigevano 1955,UEB Gesteco Cividale,Q1,25,13.0,1.007,152.5,0.4565
+31651402,2026-12-06 18:00,1796576400,Italy,Serie B,OraSi Ravenna,SS Felice Scandone,H1,30,1.28,3.3,149.0,0.6134
+31651402,2026-12-06 18:00,1796576400,Italy,Serie B,OraSi Ravenna,SS Felice Scandone,H1,35,2.23,1.58,149.0,0.6134
+31651402,2026-12-06 18:00,1796576400,Italy,Serie B,OraSi Ravenna,SS Felice Scandone,H1,40,5.85,1.1,149.0,0.6134
+31651402,2026-12-06 18:00,1796576400,Italy,Serie B,OraSi Ravenna,SS Felice Scandone,Q1,18,2.59,1.44,149.0,0.6134
+31651402,2026-12-06 18:00,1796576400,Italy,Serie B,OraSi Ravenna,SS Felice Scandone,Q1,22,8.2,1.045,149.0,0.6134
+31651401,2026-12-06 18:00,1796576400,Italy,Serie B,Pallacanestro Roseto,Pielle Livorno,H1,30,1.11,5.55,161.5,0.4649
+31651401,2026-12-06 18:00,1796576400,Italy,Serie B,Pallacanestro Roseto,Pielle Livorno,H1,35,1.53,2.35,161.5,0.4649
+31651401,2026-12-06 18:00,1796576400,Italy,Serie B,Pallacanestro Roseto,Pielle Livorno,H1,40,3.15,1.31,161.5,0.4649
+31651401,2026-12-06 18:00,1796576400,Italy,Serie B,Pallacanestro Roseto,Pielle Livorno,Q1,18,1.88,1.82,161.5,0.4649
+31651401,2026-12-06 18:00,1796576400,Italy,Serie B,Pallacanestro Roseto,Pielle Livorno,Q1,22,5.1,1.13,161.5,0.4649
+31651401,2026-12-06 18:00,1796576400,Italy,Serie B,Pallacanestro Roseto,Pielle Livorno,Q1,25,10.0,1.02,161.5,0.4649
+31651396,2026-12-06 18:00,1796576400,Italy,Serie B,Rucker Sanve,Pallacanestro Vicenza 2012,H1,30,1.19,4.15,156.0,0.8214
+31651396,2026-12-06 18:00,1796576400,Italy,Serie B,Rucker Sanve,Pallacanestro Vicenza 2012,H1,35,1.85,1.85,156.0,0.8214
+31651396,2026-12-06 18:00,1796576400,Italy,Serie B,Rucker Sanve,Pallacanestro Vicenza 2012,H1,40,4.3,1.18,156.0,0.8214
+31651396,2026-12-06 18:00,1796576400,Italy,Serie B,Rucker Sanve,Pallacanestro Vicenza 2012,Q1,18,2.3,1.55,156.0,0.8214
+31651396,2026-12-06 18:00,1796576400,Italy,Serie B,Rucker Sanve,Pallacanestro Vicenza 2012,Q1,22,7.1,1.065,156.0,0.8214
+31736337,2026-12-06 18:00,1796576400,Poland,PLKK - Women,SKK Polonia Warszawa (Wom),Energa Torun (Wom),H1,30,1.22,3.83,148.0,0.6128
+31736337,2026-12-06 18:00,1796576400,Poland,PLKK - Women,SKK Polonia Warszawa (Wom),Energa Torun (Wom),H1,35,1.95,1.75,148.0,0.6128
+31736337,2026-12-06 18:00,1796576400,Poland,PLKK - Women,SKK Polonia Warszawa (Wom),Energa Torun (Wom),H1,40,4.75,1.15,148.0,0.6128
+31760167,2026-12-06 18:00,1796576400,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,H1,30,1.08,7.7,172.5,0.7278
+31760167,2026-12-06 18:00,1796576400,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,H1,35,1.35,3.05,172.5,0.7278
+31760167,2026-12-06 18:00,1796576400,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,H1,40,2.4,1.55,172.5,0.7278
+31760167,2026-12-06 18:00,1796576400,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,Q1,18,1.67,2.17,172.5,0.7278
+31760167,2026-12-06 18:00,1796576400,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,Q1,22,4.0,1.23,172.5,0.7278
+31760167,2026-12-06 18:00,1796576400,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,Q1,25,10.5,1.045,172.5,0.7278
+31726743,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Techmania Battipaglia (Wom),Panthers Roseto (Wom),H1,30,1.43,2.62,138.5,0.3573
+31726743,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Techmania Battipaglia (Wom),Panthers Roseto (Wom),H1,35,2.85,1.37,138.5,0.3573
+31726743,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Techmania Battipaglia (Wom),Panthers Roseto (Wom),H1,40,7.85,1.05,138.5,0.3573
+31726743,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Techmania Battipaglia (Wom),Panthers Roseto (Wom),Q1,18,2.85,1.37,138.5,0.3573
+31726743,2026-12-06 18:00,1796576400,Italy,Serie A1 - Women,Techmania Battipaglia (Wom),Panthers Roseto (Wom),Q1,22,8.5,1.04,138.5,0.3573
+31651395,2026-12-06 18:00,1796576400,Italy,Serie B,Treviglio Brianza,UCC Assigeco Piacenza,H1,30,1.22,3.83,152.0,0.5756
+31651395,2026-12-06 18:00,1796576400,Italy,Serie B,Treviglio Brianza,UCC Assigeco Piacenza,H1,35,1.94,1.73,152.0,0.5756
+31651395,2026-12-06 18:00,1796576400,Italy,Serie B,Treviglio Brianza,UCC Assigeco Piacenza,H1,40,4.75,1.15,152.0,0.5756
+31651395,2026-12-06 18:00,1796576400,Italy,Serie B,Treviglio Brianza,UCC Assigeco Piacenza,Q1,18,2.39,1.51,152.0,0.5756
+31651395,2026-12-06 18:00,1796576400,Italy,Serie B,Treviglio Brianza,UCC Assigeco Piacenza,Q1,22,7.5,1.055,152.0,0.5756
+31651368,2026-12-06 18:00,1796576400,Austria,Austrian Cup,UBSC Graz,BC Vienna,H1,30,1.075,6.7,,0.8617
+31651368,2026-12-06 18:00,1796576400,Austria,Austrian Cup,UBSC Graz,BC Vienna,H1,35,1.38,2.8,,0.8617
+31651368,2026-12-06 18:00,1796576400,Austria,Austrian Cup,UBSC Graz,BC Vienna,H1,40,2.45,1.48,,0.8617
+31651368,2026-12-06 18:00,1796576400,Austria,Austrian Cup,UBSC Graz,BC Vienna,Q1,18,1.62,2.15,,0.8617
+31651368,2026-12-06 18:00,1796576400,Austria,Austrian Cup,UBSC Graz,BC Vienna,Q1,22,3.75,1.23,,0.8617
+31651368,2026-12-06 18:00,1796576400,Austria,Austrian Cup,UBSC Graz,BC Vienna,Q1,25,8.5,1.04,,0.8617
+31772490,2026-12-06 18:00,1796576400,Italy,Serie A2 - Women,VelcoFin Vicenza (Wom),Sanga Milano (Wom),H1,30,1.48,2.45,138.0,0.2921
+31772490,2026-12-06 18:00,1796576400,Italy,Serie A2 - Women,VelcoFin Vicenza (Wom),Sanga Milano (Wom),H1,35,3.15,1.31,138.0,0.2921
+31772490,2026-12-06 18:00,1796576400,Italy,Serie A2 - Women,VelcoFin Vicenza (Wom),Sanga Milano (Wom),H1,40,8.5,1.04,138.0,0.2921
+31772490,2026-12-06 18:00,1796576400,Italy,Serie A2 - Women,VelcoFin Vicenza (Wom),Sanga Milano (Wom),Q1,18,3.15,1.31,138.0,0.2921
+31772490,2026-12-06 18:00,1796576400,Italy,Serie A2 - Women,VelcoFin Vicenza (Wom),Sanga Milano (Wom),Q1,22,10.0,1.02,138.0,0.2921
+31760165,2026-12-06 18:00,1796576400,Italy,Serie A2,Victoria Libertas Pesaro,New Basket Brindisi,H1,30,1.14,4.9,156.5,0.4809
+31760165,2026-12-06 18:00,1796576400,Italy,Serie A2,Victoria Libertas Pesaro,New Basket Brindisi,H1,35,1.64,2.12,156.5,0.4809
+31760165,2026-12-06 18:00,1796576400,Italy,Serie A2,Victoria Libertas Pesaro,New Basket Brindisi,H1,40,3.57,1.25,156.5,0.4809
+31760165,2026-12-06 18:00,1796576400,Italy,Serie A2,Victoria Libertas Pesaro,New Basket Brindisi,Q1,18,1.95,1.75,156.5,0.4809
+31760165,2026-12-06 18:00,1796576400,Italy,Serie A2,Victoria Libertas Pesaro,New Basket Brindisi,Q1,22,5.55,1.11,156.5,0.4809
+31760165,2026-12-06 18:00,1796576400,Italy,Serie A2,Victoria Libertas Pesaro,New Basket Brindisi,Q1,25,12.0,1.009,156.5,0.4809
+31651397,2026-12-06 18:00,1796576400,Italy,Serie B,Virtus Lumezzane,Ferrara Basket 2018,H1,30,1.44,2.59,143.5,0.7665
+31651397,2026-12-06 18:00,1796576400,Italy,Serie B,Virtus Lumezzane,Ferrara Basket 2018,H1,35,2.85,1.37,143.5,0.7665
+31651397,2026-12-06 18:00,1796576400,Italy,Serie B,Virtus Lumezzane,Ferrara Basket 2018,H1,40,7.85,1.05,143.5,0.7665
+31651397,2026-12-06 18:00,1796576400,Italy,Serie B,Virtus Lumezzane,Ferrara Basket 2018,Q1,18,3.15,1.31,143.5,0.7665
+31651397,2026-12-06 18:00,1796576400,Italy,Serie B,Virtus Lumezzane,Ferrara Basket 2018,Q1,22,10.0,1.02,143.5,0.7665
+31797565,2026-12-06 18:00,1796576400,Poland,1 Liga,WKK Wroclaw,KS Spojnia Stargard,H1,30,1.065,7.1,171.5,0.2841
+31797565,2026-12-06 18:00,1796576400,Poland,1 Liga,WKK Wroclaw,KS Spojnia Stargard,H1,35,1.34,3.0,171.5,0.2841
+31797565,2026-12-06 18:00,1796576400,Poland,1 Liga,WKK Wroclaw,KS Spojnia Stargard,H1,40,2.33,1.54,171.5,0.2841
+31797565,2026-12-06 18:00,1796576400,Poland,1 Liga,WKK Wroclaw,KS Spojnia Stargard,Q1,18,1.62,2.15,171.5,0.2841
+31797565,2026-12-06 18:00,1796576400,Poland,1 Liga,WKK Wroclaw,KS Spojnia Stargard,Q1,22,3.83,1.22,171.5,0.2841
+31797565,2026-12-06 18:00,1796576400,Poland,1 Liga,WKK Wroclaw,KS Spojnia Stargard,Q1,25,8.5,1.04,171.5,0.2841
+31651385,2026-12-06 18:10,1796577000,Lithuania,LKL,BC Gargzdai,BC Nevezis Kedainiai,H1,30,1.04,8.5,175.0,0.6361
+31651385,2026-12-06 18:10,1796577000,Lithuania,LKL,BC Gargzdai,BC Nevezis Kedainiai,H1,35,1.23,3.75,175.0,0.6361
+31651385,2026-12-06 18:10,1796577000,Lithuania,LKL,BC Gargzdai,BC Nevezis Kedainiai,H1,40,1.88,1.82,175.0,0.6361
+31651385,2026-12-06 18:10,1796577000,Lithuania,LKL,BC Gargzdai,BC Nevezis Kedainiai,Q1,18,1.48,2.45,175.0,0.6361
+31651385,2026-12-06 18:10,1796577000,Lithuania,LKL,BC Gargzdai,BC Nevezis Kedainiai,Q1,22,3.25,1.29,175.0,0.6361
+31651385,2026-12-06 18:10,1796577000,Lithuania,LKL,BC Gargzdai,BC Nevezis Kedainiai,Q1,25,7.5,1.055,175.0,0.6361
+31748203,2026-12-06 18:30,1796578200,Spain,Primera FEB,CB Estudiantes,ARCOS Albacete Basket,H1,30,1.16,4.57,,0.8884
+31748203,2026-12-06 18:30,1796578200,Spain,Primera FEB,CB Estudiantes,ARCOS Albacete Basket,H1,35,1.68,2.05,,0.8884
+31748203,2026-12-06 18:30,1796578200,Spain,Primera FEB,CB Estudiantes,ARCOS Albacete Basket,H1,40,3.57,1.25,,0.8884
+31748203,2026-12-06 18:30,1796578200,Spain,Primera FEB,CB Estudiantes,ARCOS Albacete Basket,Q1,18,2.0,1.72,,0.8884
+31748203,2026-12-06 18:30,1796578200,Spain,Primera FEB,CB Estudiantes,ARCOS Albacete Basket,Q1,22,5.55,1.11,,0.8884
+31748203,2026-12-06 18:30,1796578200,Spain,Primera FEB,CB Estudiantes,ARCOS Albacete Basket,Q1,25,12.0,1.009,,0.8884
+31804998,2026-12-06 18:30,1796578200,United Kingdom,BCB,City of Birmingham Rockets,Essex Rebels,H1,30,1.085,6.3,178.0,0.8575
+31804998,2026-12-06 18:30,1796578200,United Kingdom,BCB,City of Birmingham Rockets,Essex Rebels,H1,35,1.41,2.68,178.0,0.8575
+31804998,2026-12-06 18:30,1796578200,United Kingdom,BCB,City of Birmingham Rockets,Essex Rebels,H1,40,2.59,1.44,178.0,0.8575
+31804998,2026-12-06 18:30,1796578200,United Kingdom,BCB,City of Birmingham Rockets,Essex Rebels,Q1,18,1.65,2.1,178.0,0.8575
+31804998,2026-12-06 18:30,1796578200,United Kingdom,BCB,City of Birmingham Rockets,Essex Rebels,Q1,22,3.83,1.22,178.0,0.8575
+31804998,2026-12-06 18:30,1796578200,United Kingdom,BCB,City of Birmingham Rockets,Essex Rebels,Q1,25,8.5,1.04,178.0,0.8575
+31794715,2026-12-06 19:00,1796580000,Italy,Serie A2 - Women,ASD Mercede Basket Alghero (Wom),Virtus Eirene Ragusa (Wom),H1,30,4.9,1.14,128.5,0.0954
+31794715,2026-12-06 19:00,1796580000,Italy,Serie A2 - Women,ASD Mercede Basket Alghero (Wom),Virtus Eirene Ragusa (Wom),H1,35,12.5,1.008,128.5,0.0954
+31794715,2026-12-06 19:00,1796580000,Italy,Serie A2 - Women,ASD Mercede Basket Alghero (Wom),Virtus Eirene Ragusa (Wom),Q1,18,9.3,1.027,128.5,0.0954
+31651374,2026-12-06 19:00,1796580000,Italy,Serie A,Apu Old Wild West Udine,Pallacanestro Trieste 2004,H1,30,1.04,8.5,175.5,0.4945
+31651374,2026-12-06 19:00,1796580000,Italy,Serie A,Apu Old Wild West Udine,Pallacanestro Trieste 2004,H1,35,1.24,3.65,175.5,0.4945
+31651374,2026-12-06 19:00,1796580000,Italy,Serie A,Apu Old Wild West Udine,Pallacanestro Trieste 2004,H1,40,1.95,1.75,175.5,0.4945
+31651374,2026-12-06 19:00,1796580000,Italy,Serie A,Apu Old Wild West Udine,Pallacanestro Trieste 2004,Q1,18,1.46,2.52,175.5,0.4945
+31651374,2026-12-06 19:00,1796580000,Italy,Serie A,Apu Old Wild West Udine,Pallacanestro Trieste 2004,Q1,22,3.15,1.31,175.5,0.4945
+31651374,2026-12-06 19:00,1796580000,Italy,Serie A,Apu Old Wild West Udine,Pallacanestro Trieste 2004,Q1,25,7.1,1.065,175.5,0.4945
+31704716,2026-12-06 19:00,1796580000,France,Championnat Elite,Elan Bearnais Pau-Lacq-Orthez,Paris Basketball,H1,30,1.04,8.5,180.5,0.1887
+31704716,2026-12-06 19:00,1796580000,France,Championnat Elite,Elan Bearnais Pau-Lacq-Orthez,Paris Basketball,H1,35,1.22,3.83,180.5,0.1887
+31704716,2026-12-06 19:00,1796580000,France,Championnat Elite,Elan Bearnais Pau-Lacq-Orthez,Paris Basketball,H1,40,1.82,1.88,180.5,0.1887
+31704716,2026-12-06 19:00,1796580000,France,Championnat Elite,Elan Bearnais Pau-Lacq-Orthez,Paris Basketball,Q1,18,1.46,2.52,180.5,0.1887
+31704716,2026-12-06 19:00,1796580000,France,Championnat Elite,Elan Bearnais Pau-Lacq-Orthez,Paris Basketball,Q1,22,3.15,1.31,180.5,0.1887
+31704716,2026-12-06 19:00,1796580000,France,Championnat Elite,Elan Bearnais Pau-Lacq-Orthez,Paris Basketball,Q1,25,7.1,1.065,180.5,0.1887
+31736557,2026-12-06 19:00,1796580000,Portugal,LFB - Women,GDESSA Barreiro (Wom),CAB Madeira (Wom),H1,30,1.33,3.05,146.5,0.4259
+31736557,2026-12-06 19:00,1796580000,Portugal,LFB - Women,GDESSA Barreiro (Wom),CAB Madeira (Wom),H1,35,2.45,1.48,146.5,0.4259
+31736557,2026-12-06 19:00,1796580000,Portugal,LFB - Women,GDESSA Barreiro (Wom),CAB Madeira (Wom),H1,40,6.7,1.075,146.5,0.4259
+31736557,2026-12-06 19:00,1796580000,Portugal,LFB - Women,GDESSA Barreiro (Wom),CAB Madeira (Wom),Q1,18,2.39,1.51,146.5,0.4259
+31736557,2026-12-06 19:00,1796580000,Portugal,LFB - Women,GDESSA Barreiro (Wom),CAB Madeira (Wom),Q1,22,7.5,1.055,146.5,0.4259
+31736548,2026-12-06 19:00,1796580000,Europe,ABA League,KK Spartak Subotica,BC Dubai,H1,30,1.075,6.7,164.5,0.2835
+31736548,2026-12-06 19:00,1796580000,Europe,ABA League,KK Spartak Subotica,BC Dubai,H1,35,1.4,2.7,164.5,0.2835
+31736548,2026-12-06 19:00,1796580000,Europe,ABA League,KK Spartak Subotica,BC Dubai,H1,40,2.52,1.46,164.5,0.2835
+31736548,2026-12-06 19:00,1796580000,Europe,ABA League,KK Spartak Subotica,BC Dubai,Q1,18,1.75,1.95,164.5,0.2835
+31736548,2026-12-06 19:00,1796580000,Europe,ABA League,KK Spartak Subotica,BC Dubai,Q1,22,4.3,1.18,164.5,0.2835
+31736548,2026-12-06 19:00,1796580000,Europe,ABA League,KK Spartak Subotica,BC Dubai,Q1,25,10.0,1.02,164.5,0.2835
+31688265,2026-12-06 19:00,1796580000,Czechia,ZBL - Women,Levharti Chomutov (Wom),BK Zabiny Brno (Wom),H1,30,1.46,2.52,145.0,0.1027
+31688265,2026-12-06 19:00,1796580000,Czechia,ZBL - Women,Levharti Chomutov (Wom),BK Zabiny Brno (Wom),H1,35,2.8,1.38,145.0,0.1027
+31688265,2026-12-06 19:00,1796580000,Czechia,ZBL - Women,Levharti Chomutov (Wom),BK Zabiny Brno (Wom),H1,40,7.5,1.055,145.0,0.1027
+31688265,2026-12-06 19:00,1796580000,Czechia,ZBL - Women,Levharti Chomutov (Wom),BK Zabiny Brno (Wom),Q1,18,2.7,1.4,145.0,0.1027
+31688265,2026-12-06 19:00,1796580000,Czechia,ZBL - Women,Levharti Chomutov (Wom),BK Zabiny Brno (Wom),Q1,22,8.5,1.04,145.0,0.1027
+31760708,2026-12-06 19:00,1796580000,Spain,Liga ACB,Unicaja Malaga,Valencia Basket,H1,30,1.037,11.5,182.0,0.4349
+31760708,2026-12-06 19:00,1796580000,Spain,Liga ACB,Unicaja Malaga,Valencia Basket,H1,35,1.21,4.25,182.0,0.4349
+31760708,2026-12-06 19:00,1796580000,Spain,Liga ACB,Unicaja Malaga,Valencia Basket,H1,40,1.87,1.94,182.0,0.4349
+31760708,2026-12-06 19:00,1796580000,Spain,Liga ACB,Unicaja Malaga,Valencia Basket,Q1,18,1.45,2.63,182.0,0.4349
+31760708,2026-12-06 19:00,1796580000,Spain,Liga ACB,Unicaja Malaga,Valencia Basket,Q1,22,3.05,1.35,182.0,0.4349
+31760708,2026-12-06 19:00,1796580000,Spain,Liga ACB,Unicaja Malaga,Valencia Basket,Q1,25,7.2,1.09,182.0,0.4349
+31760811,2026-12-06 19:15,1796580900,Israel,Super League,Bnei Herzliya,Hapoel Jerusalem,H1,30,1.085,6.3,166.5,0.2593
+31760811,2026-12-06 19:15,1796580900,Israel,Super League,Bnei Herzliya,Hapoel Jerusalem,H1,35,1.43,2.62,166.5,0.2593
+31760811,2026-12-06 19:15,1796580900,Israel,Super League,Bnei Herzliya,Hapoel Jerusalem,H1,40,2.62,1.43,166.5,0.2593
+31760811,2026-12-06 19:15,1796580900,Israel,Super League,Bnei Herzliya,Hapoel Jerusalem,Q1,18,1.75,1.95,166.5,0.2593
+31760811,2026-12-06 19:15,1796580900,Israel,Super League,Bnei Herzliya,Hapoel Jerusalem,Q1,22,4.3,1.18,166.5,0.2593
+31760811,2026-12-06 19:15,1796580900,Israel,Super League,Bnei Herzliya,Hapoel Jerusalem,Q1,25,10.0,1.02,166.5,0.2593
+31806805,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2 - Women,Galitos QViagem U22 (Wom),Ovarense Basquetebol (Wom),H1,30,5.35,1.12,,0.8475
+31806805,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2 - Women,Galitos QViagem U22 (Wom),Ovarense Basquetebol (Wom),Q1,18,10.0,1.02,,0.8475
+31805570,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2,Valongo/Roady Valango,GD Bolacesto,H1,30,1.65,2.1,148.5,0.9227
+31805570,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2,Valongo/Roady Valango,GD Bolacesto,H1,35,3.65,1.24,148.5,0.9227
+31805570,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2,Valongo/Roady Valango,GD Bolacesto,H1,40,9.0,1.03,148.5,0.9227
+31805570,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2,Valongo/Roady Valango,GD Bolacesto,Q1,18,3.57,1.25,148.5,0.9227
+31805570,2026-12-06 19:30,1796581800,Portugal,Campeonato Nacional Division 2,Valongo/Roady Valango,GD Bolacesto,Q1,22,10.0,1.02,148.5,0.9227
+31805838,2026-12-06 19:45,1796582700,Portugal,Campeonato Nacional Division 1 - Women,ACD Ferragudo (Wom),AA de Coimbra (Wom),H1,30,3.3,1.28,116.5,0.7584
+31805838,2026-12-06 19:45,1796582700,Portugal,Campeonato Nacional Division 1 - Women,ACD Ferragudo (Wom),AA de Coimbra (Wom),H1,35,10.0,1.02,116.5,0.7584
+31805838,2026-12-06 19:45,1796582700,Portugal,Campeonato Nacional Division 1 - Women,ACD Ferragudo (Wom),AA de Coimbra (Wom),Q1,18,7.5,1.055,116.5,0.7584
+31805840,2026-12-06 19:45,1796582700,Portugal,Campeonato Nacional Division 1 - Women,CD Povoa (Wom),CP Natacao (Wom),H1,30,2.59,1.44,128.5,0.1089
+31805840,2026-12-06 19:45,1796582700,Portugal,Campeonato Nacional Division 1 - Women,CD Povoa (Wom),CP Natacao (Wom),H1,35,7.5,1.05,128.5,0.1089
+31805840,2026-12-06 19:45,1796582700,Portugal,Campeonato Nacional Division 1 - Women,CD Povoa (Wom),CP Natacao (Wom),Q1,18,6.0,1.095,128.5,0.1089
+31814955,2026-12-06 19:45,1796582700,Hungary,NB 2,MAFC II Budapest,MOGAAC,H1,30,2.1,1.65,,0.2228
+31814955,2026-12-06 19:45,1796582700,Hungary,NB 2,MAFC II Budapest,MOGAAC,H1,35,5.55,1.11,,0.2228
+31797168,2026-12-06 20:00,1796583600,Albania,ABL,Apollonia,BC Beselidhja,H1,30,1.045,8.2,178.5,0.1366
+31797168,2026-12-06 20:00,1796583600,Albania,ABL,Apollonia,BC Beselidhja,H1,35,1.24,3.65,178.5,0.1366
+31797168,2026-12-06 20:00,1796583600,Albania,ABL,Apollonia,BC Beselidhja,H1,40,1.95,1.75,178.5,0.1366
+31797168,2026-12-06 20:00,1796583600,Albania,ABL,Apollonia,BC Beselidhja,Q1,18,1.48,2.45,178.5,0.1366
+31797168,2026-12-06 20:00,1796583600,Albania,ABL,Apollonia,BC Beselidhja,Q1,22,3.15,1.31,178.5,0.1366
+31797168,2026-12-06 20:00,1796583600,Albania,ABL,Apollonia,BC Beselidhja,Q1,25,7.1,1.065,178.5,0.1366
+31775608,2026-12-06 20:00,1796583600,Kosovo,Superliga,Bora,KB Bashkimi Prizren,H1,30,1.2,3.55,152.0,0.4568
+31775608,2026-12-06 20:00,1796583600,Kosovo,Superliga,Bora,KB Bashkimi Prizren,H1,35,1.93,1.67,152.0,0.4568
+31775608,2026-12-06 20:00,1796583600,Kosovo,Superliga,Bora,KB Bashkimi Prizren,H1,40,4.3,1.13,152.0,0.4568
+31775608,2026-12-06 20:00,1796583600,Kosovo,Superliga,Bora,KB Bashkimi Prizren,Q1,18,2.22,1.5,152.0,0.4568
+31775608,2026-12-06 20:00,1796583600,Kosovo,Superliga,Bora,KB Bashkimi Prizren,Q1,22,6.0,1.05,152.0,0.4568
+31736865,2026-12-06 20:00,1796583600,Europe,ABA League,KK Bosna,U-Banca Transilvania Cluj,H1,30,1.04,8.5,173.0,0.614
+31736865,2026-12-06 20:00,1796583600,Europe,ABA League,KK Bosna,U-Banca Transilvania Cluj,H1,35,1.24,3.65,173.0,0.614
+31736865,2026-12-06 20:00,1796583600,Europe,ABA League,KK Bosna,U-Banca Transilvania Cluj,H1,40,1.88,1.82,173.0,0.614
+31736865,2026-12-06 20:00,1796583600,Europe,ABA League,KK Bosna,U-Banca Transilvania Cluj,Q1,18,1.53,2.35,173.0,0.614
+31736865,2026-12-06 20:00,1796583600,Europe,ABA League,KK Bosna,U-Banca Transilvania Cluj,Q1,22,3.4,1.27,173.0,0.614
+31736865,2026-12-06 20:00,1796583600,Europe,ABA League,KK Bosna,U-Banca Transilvania Cluj,Q1,25,7.85,1.05,173.0,0.614
+31761112,2026-12-06 20:15,1796584500,Europe,North European Basketball League,UMF Tindastoll,Kapfenberg Bulls,H1,30,1.065,7.1,172.0,0.8321
+31761112,2026-12-06 20:15,1796584500,Europe,North European Basketball League,UMF Tindastoll,Kapfenberg Bulls,H1,35,1.33,3.05,172.0,0.8321
+31761112,2026-12-06 20:15,1796584500,Europe,North European Basketball League,UMF Tindastoll,Kapfenberg Bulls,H1,40,2.25,1.57,172.0,0.8321
+31761112,2026-12-06 20:15,1796584500,Europe,North European Basketball League,UMF Tindastoll,Kapfenberg Bulls,Q1,18,1.62,2.15,172.0,0.8321
+31761112,2026-12-06 20:15,1796584500,Europe,North European Basketball League,UMF Tindastoll,Kapfenberg Bulls,Q1,22,3.83,1.22,172.0,0.8321
+31761112,2026-12-06 20:15,1796584500,Europe,North European Basketball League,UMF Tindastoll,Kapfenberg Bulls,Q1,25,8.5,1.04,172.0,0.8321
+31794923,2026-12-06 21:30,1796589000,Argentina,Liga Desarrollo,AA Quimsa U21,San Lorenzo de Almagro U21,H1,30,1.47,2.3,147.0,0.7516
+31794923,2026-12-06 21:30,1796589000,Argentina,Liga Desarrollo,AA Quimsa U21,San Lorenzo de Almagro U21,H1,35,3.05,1.27,147.0,0.7516
+31794923,2026-12-06 21:30,1796589000,Argentina,Liga Desarrollo,AA Quimsa U21,San Lorenzo de Almagro U21,H1,40,6.8,1.03,147.0,0.7516
+31794923,2026-12-06 21:30,1796589000,Argentina,Liga Desarrollo,AA Quimsa U21,San Lorenzo de Almagro U21,Q1,18,3.35,1.22,147.0,0.7516
+31794923,2026-12-06 21:30,1796589000,Argentina,Liga Desarrollo,AA Quimsa U21,San Lorenzo de Almagro U21,Q1,22,7.55,1.015,147.0,0.7516
+31805726,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,CD Aves 1930,Salesianos/Pad Ribeiro,H1,30,1.32,3.1,147.0,0.1273
+31805726,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,CD Aves 1930,Salesianos/Pad Ribeiro,H1,35,2.39,1.51,147.0,0.1273
+31805726,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,CD Aves 1930,Salesianos/Pad Ribeiro,H1,40,6.3,1.085,147.0,0.1273
+31805726,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,CD Aves 1930,Salesianos/Pad Ribeiro,Q1,18,2.62,1.43,147.0,0.1273
+31805726,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,CD Aves 1930,Salesianos/Pad Ribeiro,Q1,22,8.2,1.045,147.0,0.1273
+31774663,2026-12-06 21:30,1796589000,North America,NBA,Phoenix Suns,Houston Rockets,H1,40,1.02,14.0,221.0,0.2143
+31774663,2026-12-06 21:30,1796589000,North America,NBA,Phoenix Suns,Houston Rockets,H1,50,1.45,2.63,221.0,0.2143
+31774663,2026-12-06 21:30,1796589000,North America,NBA,Phoenix Suns,Houston Rockets,H1,60,7.0,1.1,221.0,0.2143
+31805727,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,UAA Aroso,CD Jose Regio,H1,30,1.46,2.52,147.5,0.5899
+31805727,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,UAA Aroso,CD Jose Regio,H1,35,3.1,1.32,147.5,0.5899
+31805727,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,UAA Aroso,CD Jose Regio,H1,40,8.5,1.04,147.5,0.5899
+31805727,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,UAA Aroso,CD Jose Regio,Q1,18,3.15,1.31,147.5,0.5899
+31805727,2026-12-06 21:30,1796589000,Portugal,Campeonato Nacional Division 2,UAA Aroso,CD Jose Regio,Q1,22,10.0,1.02,147.5,0.5899
+31774987,2026-12-06 23:00,1796594400,North America,NBA,Milwaukee Bucks,Utah Jazz,H1,40,1.02,14.0,230.0,0.4286
+31774987,2026-12-06 23:00,1796594400,North America,NBA,Milwaukee Bucks,Utah Jazz,H1,50,1.53,2.43,230.0,0.4286
+31774987,2026-12-06 23:00,1796594400,North America,NBA,Milwaukee Bucks,Utah Jazz,H1,60,7.7,1.08,230.0,0.4286
+31775197,2026-12-07 00:00,1796598000,North America,NBA,Orlando Magic,Cleveland Cavaliers,H1,40,1.009,17.0,223.0,0.4803
+31775197,2026-12-07 00:00,1796598000,North America,NBA,Orlando Magic,Cleveland Cavaliers,H1,50,1.35,3.05,223.0,0.4803
+31775197,2026-12-07 00:00,1796598000,North America,NBA,Orlando Magic,Cleveland Cavaliers,H1,60,5.5,1.14,223.0,0.4803
+31810250,2026-12-07 00:00,1796598000,Venezuela,Superliga,Trotamundos de Carabobo,Guaiqueries de Margarita,H1,30,1.48,2.45,,0.6893
+31810250,2026-12-07 00:00,1796598000,Venezuela,Superliga,Trotamundos de Carabobo,Guaiqueries de Margarita,H1,35,3.1,1.32,,0.6893
+31810250,2026-12-07 00:00,1796598000,Venezuela,Superliga,Trotamundos de Carabobo,Guaiqueries de Margarita,H1,40,8.5,1.04,,0.6893
+31810250,2026-12-07 00:00,1796598000,Venezuela,Superliga,Trotamundos de Carabobo,Guaiqueries de Margarita,Q1,18,3.57,1.25,,0.6893
+31810250,2026-12-07 00:00,1796598000,Venezuela,Superliga,Trotamundos de Carabobo,Guaiqueries de Margarita,Q1,22,10.0,1.02,,0.6893
+31775196,2026-12-07 00:00,1796598000,North America,NBA,Washington Wizards,New York Knicks,H1,40,1.025,13.0,216.5,0.2143
+31775196,2026-12-07 00:00,1796598000,North America,NBA,Washington Wizards,New York Knicks,H1,50,1.6,2.27,216.5,0.2143
+31775196,2026-12-07 00:00,1796598000,North America,NBA,Washington Wizards,New York Knicks,H1,60,7.7,1.08,216.5,0.2143
+31775196,2026-12-07 00:00,1796598000,North America,NBA,Washington Wizards,New York Knicks,Q1,22,1.23,4.0,216.5,0.2143
+31775196,2026-12-07 00:00,1796598000,North America,NBA,Washington Wizards,New York Knicks,Q1,25,1.7,2.13,216.5,0.2143
+31775196,2026-12-07 00:00,1796598000,North America,NBA,Washington Wizards,New York Knicks,Q1,30,5.1,1.16,216.5,0.2143
+31751293,2026-12-07 00:30,1796599800,Argentina,Liga Argentina,BC de Regatas San Nicolas,Asociacion Pergamino,H1,30,1.14,4.9,161.5,0.7581
+31751293,2026-12-07 00:30,1796599800,Argentina,Liga Argentina,BC de Regatas San Nicolas,Asociacion Pergamino,H1,35,1.6,2.2,161.5,0.7581
+31751293,2026-12-07 00:30,1796599800,Argentina,Liga Argentina,BC de Regatas San Nicolas,Asociacion Pergamino,H1,40,3.25,1.29,161.5,0.7581
+31751293,2026-12-07 00:30,1796599800,Argentina,Liga Argentina,BC de Regatas San Nicolas,Asociacion Pergamino,Q1,18,1.85,1.85,161.5,0.7581
+31751293,2026-12-07 00:30,1796599800,Argentina,Liga Argentina,BC de Regatas San Nicolas,Asociacion Pergamino,Q1,22,4.9,1.14,161.5,0.7581
+31751293,2026-12-07 00:30,1796599800,Argentina,Liga Argentina,BC de Regatas San Nicolas,Asociacion Pergamino,Q1,25,10.0,1.02,161.5,0.7581
+31792564,2026-12-07 00:30,1796599800,Argentina,LFB - Women,CD Chanares (Wom),Hindu Cordoba (Wom),H1,30,2.0,1.62,128.5,0.4832
+31792564,2026-12-07 00:30,1796599800,Argentina,LFB - Women,CD Chanares (Wom),Hindu Cordoba (Wom),H1,35,4.95,1.09,128.5,0.4832
+31792564,2026-12-07 00:30,1796599800,Argentina,LFB - Women,CD Chanares (Wom),Hindu Cordoba (Wom),Q1,18,4.3,1.13,128.5,0.4832
+31794922,2026-12-07 01:00,1796601600,Argentina,LNB,AA Quimsa,San Lorenzo de Almagro,H1,30,1.25,3.57,156.0,0.8753
+31794922,2026-12-07 01:00,1796601600,Argentina,LNB,AA Quimsa,San Lorenzo de Almagro,H1,35,2.05,1.68,156.0,0.8753
+31794922,2026-12-07 01:00,1796601600,Argentina,LNB,AA Quimsa,San Lorenzo de Almagro,H1,40,4.75,1.15,156.0,0.8753
+31794922,2026-12-07 01:00,1796601600,Argentina,LNB,AA Quimsa,San Lorenzo de Almagro,Q1,18,2.23,1.58,156.0,0.8753
+31794922,2026-12-07 01:00,1796601600,Argentina,LNB,AA Quimsa,San Lorenzo de Almagro,Q1,22,6.7,1.075,156.0,0.8753
+31794922,2026-12-07 01:00,1796601600,Argentina,LNB,AA Quimsa,San Lorenzo de Almagro,Q1,25,13.0,1.007,156.0,0.8753
+31775730,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,H1,40,1.06,9.0,217.5,0.2722
+31775730,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,H1,50,2.13,1.7,217.5,0.2722
+31775730,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,H1,60,13.0,1.025,217.5,0.2722
+31775730,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,Q1,22,1.35,3.05,217.5,0.2722
+31775730,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,Q1,25,2.13,1.7,217.5,0.2722
+31775730,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,Q1,30,7.7,1.08,217.5,0.2722
+31777418,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Lakers,Oklahoma City Thunder,H1,40,1.009,17.0,225.0,0.5393
+31777418,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Lakers,Oklahoma City Thunder,H1,50,1.3,3.35,225.0,0.5393
+31777418,2026-12-07 01:00,1796601600,North America,NBA,Los Angeles Lakers,Oklahoma City Thunder,H1,60,5.1,1.16,225.0,0.5393
+31783862,2026-12-07 16:00,1796655600,Greece,A2,Ne Megaridas,GS Lavriou,H1,30,1.22,3.83,155.0,0.6593
+31783862,2026-12-07 16:00,1796655600,Greece,A2,Ne Megaridas,GS Lavriou,H1,35,1.88,1.82,155.0,0.6593
+31783862,2026-12-07 16:00,1796655600,Greece,A2,Ne Megaridas,GS Lavriou,H1,40,4.57,1.16,155.0,0.6593
+31784135,2026-12-07 17:00,1796659200,Greece,A2,GS Kronos Agiou,Papagou BC,H1,30,1.4,2.7,144.5,0.4945
+31784135,2026-12-07 17:00,1796659200,Greece,A2,GS Kronos Agiou,Papagou BC,H1,35,2.7,1.4,144.5,0.4945
+31784135,2026-12-07 17:00,1796659200,Greece,A2,GS Kronos Agiou,Papagou BC,H1,40,7.5,1.055,144.5,0.4945
+31772374,2026-12-07 18:00,1796662800,Romania,Liga Nationala,CSM Targu Mures,Arges Pitesti,H1,30,1.04,8.5,174.5,0.7111
+31772374,2026-12-07 18:00,1796662800,Romania,Liga Nationala,CSM Targu Mures,Arges Pitesti,H1,35,1.22,3.83,174.5,0.7111
+31772374,2026-12-07 18:00,1796662800,Romania,Liga Nationala,CSM Targu Mures,Arges Pitesti,H1,40,1.83,1.83,174.5,0.7111
+31747962,2026-12-07 18:00,1796662800,Europe,Latvian-Estonian League,Latvijas Universitate,Keila Basket,H1,30,1.12,5.35,161.5,0.6642
+31747962,2026-12-07 18:00,1796662800,Europe,Latvian-Estonian League,Latvijas Universitate,Keila Basket,H1,35,1.55,2.3,161.5,0.6642
+31747962,2026-12-07 18:00,1796662800,Europe,Latvian-Estonian League,Latvijas Universitate,Keila Basket,H1,40,3.15,1.31,161.5,0.6642
+31747962,2026-12-07 18:00,1796662800,Europe,Latvian-Estonian League,Latvijas Universitate,Keila Basket,Q1,18,1.85,1.85,161.5,0.6642
+31747962,2026-12-07 18:00,1796662800,Europe,Latvian-Estonian League,Latvijas Universitate,Keila Basket,Q1,22,4.75,1.15,161.5,0.6642
+31747962,2026-12-07 18:00,1796662800,Europe,Latvian-Estonian League,Latvijas Universitate,Keila Basket,Q1,25,10.0,1.02,161.5,0.6642
+31751575,2026-12-07 19:00,1796666400,Europe,ABA League,KK Zadar,KK Mega,H1,30,1.085,6.3,165.0,0.7277
+31751575,2026-12-07 19:00,1796666400,Europe,ABA League,KK Zadar,KK Mega,H1,35,1.41,2.68,165.0,0.7277
+31751575,2026-12-07 19:00,1796666400,Europe,ABA League,KK Zadar,KK Mega,H1,40,2.59,1.44,165.0,0.7277
+31751575,2026-12-07 19:00,1796666400,Europe,ABA League,KK Zadar,KK Mega,Q1,18,1.75,1.95,165.0,0.7277
+31751575,2026-12-07 19:00,1796666400,Europe,ABA League,KK Zadar,KK Mega,Q1,22,4.57,1.16,165.0,0.7277
+31751575,2026-12-07 19:00,1796666400,Europe,ABA League,KK Zadar,KK Mega,Q1,25,10.0,1.02,165.0,0.7277
+31727400,2026-12-07 20:00,1796670000,Germany,BBL,Ratiopharm Ulm,Brose Baskets Bamberg,H1,30,1.06,9.0,,0.6281
+31727400,2026-12-07 20:00,1796670000,Germany,BBL,Ratiopharm Ulm,Brose Baskets Bamberg,H1,35,1.3,3.35,,0.6281
+31727400,2026-12-07 20:00,1796670000,Germany,BBL,Ratiopharm Ulm,Brose Baskets Bamberg,H1,40,2.2,1.65,,0.6281
+31727400,2026-12-07 20:00,1796670000,Germany,BBL,Ratiopharm Ulm,Brose Baskets Bamberg,Q1,18,1.63,2.23,,0.6281
+31727400,2026-12-07 20:00,1796670000,Germany,BBL,Ratiopharm Ulm,Brose Baskets Bamberg,Q1,22,3.9,1.24,,0.6281
+31727400,2026-12-07 20:00,1796670000,Germany,BBL,Ratiopharm Ulm,Brose Baskets Bamberg,Q1,25,10.2,1.047,,0.6281
+31659831,2026-12-07 20:00,1796670000,Italy,Serie A,Treviso Basket,Virtus Bologna,H1,30,1.02,10.0,,0.2889
+31659831,2026-12-07 20:00,1796670000,Italy,Serie A,Treviso Basket,Virtus Bologna,H1,35,1.14,4.9,,0.2889
+31659831,2026-12-07 20:00,1796670000,Italy,Serie A,Treviso Basket,Virtus Bologna,H1,40,1.55,2.3,,0.2889
+31659831,2026-12-07 20:00,1796670000,Italy,Serie A,Treviso Basket,Virtus Bologna,Q1,18,1.31,3.15,,0.2889
+31659831,2026-12-07 20:00,1796670000,Italy,Serie A,Treviso Basket,Virtus Bologna,Q1,22,2.45,1.48,,0.2889
+31659831,2026-12-07 20:00,1796670000,Italy,Serie A,Treviso Basket,Virtus Bologna,Q1,25,4.9,1.14,,0.2889
+31760156,2026-12-08 18:00,1796749200,Europe,ABA League,BK Slovan Bratislava,KK Borac Cacak,H1,30,1.075,6.7,166.5,0.7913
+31760156,2026-12-08 18:00,1796749200,Europe,ABA League,BK Slovan Bratislava,KK Borac Cacak,H1,35,1.4,2.7,166.5,0.7913
+31760156,2026-12-08 18:00,1796749200,Europe,ABA League,BK Slovan Bratislava,KK Borac Cacak,H1,40,2.52,1.46,166.5,0.7913
+31760156,2026-12-08 18:00,1796749200,Europe,ABA League,BK Slovan Bratislava,KK Borac Cacak,Q1,18,1.75,1.95,166.5,0.7913
+31760156,2026-12-08 18:00,1796749200,Europe,ABA League,BK Slovan Bratislava,KK Borac Cacak,Q1,22,4.3,1.18,166.5,0.7913
+31760156,2026-12-08 18:00,1796749200,Europe,ABA League,BK Slovan Bratislava,KK Borac Cacak,Q1,25,9.3,1.027,166.5,0.7913

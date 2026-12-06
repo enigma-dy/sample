@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# HAR network captures (large & may contain cookies/session headers)
+*.har
+*.har-*
+
+# Trained binary model artifacts (large)
+autogluon_models/
+autogluon_v3_models/
+autogluon_v3_prod/
+basketball_ml/autogluon_q1_h1_models/
+*.pkl
+
+# Temp / lock / cache files
+downloaded_files/
+*.lock
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Large raw JSON caches
+basketball_ml/scoreprob_bb_quarters.json
+basketball_ml/euro_basketball.json
+basketball_ml/nbl_games.json

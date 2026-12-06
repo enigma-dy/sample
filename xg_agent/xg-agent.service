@@ -1,0 +1,19 @@
+[Unit]
+Description=xG Value Agent 24/7 Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/xg_agent
+Environment=HOST=0.0.0.0
+Environment=PORT=8080
+Environment=SCAN_DAYS_AHEAD=7
+Environment=SCAN_INTERVAL_MIN=60
+Environment=GRADE_INTERVAL_MIN=30
+Environment=XG_DB_PATH=/opt/xg_agent/data/xg_agent.db
+ExecStart=/usr/bin/python3 /opt/xg_agent/server.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
