@@ -1,33 +1,3 @@
 kickoff_wat,region,competition,home,away,market,side,book_odds,model_prob,fair_book_prob,edge_pct,ev_pct,bm_total_line,h_gp,a_gp,pred_q1_h,pred_q1_a,pred_h1_h,pred_h1_a,data_match
-2026-12-05 01:00,North America,NBA,Philadelphia 76ers,Atlanta Hawks,Q1 Both Teams 25+,NO,2.75,0.6514,0.3405,31.09,79.15,226.5,9,8,26.9,26.5,53.8,53.3,scoreprob+goka
-2026-12-05 03:30,North America,NBA,San Antonio Spurs,Dallas Mavericks,Q1 Both Teams 25+,NO,2.35,0.6988,0.4005,29.83,64.22,223.0,9,7,26.3,25.9,53.3,51.9,scoreprob+goka
-2026-12-04 02:00,North America,NBA,Cleveland Cavaliers,Chicago Bulls,Q1 Both Teams 25+,NO,2.5,0.5932,0.375,21.82,48.29,236.0,7,8,27.7,26.8,55.6,54.8,scoreprob+goka
-2026-12-04 12:00,Chinese Taipei,TPBL,New Taipei Kings,New Taipei CITIC Special Attack,Q1 Both Teams 22+,NO,1.75,0.7225,0.527,19.54,26.43,190.0,0,0,22.3,21.6,44.8,43.6,scoreprob+goka
-2026-12-04 20:30,Iceland,Premier League,KR Reykjavik,Keflavik,Q1 Both Teams 22+,NO,1.8,0.6433,0.5,14.33,15.79,194.5,0,1,22.6,21.9,47.4,45.9,scoreprob+goka
-2026-12-04 04:00,North America,NBA,Utah Jazz,Portland Trail Blazers,Q1 Both Teams 25+,NO,1.87,0.605,0.5092,9.59,13.14,226.0,7,8,25.3,27.2,51.8,54.5,scoreprob+goka
-2026-12-04 18:00,Europe,Euroleague,Besiktas JK,Panathinaikos BC,Q1 Both Teams 18+,YES,1.76,0.6352,0.5393,9.59,11.79,168.0,6,4,20.7,21.0,41.0,42.0,scoreprob+goka
-2026-12-04 13:00,China,CBA,Guangdong Southern Tigers,Shenzhen Leopards,Q1 Both Teams 22+,NO,1.43,0.7687,0.6469,12.18,9.93,173.5,3,3,22.1,20.4,43.0,40.8,scoreprob+goka
-2026-12-04 09:30,Australia,NBL,Illawarra Hawks,Sydney Kings,Q1 Both Teams 25+,NO,1.29,0.8508,0.7159,13.49,9.75,195.0,1,2,23.5,23.6,46.8,47.5,scoreprob+goka
-2026-12-04 12:35,China,CBA,Zhejiang Lions,Shandong Hi-Speed Kirin,Q1 Both Teams 25+,NO,1.18,0.9288,0.7847,14.42,9.6,181.0,3,2,22.8,22.2,44.9,43.7,scoreprob+goka
-2026-12-06 18:00,Spain,Liga ACB,Saski Baskonia,UCAM Murcia,Q1 Both Teams 18+,YES,1.63,0.6701,0.5777,9.24,9.23,,5,2,21.8,20.4,44.8,41.9,scoreprob+goka
-2026-12-04 12:00,Chinese Taipei,TPBL,New Taipei Kings,New Taipei CITIC Special Attack,Q1 Both Teams 25+,NO,1.22,0.8949,0.7584,13.65,9.17,190.0,0,0,22.3,21.6,44.8,43.6,scoreprob+goka
-2026-12-04 13:00,China,CBA,Xinjiang Flying Tigers,Shanghai Sharks,Q1 Both Teams 25+,NO,1.18,0.9068,0.7847,12.21,7.0,182.5,1,4,22.8,22.7,44.4,44.8,scoreprob+goka
-2026-12-04 12:35,China,CBA,Jilin Northeast Tigers,Liaoning Flying Leopards,Q1 Both Teams 25+,NO,1.18,0.8965,0.7847,11.18,5.78,182.0,2,4,22.2,23.1,43.8,45.7,scoreprob+goka
-2026-12-04 18:00,Poland,PLKK - Women,Widzew Lodz (Wom),Mosir Bochnia (Wom),Q1 Both Teams 22+,NO,1.29,0.8129,0.7159,9.7,4.86,165.5,2,2,19.6,19.7,39.8,39.6,scoreprob+goka
-2026-12-04 12:35,China,CBA,Jiangsu Dragons,Sichuan Blue Whales,Q1 Both Teams 22+,NO,1.43,0.7311,0.6469,8.42,4.55,173.5,2,2,21.7,21.1,43.2,41.6,scoreprob+goka
-2026-12-05 15:00,Greece,Basket League,PAOK BC,Promitheas Patras BC,Q1 Both Teams 18+,NO,1.64,0.6363,0.5638,7.25,4.36,163.5,3,1,20.9,18.5,42.5,37.1,scoreprob+goka
-2026-12-04 20:30,Iceland,Premier League,KR Reykjavik,Keflavik,Q1 Both Teams 25+,NO,1.25,0.8326,0.7159,11.67,4.08,194.5,0,1,22.6,21.9,47.4,45.9,scoreprob+goka
-2026-12-05 00:30,Chile,LNB,Colegio Los Leones de Quilpue,CD Universidad Concepcion,Q1 Both Teams 18+,YES,1.8,0.5782,0.5,7.82,4.08,162.0,0,1,20.4,20.5,41.8,41.5,scoreprob+goka
-2026-12-05 16:00,Greece,Basket League,Peristeri BC,AS Karditsas,Q1 Both Teams 18+,NO,1.68,0.6182,0.5496,6.86,3.85,156.0,1,1,19.6,19.0,39.2,37.6,scoreprob+goka
-2026-12-04 09:00,Australia,WNBL,Canberra Capitals (Wom),Bendigo Spirit (Wom),Q1 Both Teams 22+,NO,1.32,0.7828,0.7014,8.14,3.33,168.0,4,5,20.8,21.6,40.0,41.4,scoreprob+goka
-2026-12-04 20:30,United Kingdom,SLB Championship,Caledonia Gladiators,Manchester Basketball,Q1 Both Teams 22+,NO,1.33,0.7753,0.6963,7.89,3.11,176.5,2,2,20.8,21.8,41.0,42.4,scoreprob+goka
-2026-12-04 12:35,China,CBA,Zhejiang Lions,Shandong Hi-Speed Kirin,Q1 Both Teams 22+,NO,1.6,0.6442,0.5789,6.53,3.07,181.0,3,2,22.8,22.2,44.9,43.7,scoreprob+goka
-2026-12-04 12:35,China,CBA,Ningbo Fubon Rockets,Nanjing Tongxi Monkey King,Q1 Both Teams 25+,NO,1.15,0.8962,0.8051,9.11,3.06,179.5,5,1,22.4,23.1,43.7,45.5,scoreprob+goka
-2026-12-04 12:35,China,CBA,Jilin Northeast Tigers,Liaoning Flying Leopards,Q1 Both Teams 22+,NO,1.59,0.647,0.5749,7.22,2.88,182.0,2,4,22.2,23.1,43.8,45.7,scoreprob+goka
-2026-12-04 11:05,Japan,B.League Premier,SAN-EN NeoPhoenix,Levanga Hokkaido,Q1 Both Teams 25+,NO,1.15,0.8879,0.8051,8.28,2.1,186.0,2,1,23.4,22.3,46.8,45.0,scoreprob+goka
-2026-12-04 15:30,Georgia,Superleague,BC Batumi,Orbi BC,Q1 Both Teams 18+,YES,1.72,0.5915,0.5376,5.39,1.74,166.0,0,2,19.5,19.3,40.5,39.9,scoreprob+goka
-2026-12-05 18:30,France,Championnat Elite,Boulazac Basket Dordogne,SLUC Nancy Basket,Q1 Both Teams 18+,YES,1.82,0.5571,0.5081,4.9,1.39,,1,6,20.8,20.8,40.9,40.4,scoreprob+goka
-2026-12-04 21:00,Belgium,Top Division 1,United Basket Woluwe,Bavi Vilvoorde Basket,Q1 Both Teams 22+,NO,1.15,0.8784,0.8051,7.33,1.02,159.5,0,0,20.7,20.2,39.8,38.8,scoreprob+goka
-2026-12-04 18:30,Estonia,1 Liga,Hepa Rapla,Tartu Ulikool/Estiko,Q1 Both Teams 18+,YES,1.65,0.6118,0.56,5.18,0.95,171.5,0,3,22.0,20.4,44.1,41.3,scoreprob+goka
-2026-12-06 12:00,Spain,Liga ACB,Baxi Manresa,Leyma Basquet Coruna,Q1 Both Teams 25+,NO,1.15,0.8753,0.8217,5.36,0.67,,1,2,23.0,21.9,46.7,45.2,scoreprob+goka
-2026-12-04 02:05,Argentina,LNB,Ferro Carril Oeste,Racing de Chivilcoy,Q1 Both Teams 22+,NO,1.16,0.8669,0.7976,6.93,0.56,160.0,1,0,21.3,20.4,40.2,38.3,scoreprob+goka
+2026-12-06 18:00,Italy,Serie A,BC Roma,Aquila Basket Trento,Q1 Both Teams 22+,YES,2.52,0.5371,0.3668,17.03,35.35,184.0,4,4,24.3,24.1,46.8,46.3,scoreprob+goka
+2026-12-07 01:00,North America,NBA,Los Angeles Clippers,Minnesota Timberwolves,Q1 Both Teams 25+,YES,2.13,0.5848,0.4439,14.09,24.55,217.5,11,13,26.6,27.9,53.4,56.7,scoreprob+goka
